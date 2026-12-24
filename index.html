@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>قانون الأستاذ</title>
+<meta name="claude:search" content="قانون الأستاذ: مرجع عربي للبحث في نصوص قطاع التربية الوطنية في الجزائر مادة بمادة: المرسوم 25-54 (القانون الأساسي)، المرسوم 25-55 (التعويضات) والقانون التوجيهي 08-04. Searchable Algerian education law with filters by corps and topic, a table of grades, Arabic and French text and saved articles, in a clean iOS-style list and reader layout.">
+<meta name="description" content="ابحث في القانون الأساسي لموظفي التربية 25-54 والنظام التعويضي 25-55 والقانون التوجيهي للتربية الوطنية 08-04، حسب السلك والموضوع.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="قانون الأستاذ">
+<link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pdf="pdf/">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h7l4.5 4.5v11a1.8 1.8 0 0 1-1.8 1.8H7a1.8 1.8 0 0 1-1.8-1.8V5.3A1.8 1.8 0 0 1 7 3.5Z"/><path d="M13.8 3.7v4.5h4.5M8.6 12.3h6.6M8.6 15.8h6.6"/></symbol>
+  <symbol id="i-rank" viewBox="0 0 24 24"><path d="M4 19.5h4.6v-5H4zM9.7 19.5h4.6V9.6H9.7zM15.4 19.5H20V4.8h-4.6z"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M7.4 3.8h9.2a1.4 1.4 0 0 1 1.4 1.4v15l-6-4.4-6 4.4v-15a1.4 1.4 0 0 1 1.4-1.4Z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.4"/><path d="m15.4 15.4 4.8 4.8"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol>
+  <symbol id="i-clear" viewBox="0 0 24 24"><path d="m8.2 8.2 7.6 7.6m0-7.6-7.6 7.6"/></symbol>
+  <symbol id="i-fwd" viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m9.5 4.5 7.5 7.5-7.5 7.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.8 4.6 4.6L19.2 7"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.2"/><path d="M15.5 8.4V6.2A2.2 2.2 0 0 0 13.3 4H6.2A2.2 2.2 0 0 0 4 6.2v7.1a2.2 2.2 0 0 0 2.2 2.2h2.2"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 14.6V3.8m0 0L8.4 7.4M12 3.8l3.6 3.6M8 10.4H6.4a1.7 1.7 0 0 0-1.7 1.7v6.6a1.7 1.7 0 0 0 1.7 1.7h11.2a1.7 1.7 0 0 0 1.7-1.7v-6.6a1.7 1.7 0 0 0-1.7-1.7H16"/></symbol>
+</svg>
+
+<div id="app" class="app">
+
+  <aside class="side" aria-label="التنقل والتصفية">
+    <p class="brand">قانون الأستاذ</p>
+    <nav class="side-nav" aria-label="الأقسام">
+      <a href="#home" data-tab="home"><svg><use href="#i-doc"/></svg>المواد</a>
+      <a href="#grades" data-tab="grades"><svg><use href="#i-rank"/></svg>الرتب</a>
+      <a href="#saved" data-tab="saved"><svg><use href="#i-save"/></svg>المحفوظات</a>
+    </nav>
+    <div id="sideFilters"></div>
+  </aside>
+
+  <main class="list" aria-label="القائمة">
+    <div class="scroll" id="listScroll">
+      <h1 class="big" id="listTitle">قانون الأستاذ</h1>
+      <div class="bar" id="listBar">
+        <form class="search" id="searchForm" role="search">
+          <svg><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="ابحث بكلمة أو رقم مادة" aria-label="بحث" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+          <button type="button" class="x" id="qClear" aria-label="مسح البحث" hidden><svg><use href="#i-clear"/></svg></button>
+        </form>
+        <button type="button" class="ico" id="filterBtn" aria-label="تصفية" aria-haspopup="dialog"><svg><use href="#i-filter"/></svg><b id="filterN" hidden></b></button>
+      </div>
+      <div class="seg" id="docSeg" role="radiogroup" aria-label="النص"></div>
+      <div class="chips" id="chips"></div>
+      <div id="rows"></div>
+    </div>
+    <nav class="tabs" aria-label="الأقسام">
+      <a href="#home" data-tab="home"><svg><use href="#i-doc"/></svg>المواد</a>
+      <a href="#grades" data-tab="grades"><svg><use href="#i-rank"/></svg>الرتب</a>
+      <a href="#saved" data-tab="saved"><svg><use href="#i-save"/></svg>المحفوظات</a>
+    </nav>
+  </main>
+
+  <section class="read" id="read" aria-label="القراءة">
+    <header class="read-bar" id="readBar">
+      <button type="button" class="back" id="backBtn"><svg><use href="#i-back"/></svg><span id="backTxt">المواد</span></button>
+      <strong id="readBarTitle" aria-hidden="true"></strong>
+      <div class="acts" id="acts">
+        <button type="button" class="ico aa" id="sizeBtn" aria-label="حجم الخط">أ<small>أ</small></button>
+        <button type="button" class="ico" id="copyBtn" aria-label="نسخ نص المادة"><svg><use href="#i-copy"/></svg></button>
+        <button type="button" class="ico" id="shareBtn" aria-label="مشاركة رابط المادة"><svg><use href="#i-share"/></svg></button>
+        <button type="button" class="ico" id="saveBtn" aria-label="حفظ المادة" aria-pressed="false"><svg><use href="#i-save"/></svg></button>
+      </div>
+    </header>
+    <div class="scroll" id="readScroll"><div class="page" id="page"></div></div>
+  </section>
+</div>
+
+<dialog id="sheet" class="sheet" aria-label="تصفية المواد">
+  <header><button type="button" id="sheetClear">مسح</button><strong>تصفية</strong><button type="button" id="sheetDone">تم</button></header>
+  <div class="sheet-body" id="sheetFilters"></div>
+  <footer><button type="button" class="primary" id="sheetShow"></button></footer>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:24px">يحتاج هذا الموقع إلى تفعيل JavaScript لعرض المواد والبحث فيها.</p></noscript>
+<script src="assets/laws.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
