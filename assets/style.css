@@ -101,9 +101,13 @@ a.row:active,button.row:active{background:var(--press)}
 .empty{padding:64px 36px;text-align:center;color:var(--ink2);line-height:1.7}
 .empty strong{display:block;color:var(--ink);font-size:20px;margin-bottom:4px}
 .empty button{margin-top:14px;min-height:44px;color:var(--tint);font-weight:600}
+.row.get>svg{width:22px;height:22px;color:var(--tint);opacity:1;stroke-width:2}
+.by{padding:30px 24px 10px;text-align:center;line-height:1.6}
+.by b{display:block;font-weight:600}
+.by span{font-size:15px;color:var(--ink2)}
 .foot{padding:26px 32px 8px;font-size:14px;line-height:1.7;color:var(--ink2)}
 
-.tabs{position:absolute;inset:auto 0 0;z-index:4;display:grid;grid-template-columns:repeat(3,1fr);padding-bottom:var(--sb);background:var(--bar);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 -.5px 0 var(--sep)}
+.tabs{position:absolute;inset:auto 0 0;z-index:4;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;padding-bottom:var(--sb);background:var(--bar);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 -.5px 0 var(--sep)}
 .tabs a{display:grid;justify-items:center;align-content:center;gap:1px;height:56px;color:var(--ink2);font-size:13px;line-height:1.35;font-weight:500}
 .tabs a[aria-current]{color:var(--tint)}
 .tabs svg{width:25px;height:25px}
@@ -117,6 +121,10 @@ a[aria-current] svg{fill:color-mix(in srgb,currentColor 22%,transparent)}
 .back{display:flex;align-items:center;min-height:44px;padding-inline-end:10px;color:var(--tint);z-index:1}
 .back svg{stroke-width:2.3}
 .acts{display:flex;z-index:1;margin-inline-start:auto}
+@media (max-width:1119px){
+  .read-bar strong{position:static;flex:1;min-width:0;padding-inline:4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .read-bar.stuck .back span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
 .aa{font-weight:600;font-size:20px;display:flex;align-items:baseline;justify-content:center;gap:1px;line-height:44px}
 .aa small{font-size:14px}
 #saveBtn[aria-pressed=true] svg{fill:currentColor}
@@ -193,7 +201,7 @@ a[aria-current] svg{fill:color-mix(in srgb,currentColor 22%,transparent)}
   .app{display:grid;grid-template-columns:minmax(330px,38%) 1fr}
   .list,.read{position:relative;inset:auto;transform:none!important;visibility:visible!important;transition:none!important}
   .list{border-inline-end:.5px solid var(--sep)}
-  .back{display:none}
+  .back,.list .by{display:none}
   .read-bar{padding-inline:20px 14px}
   .page{padding:18px 32px 0}
   .row[aria-current=true]{background:var(--tint-soft)}
@@ -226,7 +234,7 @@ a[aria-current] svg{fill:color-mix(in srgb,currentColor 22%,transparent)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation:none!important;transition:none!important}}
 @media print{
   body,html{overflow:visible;height:auto}
-  .side,.list,.read-bar,.pn,.page .seg,.toast,.grp{display:none!important}
+  .side,.list,.read-bar,.pn,.by,.page .seg,.toast,.grp{display:none!important}
   .app,.read,.read .scroll{position:static;display:block;overflow:visible;transform:none;visibility:visible;height:auto;padding:0;background:none;color:#000}
   .page{max-width:none}
 }

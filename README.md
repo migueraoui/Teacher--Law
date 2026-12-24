@@ -28,7 +28,7 @@ Settings > Pages > Source: Deploy from a branch > `main`, folder `/ (root)`.
 | `assets/app.js` | Search, filters, routing, reader |
 | `assets/style.css` | Layout and colours (tokens at the top) |
 | `assets/laws.js` | The texts, one article per line, plus corps, topics and the grade table |
-| `pdf/` | The two original Journal officiel issues |
+| `pdf/` | The two original Journal officiel issues (`jo-*.pdf`) and one file per text and language for the download tab |
 | `sw.js` | Offline support. Raise the version in `CACHE` if you rename files |
 
 ## Edit or add an article

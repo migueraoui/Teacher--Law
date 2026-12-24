@@ -1,5 +1,5 @@
 /* قانون الأستاذ
-   المسارات: #home  #grades  #saved  #about  #art-25-54-107  #grade-sec-1 */
+   المسارات: #home  #grades  #saved  #files  #about  #art-25-54-107  #grade-sec-1 */
 (function () {
 'use strict';
 
@@ -210,13 +210,21 @@ function grouped(list) {
   }
   return open ? o + '</div></section>' : '';
 }
+/* ملفات التحميل: صفحات كل نص مقتطعة من عدد الجريدة الرسمية */
+const FILES = [['25-54', 'ar', 44, 386], ['25-54', 'fr', 42, 272], ['25-55', 'ar', 2, 51], ['25-55', 'fr', 2, 35], ['08-04', 'ar', 12, 152]];
+const BY = '<footer class="by"><b lang="en" dir="ltr">Made by Ilyes Dev</b><span>ادعوا لنا بالخير</span></footer>';
+function filesHTML() {
+  return docs.map(d => `<section class="grp"><h2>${numbers(esc(d.name))}<small>${esc(d.title)}</small></h2><div class="cells">${FILES.filter(f => f[0] === d.id).map(([id, l, p, sz]) =>
+    `<a class="row plain get" href="${PDF}${id}-${l}.pdf" download="${esc(d.name)}${l === 'fr' ? ' (Français)' : ''}.pdf"><span class="tx"><span class="t">${l === 'fr' ? 'النسخة الفرنسية' : 'النسخة العربية'}</span><span class="d">ملف PDF من ${countOf(p, 'صفحة واحدة', 'صفحتين', 'صفحات', 'صفحة')}، ${sz} كيلوبايت</span></span>${ic('down')}</a>`).join('')}</div></section>`).join('')
+    + '<p class="foot">صفحات أصلية من الجريدة الرسمية، جاهزة للطباعة.</p>';
+}
 const IDEAS = ['الترقية على أساس الشهادة', 'النصاب الأسبوعي', 'العطلة السنوية', 'التربص والترسيم', 'حركة النقل', 'تعويض التأهيل', 'الماستر', 'الأخطاء المهنية'];
 let focused = false;
 
 function renderList(keepScroll) {
-  const rows = $('rows'), home = S.tab === 'home', gr = S.tab === 'grades', sv = S.tab === 'saved';
-  $('listTitle').textContent = home ? (desk.matches ? 'المواد' : 'قانون الأستاذ') : gr ? 'الرتب' : 'المحفوظات';
-  $('listBar').hidden = sv; $('docSeg').hidden = !home; $('chips').hidden = !home; $('filterBtn').hidden = !home;
+  const rows = $('rows'), home = S.tab === 'home', gr = S.tab === 'grades', sv = S.tab === 'saved', fl = S.tab === 'files';
+  $('listTitle').textContent = home ? (desk.matches ? 'المواد' : 'قانون الأستاذ') : gr ? 'الرتب' : fl ? 'تحميل النصوص' : 'المحفوظات';
+  $('listBar').hidden = sv || fl; $('docSeg').hidden = !home; $('chips').hidden = !home; $('filterBtn').hidden = !home;
   const q = $('q'); const val = gr ? S.gq : S.q;
   if (q.value !== val) q.value = val;
   q.placeholder = gr ? 'ابحث عن رتبة' : 'ابحث بكلمة أو رقم مادة';
@@ -246,7 +254,7 @@ function renderList(keepScroll) {
       html = `<div class="empty"><strong>لا مواد بهذه التصفية</strong>لا يتناول النص المختار هذا السلك أو الموضوع.<br><button type="button" data-reset>عرض كل المواد</button></div>`;
     } else {
       html = (nf ? `<p class="count">${nArts(shown)}</p>` : '') + grouped(list)
-        + `<section class="grp"><div class="cells"><a class="row plain act" href="#about"><span class="tx"><span class="t">حول النصوص ومصدرها</span></span>${ic('fwd')}</a></div></section>`;
+        + `<section class="grp"><div class="cells"><a class="row plain act" href="#about"><span class="tx"><span class="t">حول النصوص ومصدرها</span></span>${ic('fwd')}</a></div></section>` + BY;
     }
     rows.innerHTML = html;
     $('sheetShow').textContent = shown ? 'عرض ' + (shown === 2 ? 'مادتين' : nArts(shown)) : 'لا توجد مواد';
@@ -257,12 +265,15 @@ function renderList(keepScroll) {
     const g2 = grades.map(g => ({ name: g.name, rows: g.rows.filter(r => n.every(w => norm(r.name).includes(w) || String(r.cat) === w || String(r.idx) === w)) })).filter(g => g.rows.length);
     rows.innerHTML = g2.length ? g2.map(g => `<section class="grp"><h2>${esc(g.name)}</h2><div class="cells">${g.rows.map(r =>
       `<a class="row plain" href="#grade-${r.id}" data-k="g-${r.id}"><span class="tx"><span class="t">${esc(r.name)}</span><span class="d">${catText(r)}</span></span>${ic('fwd')}</a>`).join('')}</div></section>`).join('')
-      + `<p class="foot">التصنيف حسب المادة 287 من المرسوم التنفيذي <span class="num">25-54</span>.</p>`
+      + `<p class="foot">التصنيف حسب المادة 287 من المرسوم التنفيذي <span class="num">25-54</span>.</p>` + BY
       : `<div class="empty"><strong>لا رتبة بهذا الاسم</strong>جرّب: ناظر، مشرف، مقتصد، أو رقم الصنف.</div>`;
+    $('sideFilters').innerHTML = filtersHTML();
+  } else if (fl) {
+    rows.innerHTML = filesHTML() + BY;
     $('sideFilters').innerHTML = filtersHTML();
   } else {
     const list = S.saved.map(k => byKey.get(k));
-    rows.innerHTML = list.length ? `<section class="grp" style="margin-top:8px"><div class="cells">${list.map(a => rowArt(a, null, true)).join('')}</div></section><p class="foot">تُحفظ هذه القائمة على هذا الجهاز فقط.</p>`
+    rows.innerHTML = list.length ? `<section class="grp" style="margin-top:8px"><div class="cells">${list.map(a => rowArt(a, null, true)).join('')}</div></section><p class="foot">تُحفظ هذه القائمة على هذا الجهاز فقط.</p>` + BY
       : `<div class="empty"><strong>لا مواد محفوظة</strong>افتح أي مادة واضغط علامة الحفظ لتجدها هنا.</div>`;
     $('sideFilters').innerHTML = filtersHTML();
   }
@@ -325,7 +336,7 @@ function readArticle(a) {
     <div class="law" ${lang === 'fr' ? 'lang="fr" dir="ltr"' : 'lang="ar"'}>${lawHTML(a, lang, Q)}</div>
     ${tables(a)}
     <section class="grp"><div class="cells">${pdfRow(d, lang === 'fr' ? a.fp : a.pp, `النص الأصلي، الصفحة ${lang === 'fr' ? a.fp - 44 : a.pg}`, esc(d.jo) + (lang === 'fr' ? '، النسخة الفرنسية' : ''))}</div></section>
-    <nav class="pn" aria-label="التنقل بين المواد">${step(prev, 'السابقة')}${step(next, 'التالية')}</nav>`;
+    <nav class="pn" aria-label="التنقل بين المواد">${step(prev, 'السابقة')}${step(next, 'التالية')}</nav>${BY}`;
   $('readBarTitle').textContent = 'المادة ' + a.n;
   $('acts').hidden = false;
   const on = S.saved.includes(key(a));
@@ -346,7 +357,7 @@ function readGrade(r) {
     ${list('الالتحاق بهذه الرتبة', r.join)}
     ${list('الترقية من هذه الرتبة', r.next)}
     ${list('الإدماج', r.integ, 'أحكام انتقالية تخص الموظفين الذين كانوا في الخدمة عند صدور المرسوم.')}
-    <section class="grp"><h2>العلاوات والتعويضات</h2><dl class="cells">${r.pay.map(p => `<div class="kv tall"><dt>${esc(p[0])}</dt><dd>${esc(p[1])}${ref(p[2], '25-55')}</dd></div>`).join('')}</dl><p class="note">حسب المرسوم التنفيذي <span class="num">25-55</span>.</p></section>`;
+    <section class="grp"><h2>العلاوات والتعويضات</h2><dl class="cells">${r.pay.map(p => `<div class="kv tall"><dt>${esc(p[0])}</dt><dd>${esc(p[1])}${ref(p[2], '25-55')}</dd></div>`).join('')}</dl><p class="note">حسب المرسوم التنفيذي <span class="num">25-55</span>.</p></section>${BY}`;
   $('readBarTitle').textContent = r.name.length < 30 ? r.name : '';
   $('acts').hidden = true;
   document.title = r.name + ' | قانون الأستاذ';
@@ -358,7 +369,7 @@ function readAbout() {
       <a class="row plain act" href="#home" data-openDoc="${d.id}"><span class="tx"><span class="t">${esc(d.name).replace(/\d+-\d+/, '<span class="num">$&</span>')}</span><span class="d">${d.date}، ${nArts(d.count)}${d.fr ? '، بالعربية والفرنسية' : ''}</span></span>${ic('fwd')}</a>
       ${pdfRow(d, d.id === '08-04' ? 7 : d.id === '25-55' ? 45 : 1, 'النص الأصلي', esc(d.jo))}</div></section>`).join('')}
     <div class="law" style="--fs:17px"><p>هذا الموقع ليس موقعا رسميا. النصوص معروضة كما صدرت في العددين المذكورين، دون أي تعديل صدر بعدهما. إذا وجدت اختلافا، فالمرجع هو الجريدة الرسمية.</p>
-    <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>`;
+    <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>${BY}`;
   $('readBarTitle').textContent = 'النصوص ومصدرها';
   $('acts').hidden = true;
   document.title = 'قانون الأستاذ';
@@ -369,7 +380,7 @@ let depth = 0, lastRow = null;
 function setHash(h) { try { history.replaceState(null, '', '#' + h); } catch (e) { location.replace('#' + h); } }
 function route(first) {
   let h = decodeURIComponent(location.hash.slice(1)); let m;
-  const tab = { home: 1, grades: 1, saved: 1 }[h] ? h : '';
+  const tab = { home: 1, grades: 1, saved: 1, files: PDF ? 1 : 0 }[h] ? h : '';
   if (tab || !h) {
     const changed = (tab || 'home') !== S.tab; S.tab = tab || 'home'; S.open = '';
     if (changed || first) renderList();
@@ -385,7 +396,7 @@ function route(first) {
   else if ((m = h.match(/^grade-([a-z0-9-]+)$/)) && gradeOf.has(m[1])) { S.open = h; readGrade(gradeOf.get(m[1])); }
   else if (h === 'about') { S.open = h; readAbout(); }
   else { setHash('home'); return route(first); }
-  $('backTxt').textContent = { home: S.q ? 'النتائج' : 'المواد', grades: 'الرتب', saved: 'المحفوظات' }[S.tab];
+  $('backTxt').textContent = { home: S.q ? 'النتائج' : 'المواد', grades: 'الرتب', saved: 'المحفوظات', files: 'تحميل' }[S.tab];
   $('readScroll').scrollTop = 0; $('readBar').classList.remove('stuck');
   app.classList.add('reading');
   markCurrent();
@@ -476,7 +487,7 @@ $('sizeBtn').addEventListener('click', () => { S.size = (S.size + 1) % SIZES.len
 $('listScroll').addEventListener('scroll', e => $('listBar').classList.toggle('stuck', e.target.scrollTop > 58), { passive: true });
 $('readScroll').addEventListener('scroll', e => $('readBar').classList.toggle('stuck', e.target.scrollTop > 48), { passive: true });
 addEventListener('keydown', e => {
-  if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); if (S.tab === 'saved') { S.tab = 'home'; renderList(); } $('q').focus(); }
+  if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); if (S.tab === 'saved' || S.tab === 'files') { S.tab = 'home'; renderList(); } $('q').focus(); }
   if (e.key === 'Escape' && document.activeElement === $('q')) $('q').blur();
 });
 if (wide.addEventListener) {
@@ -486,6 +497,7 @@ if (wide.addEventListener) {
 
 /* ---------- البداية ---------- */
 setSize();
+if (!PDF) document.querySelectorAll('[data-tab=files]').forEach(x => x.remove());
 app.classList.add('still');
 route(true);
 requestAnimationFrame(() => requestAnimationFrame(() => app.classList.remove('still')));
