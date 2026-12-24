@@ -64,7 +64,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;box-shadow:0 0 0 1.5
 .read{z-index:2;transform:translateX(-100%);visibility:hidden;transition:transform .38s var(--ease),visibility 0s .38s}
 .list{transition:transform .38s var(--ease)}
 .app.reading .read{transform:none;visibility:visible;transition:transform .38s var(--ease),visibility 0s}
-.app.reading .list{transform:translateX(26%)}
+.app.reading .list{transform:translateX(26%);visibility:hidden;transition:transform .38s var(--ease),visibility 0s .38s}
 .app.still .read,.app.still .list{transition:none}
 
 /* ---- القائمة ---- */
