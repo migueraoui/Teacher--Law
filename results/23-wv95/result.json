@@ -1,0 +1,162 @@
+[
+[
+"device",
+true,
+"6.0 webview versionName=95.0.4638.78 "
+],
+[
+"install",
+true,
+""
+],
+[
+"INFO script cannot read this WebView, using fixed positions",
+true,
+""
+],
+[
+"home shows articles",
+true,
+""
+],
+[
+"article opens",
+false,
+""
+],
+[
+"back returns to the list",
+true,
+""
+],
+[
+"search 107",
+false,
+""
+],
+[
+"article 107 opens",
+true,
+""
+],
+[
+"article saved",
+false,
+""
+],
+[
+"share sheet opens",
+true,
+"mResumedActivity: ActivityRecord{4fcc3bf u0 com.android.messaging/.ui.conversationlist.ShareIntentActivity t3}"
+],
+[
+"PDF viewer opens",
+true,
+"mResumedActivity: ActivityRecord{6eb1d08 u0 io.github.migueraoui.teacherlaw/.PdfActivity t2}"
+],
+[
+"PDF page has text",
+true,
+"0.092"
+],
+[
+"PDF title and buttons",
+true,
+""
+],
+[
+"PDF can be shared",
+true,
+"mResumedActivity: ActivityRecord{9117576 u0 android/com.android.internal.app.ChooserActivity t2}"
+],
+[
+"viewer still open",
+true,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+false,
+""
+],
+[
+"storage permission asked",
+true,
+""
+],
+[
+"PDF saved in Downloads",
+true,
+"-rw-rw---- root     sdcard_rw   395692 2026-12-24 12:14 المرسوم التنفيذي رقم 25-54.pdf\r\n"
+],
+[
+"back from tab goes home",
+false,
+""
+],
+[
+"back on home leaves the app",
+true,
+"mResumedActivity: ActivityRecord{6a9108a u0 com.android.launcher3/.Launcher t1}"
+],
+[
+"opens again",
+true,
+""
+],
+[
+"works without internet",
+true,
+"0.0"
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+true,
+"b9e&quot;</string>\r\n    <string name=\"tag1\">W/&quot;6b2d0008-4980&quot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d0008-9762&quot;</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+true,
+"uot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d000a-9762&quot;</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <string name=\"next\">b81e32c89d7978238a5999e856dd8b42</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n"
+],
+[
+"and uses it on next open",
+true,
+"978238a5999e856dd8b42</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d0008-9762&quot;</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n0\r\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Performing Push Install\n\tpkg: /data/local/tmp/newer.apk\r\nSuccess\r\nout/newer.apk: 1 file pushed, 0 skipped. 2533.6 MB/s (2354342 bytes in 0.001s)\n"
+],
+[
+"saved articles are kept",
+false,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]

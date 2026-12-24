@@ -1,0 +1,152 @@
+[
+[
+"device",
+true,
+"5.0.2 webview versionName=95.0.4638.78 "
+],
+[
+"install",
+true,
+""
+],
+[
+"home shows articles",
+false,
+"??????? ??????? | ??????? | ??????? ??????? | ????? | ???? | ???? | ??????? | ????????? | ???????? | ???????"
+],
+[
+"article opens",
+false,
+""
+],
+[
+"back returns to the list",
+false,
+""
+],
+[
+"search 107",
+false,
+""
+],
+[
+"article 107 opens",
+false,
+""
+],
+[
+"article saved",
+false,
+""
+],
+[
+"share sheet opens",
+true,
+"mResumedActivity: ActivityRecord{3beaaf1d u0 com.android.quicksearchbox/.SearchActivity t3}"
+],
+[
+"PDF viewer opens",
+false,
+"mResumedActivity: ActivityRecord{1956f6a0 u0 io.github.migueraoui.teacherlaw/.MainActivity t2}"
+],
+[
+"PDF page has text",
+true,
+"0.065"
+],
+[
+"PDF title and buttons",
+false,
+""
+],
+[
+"PDF can be shared",
+true,
+"mResumedActivity: ActivityRecord{1956f6a0 u0 io.github.migueraoui.teacherlaw/.MainActivity t2}"
+],
+[
+"viewer still open",
+false,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+false,
+""
+],
+[
+"PDF saved in Downloads",
+false,
+""
+],
+[
+"back from tab goes home",
+false,
+""
+],
+[
+"back on home leaves the app",
+true,
+"mResumedActivity: ActivityRecord{3f0c1f92 u0 com.android.launcher/com.android.launcher2.Launcher t1}"
+],
+[
+"opens again",
+true,
+""
+],
+[
+"works without internet",
+true,
+"0.0"
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+true,
+"b9e&quot;</string>\r\n    <string name=\"tag1\">W/&quot;6b2d000a-4980&quot;</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d0008-9762&quot;</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+true,
+"uot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d0008-9762&quot;</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <string name=\"next\">b81e32c89d7978238a5999e856dd8b42</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n"
+],
+[
+"and uses it on next open",
+true,
+"978238a5999e856dd8b42</string>\r\n    <string name=\"tag3\">W/&quot;6b2d0008-9a56e&quot;</string>\r\n    <string name=\"tag2\">W/&quot;6b2d000a-9762&quot;</string>\r\n    <int name=\"code\" value=\"2\" />\r\n</map>\r\n0\r\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Performing Push Install\n\tpkg: /data/local/tmp/newer.apk\r\nSuccess\r\nout/newer.apk: 1 file pushed, 0 skipped. 1545.3 MB/s (2354342 bytes in 0.001s)\n"
+],
+[
+"saved articles are kept",
+false,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]

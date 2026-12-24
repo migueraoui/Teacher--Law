@@ -1,0 +1,15 @@
+[53,302][663,383] get.TextView Make yourself at home
+[53,396][1027,449] get.TextView You can put your favorite apps here.
+[53,1400][1027,1453] get.TextView To see all your apps, touch the circle.
+[808,1627][1054,1755] idget.Button OK
+[0,341][69,1435] id.view.View Home screen 2
+[67,341][1012,1435] id.view.View Home screen 3
+[319,362][760,888] dgetHostView Analog clock
+[340,383][739,867] id.view.View 12:12
+[1010,341][1080,1435] id.view.View Home screen 4
+[32,98][1048,202] LinearLayout Search
+[110,1605][278,1773] get.TextView Phone Phone
+[283,1605][451,1773] get.TextView Contacts Contacts
+[456,1605][624,1773] get.TextView Apps
+[629,1605][797,1773] get.TextView Messaging Messaging
+[802,1605][970,1773] get.TextView Browser Browser

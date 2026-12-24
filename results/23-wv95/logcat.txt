@@ -1,0 +1,271 @@
+12-24 12:15:35.015  5520  5520 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:35.016  5520  5520 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:35.037  5520  5520 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 12:15:35.039  2887  4917 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 12:15:35.054  2887  3098 I ActivityManager: Start proc 5529:io.github.migueraoui.teacherlaw/u0a56 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 12:15:35.111  5529  5529 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-1/lib/x86
+12-24 12:15:35.121  5529  5529 I WebViewFactory: Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+12-24 12:15:35.122  5529  5529 E webviewchromiumloader: Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+12-24 12:15:35.122  5529  5529 W WebViewFactory: failed to load with relro file, proceeding without
+12-24 12:15:35.187  5529  5549 W chromium: [WARNING:dns_config_service_android.cc(153)] Failed to read DnsConfig.
+12-24 12:15:35.204  5529  5529 E chromium: [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/user/0/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+12-24 12:15:35.461  2887  2919 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +418ms
+12-24 12:15:35.461  5520  5520 D AndroidRuntime: Shutting down VM
+12-24 12:15:38.741  5581  5581 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:38.742  5581  5581 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:38.762  5581  5581 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:15:39.779  5581  5581 D AndroidRuntime: Shutting down VM
+12-24 12:15:41.061  5593  5593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:41.062  5593  5593 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:41.082  5593  5593 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:15:42.278  5593  5593 D AndroidRuntime: Shutting down VM
+12-24 12:15:42.578  5605  5605 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:42.579  5605  5605 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:42.599  5605  5605 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:15:43.615  5605  5605 D AndroidRuntime: Shutting down VM
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:200)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:204)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:180)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:104)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:89)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:251)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: Error reporting crash
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.os.BinderProxy.transact(Binder.java:503)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:123)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:55)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2606)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2605)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:34)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at android.app.ActivityManagerNative.getDefault(ActivityManagerNative.java:84)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$UncaughtHandler.uncaughtException(RuntimeInit.java:90)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:693)
+12-24 12:15:43.616  5605  5605 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:690)
+12-24 12:15:44.695  5618  5618 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:44.696  5618  5618 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:44.716  5618  5618 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:15:45.732  5618  5618 D AndroidRuntime: Shutting down VM
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:200)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:204)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:180)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:104)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:89)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:251)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: Error reporting crash
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.os.BinderProxy.transact(Binder.java:503)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:123)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:55)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2606)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2605)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:34)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at android.app.ActivityManagerNative.getDefault(ActivityManagerNative.java:84)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$UncaughtHandler.uncaughtException(RuntimeInit.java:90)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:693)
+12-24 12:15:45.732  5618  5618 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:690)
+12-24 12:15:45.816  5631  5631 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:45.817  5631  5631 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:45.837  5631  5631 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 12:15:45.843  5631  5631 D AndroidRuntime: Shutting down VM
+12-24 12:15:48.123  5640  5640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:48.124  5640  5640 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:48.145  5640  5640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:15:49.170  5640  5640 D AndroidRuntime: Shutting down VM
+12-24 12:15:49.452  5652  5652 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:15:49.453  5652  5652 D AndroidRuntime: CheckJNI is OFF
+12-24 12:15:49.473  5652  5652 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 12:15:49.477  5652  5652 D AndroidRuntime: Shutting down VM
+12-24 12:16:03.273  5663  5663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:03.273  5663  5663 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:03.293  5663  5663 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 12:16:03.294  2887  2904 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10056 user=0: from pid 5663
+12-24 12:16:03.294  2887  2904 I ActivityManager: Killing 5529:io.github.migueraoui.teacherlaw/u0a56 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 12:16:03.298  2887  2981 W InputDispatcher: channel 'd71bc86 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-24 12:16:03.298  2887  2981 E InputDispatcher: channel 'd71bc86 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-24 12:16:03.298  2887  3343 I WindowState: WIN DEATH: Window{d71bc86 u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 12:16:03.298  2887  3343 W InputDispatcher: Attempted to unregister already unregistered input channel 'd71bc86 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)'
+12-24 12:16:03.354  2887  2904 W ActivityManager: Force removing ActivityRecord{c73af05 u0 io.github.migueraoui.teacherlaw/.MainActivity t6}: app died, no saved state
+12-24 12:16:03.356  2887  4916 W ActivityManager: Spurious death for ProcessRecord{fe39ad3 0:io.github.migueraoui.teacherlaw/u0a56}, curProc for 5529: null
+12-24 12:16:03.357  5663  5663 D AndroidRuntime: Shutting down VM
+12-24 12:16:03.634  5673  5673 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:03.635  5673  5673 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:03.657  5673  5673 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 12:16:03.659  2887  3469 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 12:16:03.673  2887  3092 I ActivityManager: Start proc 5682:io.github.migueraoui.teacherlaw/u0a56 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 12:16:03.709  5682  5682 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-1/lib/x86
+12-24 12:16:03.732  5682  5682 I WebViewFactory: Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+12-24 12:16:03.737  5682  5682 E webviewchromiumloader: Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+12-24 12:16:03.737  5682  5682 W WebViewFactory: failed to load with relro file, proceeding without
+12-24 12:16:03.819  5682  5701 W chromium: [WARNING:dns_config_service_android.cc(153)] Failed to read DnsConfig.
+12-24 12:16:03.824  5682  5682 E chromium: [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/user/0/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+12-24 12:16:04.071  2887  2919 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +409ms
+12-24 12:16:04.071  5673  5673 D AndroidRuntime: Shutting down VM
+12-24 12:16:07.351  5734  5734 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:07.351  5734  5734 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:07.372  5734  5734 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:08.389  5734  5734 D AndroidRuntime: Shutting down VM
+12-24 12:16:09.681  5746  5746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:09.682  5746  5746 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:09.702  5746  5746 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:10.891  5746  5746 D AndroidRuntime: Shutting down VM
+12-24 12:16:14.208  5767  5767 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:14.209  5767  5767 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:14.228  5767  5767 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-24 12:16:14.256  2887  2925 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl1882116078.tmp/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86 vmSafeMode=false debuggable=false oatDir = /data/app/vmdl1882116078.tmp/oat
+12-24 12:16:14.283  2887  2908 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10056 user=-1: uninstall pkg
+12-24 12:16:14.283  2887  2908 I ActivityManager: Killing 5682:io.github.migueraoui.teacherlaw/u0a56 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 12:16:14.289  2887  2925 I PackageManager: Package io.github.migueraoui.teacherlaw codePath changed from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2; Retaining data and using new
+12-24 12:16:14.290  2887  2925 W PackageManager: Code path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+12-24 12:16:14.290  2887  2925 W PackageManager: Resource path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+12-24 12:16:14.290  2887  2981 W InputDispatcher: channel 'bab657a io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-24 12:16:14.290  2887  2981 E InputDispatcher: channel 'bab657a io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-24 12:16:14.290  2887  3098 I WindowState: WIN DEATH: Window{bab657a u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 12:16:14.290  2887  3098 W InputDispatcher: Attempted to unregister already unregistered input channel 'bab657a io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)'
+12-24 12:16:14.306  2887  2908 W ActivityManager: Force removing ActivityRecord{2df8509 u0 io.github.migueraoui.teacherlaw/.MainActivity t7}: app died, no saved state
+12-24 12:16:14.321  2887  2908 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10056 user=-1: replace pkg
+12-24 12:16:14.322  2887  4917 W ActivityManager: Spurious death for ProcessRecord{e8504ef 0:io.github.migueraoui.teacherlaw/u0a56}, curProc for 5682: null
+12-24 12:16:14.333  2887  2925 W PackageManager: Couldn't remove dex file for package:  at location /data/app/io.github.migueraoui.teacherlaw-1/base.apk, retcode=-1
+12-24 12:16:14.333  2887  2925 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10056 user=0: pkg removed
+12-24 12:16:14.334  5767  5767 I AndroidRuntime: VM exiting with result code 0.
+12-24 12:16:14.465  5785  5785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:14.466  5785  5785 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:14.494  5785  5785 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 12:16:14.499  2887  4917 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 12:16:14.716  2887  3469 I ActivityManager: Start proc 5795:io.github.migueraoui.teacherlaw/u0a56 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 12:16:14.740  5795  5795 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-2/lib/x86
+12-24 12:16:14.754  5795  5795 I WebViewFactory: Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+12-24 12:16:14.754  5795  5795 E webviewchromiumloader: Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+12-24 12:16:14.754  5795  5795 W WebViewFactory: failed to load with relro file, proceeding without
+12-24 12:16:14.801  5795  5814 W chromium: [WARNING:dns_config_service_android.cc(153)] Failed to read DnsConfig.
+12-24 12:16:14.808  5795  5795 E chromium: [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/user/0/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+12-24 12:16:15.075  2887  2919 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +370ms
+12-24 12:16:15.076  5785  5785 D AndroidRuntime: Shutting down VM
+12-24 12:16:18.359  5847  5847 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:18.360  5847  5847 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:18.379  5847  5847 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:19.398  5847  5847 D AndroidRuntime: Shutting down VM
+12-24 12:16:20.684  5859  5859 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:20.685  5859  5859 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:20.705  5859  5859 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:21.896  5859  5859 D AndroidRuntime: Shutting down VM
+12-24 12:16:22.197  5871  5871 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:22.198  5871  5871 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:22.218  5871  5871 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:23.235  5871  5871 D AndroidRuntime: Shutting down VM
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:200)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:204)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:180)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:104)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:89)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:251)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: Error reporting crash
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.os.BinderProxy.transact(Binder.java:503)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:123)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:55)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2606)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2605)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:34)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at android.app.ActivityManagerNative.getDefault(ActivityManagerNative.java:84)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$UncaughtHandler.uncaughtException(RuntimeInit.java:90)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:693)
+12-24 12:16:23.236  5871  5871 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:690)
+12-24 12:16:24.316  5883  5883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:24.317  5883  5883 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:24.337  5883  5883 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:25.358  5883  5883 D AndroidRuntime: Shutting down VM
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:200)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:204)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:180)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:104)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:129)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:89)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:99)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:251)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: Error reporting crash
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.os.BinderProxy.transact(Binder.java:503)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:123)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:55)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2606)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.app.ActivityManagerNative$1.create(ActivityManagerNative.java:2605)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:34)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at android.app.ActivityManagerNative.getDefault(ActivityManagerNative.java:84)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$UncaughtHandler.uncaughtException(RuntimeInit.java:90)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:693)
+12-24 12:16:25.359  5883  5883 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:690)
+12-24 12:16:25.445  5896  5896 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:25.446  5896  5896 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:25.466  5896  5896 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 12:16:25.469  5896  5896 D AndroidRuntime: Shutting down VM
+12-24 12:16:27.754  5905  5905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:27.755  5905  5905 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:27.776  5905  5905 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:28.791  5905  5905 I AccessibilityNodeInfoDumper: Null child 0/2, parent: android.view.accessibility.AccessibilityNodeInfo@7ec4; boundsInParent: Rect(0, 0 - 413, 661); boundsInScreen: Rect(0, 63 - 1084, 1796); packageName: io.github.migueraoui.teacherlaw; className: android.view.View; text: القائمة; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_UNKNOWN - null, AccessibilityAction: ACTION_UNKNOWN - null]
+12-24 12:16:28.791  5905  5905 I AccessibilityNodeInfoDumper: Null child 0/4, parent: android.view.accessibility.AccessibilityNodeInfo@7ffa; boundsInParent: Rect(0, 604 - 413, 661); boundsInScreen: Rect(0, 1648 - 1084, 1796); packageName: io.github.migueraoui.teacherlaw; className: android.view.View; text: الأقسام; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_UNKNOWN - null, AccessibilityAction: ACTION_UNKNOWN - null]
+12-24 12:16:28.791  5905  5905 I AccessibilityNodeInfoDumper: Null child 2/4, parent: android.view.accessibility.AccessibilityNodeInfo@7ffa; boundsInParent: Rect(0, 604 - 413, 661); boundsInScreen: Rect(0, 1648 - 1084, 1796); packageName: io.github.migueraoui.teacherlaw; className: android.view.View; text: الأقسام; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_UNKNOWN - null, AccessibilityAction: ACTION_UNKNOWN - null]
+12-24 12:16:28.796  5905  5905 D AndroidRuntime: Shutting down VM
+12-24 12:16:30.078  5917  5917 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 12:16:30.079  5917  5917 D AndroidRuntime: CheckJNI is OFF
+12-24 12:16:30.099  5917  5917 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 12:16:31.116  5917  5917 I AccessibilityNodeInfoDumper: Null child 0/1, parent: android.view.accessibility.AccessibilityNodeInfo@7af9; boundsInParent: Rect(0, 0 - 413, 661); boundsInScreen: Rect(0, 63 - 1084, 1796); packageName: io.github.migueraoui.teacherlaw; className: android.view.View; text: ; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: app; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_UNKNOWN - null, AccessibilityAction: ACTION_UNKNOWN - null]
+12-24 12:16:31.117  5917  5917 I AccessibilityNodeInfoDumper: Null child 1/2, parent: android.view.accessibility.AccessibilityNodeInfo@7a7d; boundsInParent: Rect(0, 0 - 413, 661); boundsInScreen: Rect(0, 63 - 1084, 1796); packageName: io.github.migueraoui.teacherlaw; className: android.webkit.WebView; text: التشريع المدرسي; error: null; maxTextLength: -1; contentDescription: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_UNKNOWN - null, AccessibilityAction: ACTION_UNKNOWN - null]
+12-24 12:16:31.123  5917  5917 D AndroidRuntime: Shutting down VM
