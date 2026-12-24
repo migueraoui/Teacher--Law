@@ -1,0 +1,63 @@
+name: android
+on: { push: { branches: [app-test], paths-ignore: ['results/**'] } }
+permissions: { contents: write }
+concurrency: { group: android, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: main, path: site }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q aapt apksigner zipalign dalvik-exchange libandroid-23-java android-framework-res
+      - name: Test builds signed with a throwaway key
+        run: |
+          mkdir -p /tmp/k out && echo PASSWORD=throwaway > /tmp/k/key.properties
+          keytool -genkeypair -keystore /tmp/k/release.p12 -storetype PKCS12 -alias app -keyalg RSA -keysize 2048 -validity 30 -storepass throwaway -dname CN=test
+          export KEY=/tmp/k; chmod +x app/build.sh
+          # newer: same app, higher version number
+          cp -r app newer; sed -i 's/versionCode="1"/versionCode="2"/' newer/AndroidManifest.xml; OUT=$PWD/out/newer.apk newer/build.sh $PWD/site
+          # older: an out-of-date copy of the site inside, so the live site is an update for it
+          cp -r site oldsite; sed -i 's/ادعوا لنا بالخير/OLDCOPY/' oldsite/assets/app.js; grep -c OLDCOPY oldsite/assets/app.js; OUT=$PWD/out/older.apk app/build.sh $PWD/oldsite
+          # probe: opens even on a WebView below the supported version
+          cp -r app probe; sed -i 's/MIN_WEBVIEW = [0-9]*/MIN_WEBVIEW = 0/' probe/src/io/github/migueraoui/teacherlaw/MainActivity.java; OUT=$PWD/out/probe.apk probe/build.sh $PWD/site
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with: { name: builds, path: out }
+  test:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { api: [21, 22, 23, 24, 26, 28, 29, 30, 31, 33, 34, 35, 36] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: builds, path: out }
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm && pip install pillow
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
+          script: python3 test.py ${{ matrix.api }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "r-${{ matrix.api }}", path: results }
+  collect:
+    needs: test
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: app-test }
+      - uses: actions/download-artifact@v4
+        with: { pattern: r-*, path: in }
+      - run: |
+          rm -rf results; mkdir results; cp -r in/*/* results/; rm -rf in
+          git config user.name test; git config user.email test@users.noreply.github.com
+          git add -A results; git commit -q -m "Results of ${{ github.sha }}"; git push

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#f2f2f7</color>
+    <color name="cell">#ffffff</color>
+    <color name="ink">#000000</color>
+    <color name="ink2">#66666c</color>
+    <color name="tint">#17624a</color>
+    <color name="on_tint">#ffffff</color>
+    <color name="icon_bg">#17624a</color>
+    <color name="bars_old">#0f4736</color>
+</resources>
