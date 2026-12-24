@@ -92,7 +92,10 @@ public final class MainActivity extends Activity {
         s.setSupportZoom(false);
         s.setTextZoom(100);                                     // حجم النص يُضبط من داخل الصفحة
         Matcher m = Pattern.compile("Chrome/(\\d+)").matcher(s.getUserAgentString());
-        if (m.find() && Integer.parseInt(m.group(1)) < MIN_WEBVIEW) { web.destroy(); web = null; needWebView(hash, true); return; }
+        int engine = m.find() ? Integer.parseInt(m.group(1)) : 999;
+        if (engine < MIN_WEBVIEW) { web.destroy(); web = null; needWebView(hash, true); return; }
+        // محرّكات 2018 تترك أجزاء فارغة من الصفحة عند الرسم ببطاقة الرسوميات
+        if (engine < 74) web.setLayerType(View.LAYER_TYPE_SOFTWARE, null);
         web.addJavascriptInterface(new Bridge(), "AndroidApp");
         web.setWebViewClient(new Client());
         web.setDownloadListener(new DownloadListener() {

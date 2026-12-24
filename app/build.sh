@@ -17,7 +17,6 @@ aapt package -f -M AndroidManifest.xml -S res -A build/assets -I "$RES" -F build
 zipalign -f -p 4 build/app.apk build/aligned.apk
 KEY=${KEY:-key}
 source "$KEY/key.properties"
-V=$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' AndroidManifest.xml)
-OUT=${OUT:-build/Tachri3-Madrasi-$V.apk}
+OUT=${OUT:-build/Tachri3-Madrasi.apk}
 apksigner sign --ks "$KEY/release.p12" --ks-type PKCS12 --ks-key-alias app --ks-pass pass:"$PASSWORD" --min-sdk-version 21 --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --out "$OUT" build/aligned.apk
 apksigner verify --min-sdk-version 21 "$OUT" && ls -l "$OUT"
