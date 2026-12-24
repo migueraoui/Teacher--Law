@@ -1,4 +1,4 @@
-# قانون الأستاذ
+# التشريع المدرسي
 
 Searchable reference for Algerian teachers. Every article of three official texts, with filters by corps and topic:
 

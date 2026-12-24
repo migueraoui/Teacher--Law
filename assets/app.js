@@ -1,4 +1,4 @@
-/* قانون الأستاذ
+/* التشريع المدرسي
    المسارات: #home  #grades  #saved  #files  #about  #art-25-54-107  #grade-sec-1 */
 (function () {
 'use strict';
@@ -223,7 +223,7 @@ let focused = false;
 
 function renderList(keepScroll) {
   const rows = $('rows'), home = S.tab === 'home', gr = S.tab === 'grades', sv = S.tab === 'saved', fl = S.tab === 'files';
-  $('listTitle').textContent = home ? (desk.matches ? 'المواد' : 'قانون الأستاذ') : gr ? 'الرتب' : fl ? 'تحميل النصوص' : 'المحفوظات';
+  $('listTitle').textContent = home ? (desk.matches ? 'المواد' : 'التشريع المدرسي') : gr ? 'الرتب' : fl ? 'تحميل النصوص' : 'المحفوظات';
   $('listBar').hidden = sv || fl; $('docSeg').hidden = !home; $('chips').hidden = !home; $('filterBtn').hidden = !home;
   const q = $('q'); const val = gr ? S.gq : S.q;
   if (q.value !== val) q.value = val;
@@ -341,7 +341,7 @@ function readArticle(a) {
   $('acts').hidden = false;
   const on = S.saved.includes(key(a));
   $('saveBtn').setAttribute('aria-pressed', on); $('saveBtn').setAttribute('aria-label', on ? 'إزالة من المحفوظات' : 'حفظ المادة');
-  document.title = `المادة ${a.n} من ${d.name} | قانون الأستاذ`;
+  document.title = `المادة ${a.n} من ${d.name} | التشريع المدرسي`;
 }
 function readGrade(r) {
   const A = n => byKey.get('25-54-' + n);
@@ -360,7 +360,7 @@ function readGrade(r) {
     <section class="grp"><h2>العلاوات والتعويضات</h2><dl class="cells">${r.pay.map(p => `<div class="kv tall"><dt>${esc(p[0])}</dt><dd>${esc(p[1])}${ref(p[2], '25-55')}</dd></div>`).join('')}</dl><p class="note">حسب المرسوم التنفيذي <span class="num">25-55</span>.</p></section>${BY}`;
   $('readBarTitle').textContent = r.name.length < 30 ? r.name : '';
   $('acts').hidden = true;
-  document.title = r.name + ' | قانون الأستاذ';
+  document.title = r.name + ' | التشريع المدرسي';
 }
 function readAbout() {
   $('page').innerHTML = `<h1 tabindex="-1" id="readH">النصوص ومصدرها</h1>
@@ -372,7 +372,7 @@ function readAbout() {
     <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>${BY}`;
   $('readBarTitle').textContent = 'النصوص ومصدرها';
   $('acts').hidden = true;
-  document.title = 'قانون الأستاذ';
+  document.title = 'التشريع المدرسي';
 }
 
 /* ---------- التنقل ---------- */
@@ -388,7 +388,7 @@ function route(first) {
     app.classList.remove('reading');
     if (wide.matches && (first || !$('page').innerHTML)) readAbout();
     if (!first && !wide.matches && lastRow) { const r = document.querySelector(`#rows [data-k="${lastRow}"]`); if (r) r.focus({ preventScroll: true }); }
-    document.title = 'قانون الأستاذ';
+    document.title = 'التشريع المدرسي';
     return;
   }
   if (first) renderList();
