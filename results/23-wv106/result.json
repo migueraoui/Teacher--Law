@@ -1,0 +1,37 @@
+[
+[
+"device",
+true,
+"6.0 webview  "
+],
+[
+"install",
+true,
+""
+],
+[
+"button text",
+true,
+""
+],
+[
+"old WebView: clear message shown",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"INFO works on this old WebView anyway",
+true,
+"False"
+],
+[
+"INFO console",
+true,
+[]
+]
+]

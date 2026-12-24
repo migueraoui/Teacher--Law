@@ -1,0 +1,918 @@
+VM
+D/AndroidRuntime( 4732): 
+D/AndroidRuntime( 4732): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4732): CheckJNI is ON
+D/AndroidRuntime( 4732): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4732): Shutting down VM
+D/AndroidRuntime( 4747): 
+D/AndroidRuntime( 4747): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4747): CheckJNI is ON
+D/AndroidRuntime( 4747): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4747): Shutting down VM
+D/AndroidRuntime( 4762): 
+D/AndroidRuntime( 4762): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4762): CheckJNI is ON
+D/AndroidRuntime( 4762): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4762): Shutting down VM
+D/AndroidRuntime( 4774): 
+D/AndroidRuntime( 4774): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4774): CheckJNI is ON
+D/AndroidRuntime( 4774): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4774): Shutting down VM
+D/AndroidRuntime( 4789): 
+D/AndroidRuntime( 4789): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4789): CheckJNI is ON
+D/AndroidRuntime( 4789): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4789): Shutting down VM
+D/AndroidRuntime( 4804): 
+D/AndroidRuntime( 4804): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4804): CheckJNI is ON
+D/AndroidRuntime( 4804): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4804): Shutting down VM
+D/AndroidRuntime( 4816): 
+D/AndroidRuntime( 4816): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4816): CheckJNI is ON
+D/AndroidRuntime( 4816): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4816): Shutting down VM
+D/AndroidRuntime( 4831): 
+D/AndroidRuntime( 4831): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4831): CheckJNI is ON
+D/AndroidRuntime( 4831): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4831): Shutting down VM
+D/AndroidRuntime( 4846): 
+D/AndroidRuntime( 4846): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4846): CheckJNI is ON
+D/AndroidRuntime( 4846): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4846): Shutting down VM
+D/AndroidRuntime( 4858): 
+D/AndroidRuntime( 4858): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4858): CheckJNI is ON
+D/AndroidRuntime( 4858): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4858): Shutting down VM
+D/AndroidRuntime( 4873): 
+D/AndroidRuntime( 4873): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4873): CheckJNI is ON
+D/AndroidRuntime( 4873): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4873): Shutting down VM
+D/AndroidRuntime( 4888): 
+D/AndroidRuntime( 4888): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4888): CheckJNI is ON
+D/AndroidRuntime( 4888): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4888): Shutting down VM
+D/AndroidRuntime( 4900): 
+D/AndroidRuntime( 4900): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4900): CheckJNI is ON
+D/AndroidRuntime( 4900): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4900): Shutting down VM
+D/AndroidRuntime( 4915): 
+D/AndroidRuntime( 4915): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4915): CheckJNI is ON
+D/AndroidRuntime( 4915): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4915): Shutting down VM
+D/AndroidRuntime( 4930): 
+D/AndroidRuntime( 4930): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4930): CheckJNI is ON
+D/AndroidRuntime( 4930): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4930): Shutting down VM
+D/AndroidRuntime( 4942): 
+D/AndroidRuntime( 4942): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4942): CheckJNI is ON
+D/AndroidRuntime( 4942): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4942): Shutting down VM
+D/AndroidRuntime( 4957): 
+D/AndroidRuntime( 4957): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4957): CheckJNI is ON
+D/AndroidRuntime( 4957): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4957): Shutting down VM
+D/AndroidRuntime( 4972): 
+D/AndroidRuntime( 4972): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4972): CheckJNI is ON
+D/AndroidRuntime( 4972): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 4972): Shutting down VM
+D/AndroidRuntime( 4984): 
+D/AndroidRuntime( 4984): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4984): CheckJNI is ON
+D/AndroidRuntime( 4984): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4984): Shutting down VM
+D/AndroidRuntime( 4999): 
+D/AndroidRuntime( 4999): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 4999): CheckJNI is ON
+D/AndroidRuntime( 4999): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4999): Shutting down VM
+D/AndroidRuntime( 5014): 
+D/AndroidRuntime( 5014): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5014): CheckJNI is ON
+D/AndroidRuntime( 5014): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5014): Shutting down VM
+D/AndroidRuntime( 5026): 
+D/AndroidRuntime( 5026): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5026): CheckJNI is ON
+D/AndroidRuntime( 5026): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5026): Shutting down VM
+D/AndroidRuntime( 5041): 
+D/AndroidRuntime( 5041): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5041): CheckJNI is ON
+D/AndroidRuntime( 5041): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5041): Shutting down VM
+D/AndroidRuntime( 5056): 
+D/AndroidRuntime( 5056): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5056): CheckJNI is ON
+D/AndroidRuntime( 5056): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5056): Shutting down VM
+D/AndroidRuntime( 5068): 
+D/AndroidRuntime( 5068): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5068): CheckJNI is ON
+D/AndroidRuntime( 5068): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5068): Shutting down VM
+D/AndroidRuntime( 5083): 
+D/AndroidRuntime( 5083): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5083): CheckJNI is ON
+D/AndroidRuntime( 5083): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5083): Shutting down VM
+D/AndroidRuntime( 5098): 
+D/AndroidRuntime( 5098): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5098): CheckJNI is ON
+D/AndroidRuntime( 5098): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5098): Shutting down VM
+D/AndroidRuntime( 5110): 
+D/AndroidRuntime( 5110): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5110): CheckJNI is ON
+D/AndroidRuntime( 5110): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5110): Shutting down VM
+D/AndroidRuntime( 5125): 
+D/AndroidRuntime( 5125): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5125): CheckJNI is ON
+D/AndroidRuntime( 5125): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5125): Shutting down VM
+D/AndroidRuntime( 5140): 
+D/AndroidRuntime( 5140): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5140): CheckJNI is ON
+D/AndroidRuntime( 5140): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5140): Shutting down VM
+D/AndroidRuntime( 5152): 
+D/AndroidRuntime( 5152): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5152): CheckJNI is ON
+D/AndroidRuntime( 5152): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5152): Shutting down VM
+D/AndroidRuntime( 5167): 
+D/AndroidRuntime( 5167): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5167): CheckJNI is ON
+D/AndroidRuntime( 5167): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5167): Shutting down VM
+D/AndroidRuntime( 5182): 
+D/AndroidRuntime( 5182): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5182): CheckJNI is ON
+D/AndroidRuntime( 5182): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5182): Shutting down VM
+D/AndroidRuntime( 5194): 
+D/AndroidRuntime( 5194): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5194): CheckJNI is ON
+D/AndroidRuntime( 5194): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5194): Shutting down VM
+D/AndroidRuntime( 5209): 
+D/AndroidRuntime( 5209): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5209): CheckJNI is ON
+D/AndroidRuntime( 5209): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5209): Shutting down VM
+D/AndroidRuntime( 5224): 
+D/AndroidRuntime( 5224): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5224): CheckJNI is ON
+D/AndroidRuntime( 5224): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5224): Shutting down VM
+D/AndroidRuntime( 5254): 
+D/AndroidRuntime( 5254): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5254): CheckJNI is ON
+D/AndroidRuntime( 5254): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5254): Shutting down VM
+D/AndroidRuntime( 5269): 
+D/AndroidRuntime( 5269): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5269): CheckJNI is ON
+D/AndroidRuntime( 5269): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5269): Shutting down VM
+D/AndroidRuntime( 5284): 
+D/AndroidRuntime( 5284): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5284): CheckJNI is ON
+D/AndroidRuntime( 5284): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5284): Shutting down VM
+D/AndroidRuntime( 5299): 
+D/AndroidRuntime( 5299): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5299): CheckJNI is ON
+D/AndroidRuntime( 5299): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5299): Shutting down VM
+D/AndroidRuntime( 5316): 
+D/AndroidRuntime( 5316): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5316): CheckJNI is ON
+D/AndroidRuntime( 5316): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5316): Shutting down VM
+D/AndroidRuntime( 5331): 
+D/AndroidRuntime( 5331): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5331): CheckJNI is ON
+D/AndroidRuntime( 5331): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5331): Shutting down VM
+D/AndroidRuntime( 5359): 
+D/AndroidRuntime( 5359): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5359): CheckJNI is ON
+D/AndroidRuntime( 5359): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5359): Shutting down VM
+I/ActivityManager( 2820): moveTaskToBack: TaskRecord{f23c41c #2 A=io.github.migueraoui.teacherlaw U=0 sz=1}
+D/AndroidRuntime( 5375): 
+D/AndroidRuntime( 5375): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5375): CheckJNI is ON
+D/AndroidRuntime( 5375): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5375): Shutting down VM
+D/AndroidRuntime( 5387): 
+D/AndroidRuntime( 5387): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5387): CheckJNI is ON
+D/AndroidRuntime( 5387): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5387): Shutting down VM
+D/AndroidRuntime( 5402): 
+D/AndroidRuntime( 5402): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5402): CheckJNI is ON
+D/AndroidRuntime( 5402): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5402): Shutting down VM
+D/AndroidRuntime( 5417): 
+D/AndroidRuntime( 5417): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5417): CheckJNI is ON
+D/AndroidRuntime( 5417): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5417): Shutting down VM
+D/AndroidRuntime( 5432): 
+D/AndroidRuntime( 5432): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5432): CheckJNI is ON
+D/AndroidRuntime( 5432): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5432): Shutting down VM
+D/AndroidRuntime( 5447): 
+D/AndroidRuntime( 5447): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5447): CheckJNI is ON
+D/AndroidRuntime( 5447): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 5447): Shutting down VM
+D/AndroidRuntime( 5459): 
+D/AndroidRuntime( 5459): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5459): CheckJNI is ON
+D/AndroidRuntime( 5459): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 5459): Shutting down VM
+D/AndroidRuntime( 5477): 
+D/AndroidRuntime( 5477): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5477): CheckJNI is ON
+D/AndroidRuntime( 5477): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5477): Shutting down VM
+D/AndroidRuntime( 5492): 
+D/AndroidRuntime( 5492): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5492): CheckJNI is ON
+D/AndroidRuntime( 5492): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5492): Shutting down VM
+D/AndroidRuntime( 5507): 
+D/AndroidRuntime( 5507): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5507): CheckJNI is ON
+D/AndroidRuntime( 5507): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5507): Shutting down VM
+D/AndroidRuntime( 5522): 
+D/AndroidRuntime( 5522): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5522): CheckJNI is ON
+D/AndroidRuntime( 5522): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5522): Shutting down VM
+D/AndroidRuntime( 5537): 
+D/AndroidRuntime( 5537): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5537): CheckJNI is ON
+D/AndroidRuntime( 5537): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 5537): Shutting down VM
+D/AndroidRuntime( 5549): 
+D/AndroidRuntime( 5549): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5549): CheckJNI is ON
+D/AndroidRuntime( 5549): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5549): Shutting down VM
+D/AndroidRuntime( 5564): 
+D/AndroidRuntime( 5564): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5564): CheckJNI is ON
+D/AndroidRuntime( 5564): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5564): Shutting down VM
+D/AndroidRuntime( 5579): 
+D/AndroidRuntime( 5579): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5579): CheckJNI is ON
+D/AndroidRuntime( 5579): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5579): Shutting down VM
+D/AndroidRuntime( 5594): 
+D/AndroidRuntime( 5594): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5594): CheckJNI is ON
+D/AndroidRuntime( 5594): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 5594): Shutting down VM
+D/AndroidRuntime( 5606): 
+D/AndroidRuntime( 5606): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5606): CheckJNI is ON
+D/AndroidRuntime( 5606): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5606): Shutting down VM
+D/AndroidRuntime( 5621): 
+D/AndroidRuntime( 5621): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5621): CheckJNI is ON
+D/AndroidRuntime( 5621): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5621): Shutting down VM
+D/AndroidRuntime( 5636): 
+D/AndroidRuntime( 5636): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5636): CheckJNI is ON
+D/AndroidRuntime( 5636): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5636): Shutting down VM
+I/ActivityManager( 2820): moveTaskToBack: TaskRecord{f23c41c #2 A=io.github.migueraoui.teacherlaw U=0 sz=1}
+D/AndroidRuntime( 5652): 
+D/AndroidRuntime( 5652): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5652): CheckJNI is ON
+D/AndroidRuntime( 5652): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 5652): Shutting down VM
+D/AndroidRuntime( 5664): 
+D/AndroidRuntime( 5664): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5664): CheckJNI is ON
+D/AndroidRuntime( 5664): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5664): Shutting down VM
+D/AndroidRuntime( 5679): 
+D/AndroidRuntime( 5679): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5679): CheckJNI is ON
+D/AndroidRuntime( 5679): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5679): Shutting down VM
+D/AndroidRuntime( 5694): 
+D/AndroidRuntime( 5694): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5694): CheckJNI is ON
+D/AndroidRuntime( 5694): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5694): Shutting down VM
+I/ActivityManager( 2820): moveTaskToBack: TaskRecord{f23c41c #2 A=io.github.migueraoui.teacherlaw U=0 sz=1}
+D/AndroidRuntime( 5709): 
+D/AndroidRuntime( 5709): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5709): CheckJNI is ON
+D/AndroidRuntime( 5709): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 5709): Shutting down VM
+D/AndroidRuntime( 5721): 
+D/AndroidRuntime( 5721): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5721): CheckJNI is ON
+D/AndroidRuntime( 5721): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5721): Shutting down VM
+D/AndroidRuntime( 5736): 
+D/AndroidRuntime( 5736): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5736): CheckJNI is ON
+D/AndroidRuntime( 5736): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5736): Shutting down VM
+D/AndroidRuntime( 5751): 
+D/AndroidRuntime( 5751): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5751): CheckJNI is ON
+D/AndroidRuntime( 5751): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5751): Shutting down VM
+I/ActivityManager( 2820): moveTaskToBack: TaskRecord{f23c41c #2 A=io.github.migueraoui.teacherlaw U=0 sz=1}
+D/AndroidRuntime( 5767): 
+D/AndroidRuntime( 5767): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5767): CheckJNI is ON
+D/AndroidRuntime( 5767): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 5767): Shutting down VM
+D/AndroidRuntime( 5779): 
+D/AndroidRuntime( 5779): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5779): CheckJNI is ON
+D/AndroidRuntime( 5779): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5779): Shutting down VM
+D/AndroidRuntime( 5794): 
+D/AndroidRuntime( 5794): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5794): CheckJNI is ON
+D/AndroidRuntime( 5794): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5794): Shutting down VM
+D/AndroidRuntime( 5809): 
+D/AndroidRuntime( 5809): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5809): CheckJNI is ON
+D/AndroidRuntime( 5809): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5809): Shutting down VM
+D/AndroidRuntime( 5829): 
+D/AndroidRuntime( 5829): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5829): CheckJNI is ON
+D/AndroidRuntime( 5829): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5829): Shutting down VM
+D/AndroidRuntime( 5844): 
+D/AndroidRuntime( 5844): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5844): CheckJNI is ON
+D/AndroidRuntime( 5844): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5844): Shutting down VM
+D/AndroidRuntime( 5859): 
+D/AndroidRuntime( 5859): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5859): CheckJNI is ON
+D/AndroidRuntime( 5859): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5859): Shutting down VM
+D/AndroidRuntime( 5874): 
+D/AndroidRuntime( 5874): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5874): CheckJNI is ON
+D/AndroidRuntime( 5874): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5874): Shutting down VM
+D/AndroidRuntime( 5896): 
+D/AndroidRuntime( 5896): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5896): CheckJNI is ON
+D/AndroidRuntime( 5896): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5896): Shutting down VM
+I/ActivityManager( 2820): moveTaskToBack: TaskRecord{f23c41c #2 A=io.github.migueraoui.teacherlaw U=0 sz=1}
+I/AndroidRuntime( 5896): NOTE: attach of thread 'Binder_1' failed
+D/AndroidRuntime( 5907): 
+D/AndroidRuntime( 5907): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5907): CheckJNI is ON
+D/AndroidRuntime( 5907): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5907): Shutting down VM
+D/AndroidRuntime( 5922): 
+D/AndroidRuntime( 5922): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5922): CheckJNI is ON
+D/AndroidRuntime( 5922): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5922): Shutting down VM
+D/AndroidRuntime( 5937): 
+D/AndroidRuntime( 5937): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5937): CheckJNI is ON
+D/AndroidRuntime( 5937): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5937): Shutting down VM
+D/AndroidRuntime( 5952): 
+D/AndroidRuntime( 5952): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5952): CheckJNI is ON
+D/AndroidRuntime( 5952): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5952): Shutting down VM
+D/AndroidRuntime( 5972): 
+D/AndroidRuntime( 5972): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5972): CheckJNI is ON
+D/AndroidRuntime( 5972): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 5972): Shutting down VM
+D/AndroidRuntime( 5984): 
+D/AndroidRuntime( 5984): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 5984): CheckJNI is ON
+D/AndroidRuntime( 5984): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5984): Shutting down VM
+D/AndroidRuntime( 6011): 
+D/AndroidRuntime( 6011): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6011): CheckJNI is ON
+D/AndroidRuntime( 6011): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+D/AndroidRuntime( 6011): Shutting down VM
+D/AndroidRuntime( 6023): 
+D/AndroidRuntime( 6023): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6023): CheckJNI is ON
+D/AndroidRuntime( 6023): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6023): Shutting down VM
+D/AndroidRuntime( 6038): 
+D/AndroidRuntime( 6038): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6038): CheckJNI is ON
+D/AndroidRuntime( 6038): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6038): Shutting down VM
+D/AndroidRuntime( 6053): 
+D/AndroidRuntime( 6053): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6053): CheckJNI is ON
+D/AndroidRuntime( 6053): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6053): Shutting down VM
+D/AndroidRuntime( 6068): 
+D/AndroidRuntime( 6068): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6068): CheckJNI is ON
+D/AndroidRuntime( 6068): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6068): Shutting down VM
+D/AndroidRuntime( 6083): 
+D/AndroidRuntime( 6083): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6083): CheckJNI is ON
+D/AndroidRuntime( 6083): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6083): Shutting down VM
+D/AndroidRuntime( 6098): 
+D/AndroidRuntime( 6098): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6098): CheckJNI is ON
+D/AndroidRuntime( 6098): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6098): Shutting down VM
+D/AndroidRuntime( 6113): 
+D/AndroidRuntime( 6113): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6113): CheckJNI is ON
+D/AndroidRuntime( 6113): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6113): Shutting down VM
+D/AndroidRuntime( 6128): 
+D/AndroidRuntime( 6128): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6128): CheckJNI is ON
+D/AndroidRuntime( 6128): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6128): Shutting down VM
+D/AndroidRuntime( 6143): 
+D/AndroidRuntime( 6143): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6143): CheckJNI is ON
+D/AndroidRuntime( 6143): Calling main entry com.android.commands.svc.Svc
+D/AndroidRuntime( 6143): Shutting down VM
+D/AndroidRuntime( 6155): 
+D/AndroidRuntime( 6155): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6155): CheckJNI is ON
+D/AndroidRuntime( 6155): Calling main entry com.android.commands.svc.Svc
+D/AndroidRuntime( 6155): Shutting down VM
+D/AndroidRuntime( 6172): 
+D/AndroidRuntime( 6172): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6172): CheckJNI is ON
+D/AndroidRuntime( 6172): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10053 user=0: from pid 6172
+I/ActivityManager( 2820): Killing 3571:io.github.migueraoui.teacherlaw/u0a53 (adj 0): stop io.github.migueraoui.teacherlaw
+W/ActivityManager( 2820): Force removing ActivityRecord{15fce6de u0 io.github.migueraoui.teacherlaw/.MainActivity t2}: app died, no saved state
+D/AndroidRuntime( 6172): Shutting down VM
+D/AndroidRuntime( 6184): 
+D/AndroidRuntime( 6184): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6184): CheckJNI is ON
+D/AndroidRuntime( 6184): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+I/ActivityManager( 2820): Start proc io.github.migueraoui.teacherlaw for activity io.github.migueraoui.teacherlaw/.MainActivity: pid=6196 uid=10053 gids={50053, 9997, 3003, 1028, 1015} abi=x86
+E/webviewchromiumloader( 6196): Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+W/WebViewFactory( 6196): failed to load with relro file, proceeding without
+I/WebViewFactory( 6196): Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+E/chromium( 6196): [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/data/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+W/teacherlaw( 6196): update: java.net.UnknownHostException: Unable to resolve host "migueraoui.github.io": No address associated with hostname
+I/ActivityManager( 2820): Displayed io.github.migueraoui.teacherlaw/.MainActivity: +472ms
+D/AndroidRuntime( 6184): Shutting down VM
+D/AndroidRuntime( 6250): 
+D/AndroidRuntime( 6250): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6250): CheckJNI is ON
+D/AndroidRuntime( 6250): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6250): Shutting down VM
+D/AndroidRuntime( 6265): 
+D/AndroidRuntime( 6265): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6265): CheckJNI is ON
+D/AndroidRuntime( 6265): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6265): Shutting down VM
+D/AndroidRuntime( 6280): 
+D/AndroidRuntime( 6280): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6280): CheckJNI is ON
+D/AndroidRuntime( 6280): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6280): Shutting down VM
+D/AndroidRuntime( 6295): 
+D/AndroidRuntime( 6295): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6295): CheckJNI is ON
+D/AndroidRuntime( 6295): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6295): Shutting down VM
+D/AndroidRuntime( 6310): 
+D/AndroidRuntime( 6310): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6310): CheckJNI is ON
+D/AndroidRuntime( 6310): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6310): Shutting down VM
+D/AndroidRuntime( 6325): 
+D/AndroidRuntime( 6325): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6325): CheckJNI is ON
+D/AndroidRuntime( 6325): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6325): Shutting down VM
+D/AndroidRuntime( 6340): 
+D/AndroidRuntime( 6340): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6340): CheckJNI is ON
+D/AndroidRuntime( 6340): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6340): Shutting down VM
+D/AndroidRuntime( 6355): 
+D/AndroidRuntime( 6355): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6355): CheckJNI is ON
+D/AndroidRuntime( 6355): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6355): Shutting down VM
+D/AndroidRuntime( 6370): 
+D/AndroidRuntime( 6370): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6370): CheckJNI is ON
+D/AndroidRuntime( 6370): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6370): Shutting down VM
+D/AndroidRuntime( 6385): 
+D/AndroidRuntime( 6385): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6385): CheckJNI is ON
+D/AndroidRuntime( 6385): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6385): Shutting down VM
+D/AndroidRuntime( 6405): 
+D/AndroidRuntime( 6405): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6405): CheckJNI is ON
+D/AndroidRuntime( 6405): Calling main entry com.android.commands.svc.Svc
+D/AndroidRuntime( 6405): Shutting down VM
+D/AndroidRuntime( 6438): 
+D/AndroidRuntime( 6438): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6438): CheckJNI is ON
+D/AndroidRuntime( 6438): Calling main entry com.android.commands.svc.Svc
+D/AndroidRuntime( 6438): Shutting down VM
+D/AndroidRuntime( 6470): 
+D/AndroidRuntime( 6470): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6470): CheckJNI is ON
+D/AndroidRuntime( 6470): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10053 user=0: from pid 6470
+I/ActivityManager( 2820): Killing 6196:io.github.migueraoui.teacherlaw/u0a53 (adj 0): stop io.github.migueraoui.teacherlaw
+W/ActivityManager( 2820): Force removing ActivityRecord{615aa5d u0 io.github.migueraoui.teacherlaw/.MainActivity t4}: app died, no saved state
+D/AndroidRuntime( 6470): Shutting down VM
+I/AndroidRuntime( 6470): NOTE: attach of thread 'Binder_2' failed
+D/AndroidRuntime( 6482): 
+D/AndroidRuntime( 6482): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6482): CheckJNI is ON
+D/AndroidRuntime( 6482): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+I/ActivityManager( 2820): Start proc io.github.migueraoui.teacherlaw for activity io.github.migueraoui.teacherlaw/.MainActivity: pid=6494 uid=10053 gids={50053, 9997, 3003, 1028, 1015} abi=x86
+E/webviewchromiumloader( 6494): Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+W/WebViewFactory( 6494): failed to load with relro file, proceeding without
+I/WebViewFactory( 6494): Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+E/chromium( 6494): [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/data/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+I/ActivityManager( 2820): Displayed io.github.migueraoui.teacherlaw/.MainActivity: +443ms
+D/AndroidRuntime( 6482): Shutting down VM
+D/AndroidRuntime( 6553): 
+D/AndroidRuntime( 6553): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6553): CheckJNI is ON
+D/AndroidRuntime( 6553): Calling main entry com.android.commands.pm.Pm
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10053 user=-1: uninstall pkg
+I/ActivityManager( 2820): Killing 6494:io.github.migueraoui.teacherlaw/u0a53 (adj 0): stop io.github.migueraoui.teacherlaw
+W/ActivityManager( 2820): Force removing ActivityRecord{2bda4806 u0 io.github.migueraoui.teacherlaw/.MainActivity t5}: app died, no saved state
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10053 user=0: pkg removed
+D/VoicemailCleanupService( 3099): Cleaning up data for package: io.github.migueraoui.teacherlaw
+D/BackupManagerService( 2820): Received broadcast Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+D/AndroidRuntime( 6553): Shutting down VM
+D/AndroidRuntime( 6608): 
+D/AndroidRuntime( 6608): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6608): CheckJNI is ON
+D/AndroidRuntime( 6608): Calling main entry com.android.commands.pm.Pm
+D/PackageManager( 2820): Renaming /data/app/vmdl188830378.tmp to /data/app/io.github.migueraoui.teacherlaw-1
+I/art     ( 2820): DexFile_isDexOptNeeded failed to open oat file '/data/dalvik-cache/x86/data@app@io.github.migueraoui.teacherlaw-1@base.apk@classes.dex' for file location '/data/app/io.github.migueraoui.teacherlaw-1/base.apk': Failed to open oat filename for reading: No such file or directory
+I/art     ( 2820): DexFile_isDexOptNeeded failed to open oat file '/data/app/io.github.migueraoui.teacherlaw-1/x86/base.odex' for file location '/data/app/io.github.migueraoui.teacherlaw-1/base.apk': Failed to open oat filename for reading: No such file or directory
+I/PackageManager( 2820): Running dexopt on: /data/app/io.github.migueraoui.teacherlaw-1/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86 vmSafeMode=false
+I/dex2oat ( 6620): /system/bin/dex2oat --zip-fd=5 --zip-location=/data/app/io.github.migueraoui.teacherlaw-1/base.apk --oat-fd=6 --oat-location=/data/dalvik-cache/x86/data@app@io.github.migueraoui.teacherlaw-1@base.apk@classes.dex --instruction-set=x86 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m
+V/BackupManagerService( 2820): restoreAtInstall pkg=io.github.migueraoui.teacherlaw token=2 restoreSet=0
+D/BackupManagerService( 2820): Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+W/BackupManagerService( 2820): Removing schedule queue dupe of io.github.migueraoui.teacherlaw
+D/AndroidRuntime( 6608): Shutting down VM
+D/AndroidRuntime( 6629): 
+D/AndroidRuntime( 6629): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6629): CheckJNI is ON
+D/AndroidRuntime( 6629): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+I/ActivityManager( 2820): Start proc io.github.migueraoui.teacherlaw for activity io.github.migueraoui.teacherlaw/.MainActivity: pid=6641 uid=10054 gids={50054, 9997, 3003, 1028, 1015} abi=x86
+E/webviewchromiumloader( 6641): Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+W/WebViewFactory( 6641): failed to load with relro file, proceeding without
+I/WebViewFactory( 6641): Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+E/chromium( 6641): [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/data/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+I/ActivityManager( 2820): Displayed io.github.migueraoui.teacherlaw/.MainActivity: +495ms
+D/AndroidRuntime( 6629): Shutting down VM
+D/AndroidRuntime( 6696): 
+D/AndroidRuntime( 6696): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6696): CheckJNI is ON
+D/AndroidRuntime( 6696): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6696): Shutting down VM
+D/AndroidRuntime( 6711): 
+D/AndroidRuntime( 6711): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6711): CheckJNI is ON
+D/AndroidRuntime( 6711): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6711): Shutting down VM
+D/AndroidRuntime( 6726): 
+D/AndroidRuntime( 6726): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6726): CheckJNI is ON
+D/AndroidRuntime( 6726): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6726): Shutting down VM
+D/AndroidRuntime( 6741): 
+D/AndroidRuntime( 6741): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6741): CheckJNI is ON
+D/AndroidRuntime( 6741): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6741): Shutting down VM
+D/AndroidRuntime( 6756): 
+D/AndroidRuntime( 6756): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6756): CheckJNI is ON
+D/AndroidRuntime( 6756): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6756): Shutting down VM
+D/AndroidRuntime( 6771): 
+D/AndroidRuntime( 6771): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6771): CheckJNI is ON
+D/AndroidRuntime( 6771): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6771): Shutting down VM
+D/AndroidRuntime( 6786): 
+D/AndroidRuntime( 6786): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6786): CheckJNI is ON
+D/AndroidRuntime( 6786): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6786): Shutting down VM
+D/AndroidRuntime( 6801): 
+D/AndroidRuntime( 6801): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6801): CheckJNI is ON
+D/AndroidRuntime( 6801): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6801): Shutting down VM
+D/AndroidRuntime( 6816): 
+D/AndroidRuntime( 6816): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6816): CheckJNI is ON
+D/AndroidRuntime( 6816): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6816): Shutting down VM
+D/AndroidRuntime( 6831): 
+D/AndroidRuntime( 6831): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6831): CheckJNI is ON
+D/AndroidRuntime( 6831): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6831): Shutting down VM
+D/AndroidRuntime( 6846): 
+D/AndroidRuntime( 6846): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6846): CheckJNI is ON
+D/AndroidRuntime( 6846): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6846): Shutting down VM
+D/AndroidRuntime( 6861): 
+D/AndroidRuntime( 6861): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6861): CheckJNI is ON
+D/AndroidRuntime( 6861): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6861): Shutting down VM
+D/AndroidRuntime( 6876): 
+D/AndroidRuntime( 6876): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6876): CheckJNI is ON
+D/AndroidRuntime( 6876): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6876): Shutting down VM
+D/AndroidRuntime( 6891): 
+D/AndroidRuntime( 6891): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6891): CheckJNI is ON
+D/AndroidRuntime( 6891): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6891): Shutting down VM
+D/AndroidRuntime( 6906): 
+D/AndroidRuntime( 6906): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6906): CheckJNI is ON
+D/AndroidRuntime( 6906): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6906): Shutting down VM
+D/AndroidRuntime( 6921): 
+D/AndroidRuntime( 6921): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6921): CheckJNI is ON
+D/AndroidRuntime( 6921): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6921): Shutting down VM
+D/AndroidRuntime( 6936): 
+D/AndroidRuntime( 6936): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6936): CheckJNI is ON
+D/AndroidRuntime( 6936): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6936): Shutting down VM
+D/AndroidRuntime( 6951): 
+D/AndroidRuntime( 6951): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6951): CheckJNI is ON
+D/AndroidRuntime( 6951): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6951): Shutting down VM
+D/AndroidRuntime( 6966): 
+D/AndroidRuntime( 6966): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6966): CheckJNI is ON
+D/AndroidRuntime( 6966): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6966): Shutting down VM
+D/AndroidRuntime( 6981): 
+D/AndroidRuntime( 6981): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6981): CheckJNI is ON
+D/AndroidRuntime( 6981): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 6981): Shutting down VM
+D/AndroidRuntime( 6998): 
+D/AndroidRuntime( 6998): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 6998): CheckJNI is ON
+D/AndroidRuntime( 6998): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10054 user=0: from pid 6998
+I/ActivityManager( 2820): Killing 6641:io.github.migueraoui.teacherlaw/u0a54 (adj 0): stop io.github.migueraoui.teacherlaw
+W/ActivityManager( 2820): Force removing ActivityRecord{1ce4cf80 u0 io.github.migueraoui.teacherlaw/.MainActivity t6}: app died, no saved state
+D/AndroidRuntime( 6998): Shutting down VM
+D/AndroidRuntime( 7010): 
+D/AndroidRuntime( 7010): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7010): CheckJNI is ON
+D/AndroidRuntime( 7010): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+I/ActivityManager( 2820): Start proc io.github.migueraoui.teacherlaw for activity io.github.migueraoui.teacherlaw/.MainActivity: pid=7021 uid=10054 gids={50054, 9997, 3003, 1028, 1015} abi=x86
+E/webviewchromiumloader( 7021): Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+W/WebViewFactory( 7021): failed to load with relro file, proceeding without
+I/WebViewFactory( 7021): Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+E/chromium( 7021): [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/data/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+I/ActivityManager( 2820): Displayed io.github.migueraoui.teacherlaw/.MainActivity: +449ms
+D/AndroidRuntime( 7010): Shutting down VM
+D/AndroidRuntime( 7077): 
+D/AndroidRuntime( 7077): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7077): CheckJNI is ON
+D/AndroidRuntime( 7077): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7077): Shutting down VM
+D/AndroidRuntime( 7092): 
+D/AndroidRuntime( 7092): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7092): CheckJNI is ON
+D/AndroidRuntime( 7092): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7092): Shutting down VM
+D/AndroidRuntime( 7107): 
+D/AndroidRuntime( 7107): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7107): CheckJNI is ON
+D/AndroidRuntime( 7107): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7107): Shutting down VM
+D/AndroidRuntime( 7122): 
+D/AndroidRuntime( 7122): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7122): CheckJNI is ON
+D/AndroidRuntime( 7122): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7122): Shutting down VM
+D/AndroidRuntime( 7137): 
+D/AndroidRuntime( 7137): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7137): CheckJNI is ON
+D/AndroidRuntime( 7137): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7137): Shutting down VM
+D/AndroidRuntime( 7152): 
+D/AndroidRuntime( 7152): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7152): CheckJNI is ON
+D/AndroidRuntime( 7152): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7152): Shutting down VM
+D/AndroidRuntime( 7167): 
+D/AndroidRuntime( 7167): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7167): CheckJNI is ON
+D/AndroidRuntime( 7167): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7167): Shutting down VM
+D/AndroidRuntime( 7182): 
+D/AndroidRuntime( 7182): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7182): CheckJNI is ON
+D/AndroidRuntime( 7182): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7182): Shutting down VM
+D/AndroidRuntime( 7197): 
+D/AndroidRuntime( 7197): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7197): CheckJNI is ON
+D/AndroidRuntime( 7197): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7197): Shutting down VM
+D/AndroidRuntime( 7212): 
+D/AndroidRuntime( 7212): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7212): CheckJNI is ON
+D/AndroidRuntime( 7212): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7212): Shutting down VM
+D/AndroidRuntime( 7235): 
+D/AndroidRuntime( 7235): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7235): CheckJNI is ON
+D/AndroidRuntime( 7235): Calling main entry com.android.commands.pm.Pm
+D/PackageManager( 2820): Renaming /data/app/vmdl10512171.tmp to /data/app/io.github.migueraoui.teacherlaw-2
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10054 user=-1: uninstall pkg
+I/ActivityManager( 2820): Killing 7021:io.github.migueraoui.teacherlaw/u0a54 (adj 0): stop io.github.migueraoui.teacherlaw
+W/ActivityManager( 2820): Force removing ActivityRecord{2efae2f u0 io.github.migueraoui.teacherlaw/.MainActivity t7}: app died, no saved state
+I/PackageManager( 2820): Package io.github.migueraoui.teacherlaw codePath changed from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2; Retaining data and using new
+I/art     ( 2820): DexFile_isDexOptNeeded failed to open oat file '/data/dalvik-cache/x86/data@app@io.github.migueraoui.teacherlaw-2@base.apk@classes.dex' for file location '/data/app/io.github.migueraoui.teacherlaw-2/base.apk': Failed to open oat filename for reading: No such file or directory
+I/art     ( 2820): DexFile_isDexOptNeeded failed to open oat file '/data/app/io.github.migueraoui.teacherlaw-2/x86/base.odex' for file location '/data/app/io.github.migueraoui.teacherlaw-2/base.apk': Failed to open oat filename for reading: No such file or directory
+I/PackageManager( 2820): Running dexopt on: /data/app/io.github.migueraoui.teacherlaw-2/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86 vmSafeMode=false
+I/dex2oat ( 7247): /system/bin/dex2oat --zip-fd=5 --zip-location=/data/app/io.github.migueraoui.teacherlaw-2/base.apk --oat-fd=6 --oat-location=/data/dalvik-cache/x86/data@app@io.github.migueraoui.teacherlaw-2@base.apk@classes.dex --instruction-set=x86 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m
+W/PackageManager( 2820): Code path for pkg : io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10054 user=-1: update pkg
+W/PackageManager( 2820): Resource path for pkg : io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+I/ActivityManager( 2820): Force stopping io.github.migueraoui.teacherlaw appid=10054 user=0: pkg removed
+D/BackupManagerService( 2820): Received broadcast Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+D/BackupManagerService( 2820): Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+W/BackupManagerService( 2820): Removing schedule queue dupe of io.github.migueraoui.teacherlaw
+D/AndroidRuntime( 7235): Shutting down VM
+D/AndroidRuntime( 7255): 
+D/AndroidRuntime( 7255): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7255): CheckJNI is ON
+D/AndroidRuntime( 7255): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 2820): START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+I/ActivityManager( 2820): Start proc io.github.migueraoui.teacherlaw for activity io.github.migueraoui.teacherlaw/.MainActivity: pid=7267 uid=10054 gids={50054, 9997, 3003, 1028, 1015} abi=x86
+E/webviewchromiumloader( 7267): Failed to open relro file /data/misc/shared_relro/libwebviewchromium32.relro: No such file or directory
+W/WebViewFactory( 7267): failed to load with relro file, proceeding without
+I/WebViewFactory( 7267): Loading com.android.webview version 95.0.4638.78 (code 1636070490)
+E/chromium( 7267): [ERROR:network_service_instance_impl.cc(179)] Failed to grant sandbox access to network context data for /data/data/io.github.migueraoui.teacherlaw/app_webview/Default with result 7: No such file or directory (2)
+I/ActivityManager( 2820): Displayed io.github.migueraoui.teacherlaw/.MainActivity: +463ms
+D/AndroidRuntime( 7255): Shutting down VM
+D/AndroidRuntime( 7321): 
+D/AndroidRuntime( 7321): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7321): CheckJNI is ON
+D/AndroidRuntime( 7321): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7321): Shutting down VM
+D/AndroidRuntime( 7336): 
+D/AndroidRuntime( 7336): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7336): CheckJNI is ON
+D/AndroidRuntime( 7336): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7336): Shutting down VM
+D/AndroidRuntime( 7351): 
+D/AndroidRuntime( 7351): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7351): CheckJNI is ON
+D/AndroidRuntime( 7351): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7351): Shutting down VM
+D/AndroidRuntime( 7366): 
+D/AndroidRuntime( 7366): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7366): CheckJNI is ON
+D/AndroidRuntime( 7366): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7366): Shutting down VM
+D/AndroidRuntime( 7381): 
+D/AndroidRuntime( 7381): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7381): CheckJNI is ON
+D/AndroidRuntime( 7381): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7381): Shutting down VM
+D/AndroidRuntime( 7396): 
+D/AndroidRuntime( 7396): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7396): CheckJNI is ON
+D/AndroidRuntime( 7396): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7396): Shutting down VM
+D/AndroidRuntime( 7411): 
+D/AndroidRuntime( 7411): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7411): CheckJNI is ON
+D/AndroidRuntime( 7411): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7411): Shutting down VM
+D/AndroidRuntime( 7426): 
+D/AndroidRuntime( 7426): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7426): CheckJNI is ON
+D/AndroidRuntime( 7426): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7426): Shutting down VM
+D/AndroidRuntime( 7441): 
+D/AndroidRuntime( 7441): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7441): CheckJNI is ON
+D/AndroidRuntime( 7441): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7441): Shutting down VM
+D/AndroidRuntime( 7456): 
+D/AndroidRuntime( 7456): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7456): CheckJNI is ON
+D/AndroidRuntime( 7456): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7456): Shutting down VM
+D/AndroidRuntime( 7471): 
+D/AndroidRuntime( 7471): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7471): CheckJNI is ON
+D/AndroidRuntime( 7471): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7471): Shutting down VM
+D/AndroidRuntime( 7486): 
+D/AndroidRuntime( 7486): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7486): CheckJNI is ON
+D/AndroidRuntime( 7486): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7486): Shutting down VM
+D/AndroidRuntime( 7501): 
+D/AndroidRuntime( 7501): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7501): CheckJNI is ON
+D/AndroidRuntime( 7501): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7501): Shutting down VM
+D/AndroidRuntime( 7516): 
+D/AndroidRuntime( 7516): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7516): CheckJNI is ON
+D/AndroidRuntime( 7516): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7516): Shutting down VM
+D/AndroidRuntime( 7531): 
+D/AndroidRuntime( 7531): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7531): CheckJNI is ON
+D/AndroidRuntime( 7531): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7531): Shutting down VM
+D/AndroidRuntime( 7546): 
+D/AndroidRuntime( 7546): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7546): CheckJNI is ON
+D/AndroidRuntime( 7546): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7546): Shutting down VM
+D/AndroidRuntime( 7561): 
+D/AndroidRuntime( 7561): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 7561): CheckJNI is ON
+D/AndroidRuntime( 7561): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 7561): Shutting down VM

@@ -1,0 +1,162 @@
+[
+[
+"device",
+true,
+"14 webview versionName=113.0.5672.136 versionName=113.0.5672.136 Current WebView Update Service state\n  Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)"
+],
+[
+"install",
+true,
+""
+],
+[
+"home shows articles",
+true,
+""
+],
+[
+"article opens",
+true,
+""
+],
+[
+"back returns to the list",
+true,
+""
+],
+[
+"search 107",
+true,
+""
+],
+[
+"article 107 opens",
+true,
+""
+],
+[
+"article saved",
+true,
+""
+],
+[
+"share sheet opens",
+true,
+"topResumedActivity=ActivityRecord{3a1880e u0 com.android.intentresolver/.ChooserActivity t8}\n  ResumedActivity: Activity"
+],
+[
+"PDF viewer opens",
+true,
+"topResumedActivity=ActivityRecord{114be5f u0 io.github.migueraoui.teacherlaw/.PdfActivity t8}\n  ResumedActivity: Activit"
+],
+[
+"PDF page has text",
+false,
+"0.001"
+],
+[
+"PDF title and buttons",
+true,
+""
+],
+[
+"PDF can be shared",
+true,
+"topResumedActivity=ActivityRecord{247fbe2 u0 com.android.intentresolver/.ChooserActivity t8}\n  Resum"
+],
+[
+"viewer still open",
+true,
+""
+],
+[
+"back from PDF",
+true,
+""
+],
+[
+"rotation keeps the article",
+true,
+""
+],
+[
+"PDF saved in Downloads",
+true,
+"total 392\n-rwxrwx--- 1 u0_a176 media_rw 395692 2026-12-24 11:25 المرسوم التنفيذي رقم 25-54.pdf\n"
+],
+[
+"back from tab goes home",
+true,
+""
+],
+[
+"back on home leaves the app",
+true,
+"topResumedActivity=ActivityRecord{dbbf8a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}\n  ResumedAc"
+],
+[
+"opens again",
+true,
+""
+],
+[
+"dark mode",
+true,
+"Night mode: yes\n mStartDreamImmediatelyOnDock=true  mNightMode=2 (yes)  mOverrideOn/Off=false/false mNightModeLocked=true\n"
+],
+[
+"survives when Android kills the page engine",
+true,
+"1 killed, found=True, top=topResumedActivity=ActivityRecord{40e570c u0 io.github.migueraoui.teacherlaw/.MainActivity t8}\n  ResumedActivity: Activi"
+],
+[
+"works without internet",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+true,
+"000a-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2d000a-4980&quot;</string>\n    <int name=\"code\" value=\"2\" />\n    <string name=\"tag2\">W/&quot;6b2d000a-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2d000a-9a56e&quot;</string>\n</map>\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+true,
+"000a-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2d000a-4980&quot;</string>\n    <int name=\"code\" value=\"2\" />\n    <string name=\"tag2\">W/&quot;6b2d000a-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2d000a-9a56e&quot;</string>\n</map>\n"
+],
+[
+"and uses it on next open",
+true,
+"c89d7978238a5999e856dd8b42</string>\n    <int name=\"code\" value=\"2\" />\n    <string name=\"tag2\">W/&quot;6b2d000a-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2d000a-9a56e&quot;</string>\n</map>\n0\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Serving...\nPerforming Incremental Install\nSuccess\nInstall command complete in 477 ms\nAll files should be loaded. Notifying the device.\n"
+],
+[
+"saved articles are kept",
+true,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]
