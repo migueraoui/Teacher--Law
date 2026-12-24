@@ -1,8 +1,8 @@
 /* يعمل الموقع دون اتصال بعد أول زيارة.
    الشبكة أولا كي تصل التحديثات فورا، والنسخة المحفوظة عند انقطاعها. */
-const CACHE = 'qanun-v3';
+const CACHE = 'qanun-v4';
 const SHELL = ['./', 'index.html', 'assets/style.css', 'assets/laws.js', 'assets/app.js',
-  'assets/fonts/vazirmatn-arabic.woff2', 'assets/fonts/vazirmatn-latin.woff2', 'assets/icons/icon-192.png'];
+  'assets/fonts/vazirmatn-arabic-400.woff2', 'assets/fonts/vazirmatn-arabic-600.woff2', 'assets/fonts/vazirmatn-arabic-700.woff2', 'assets/fonts/vazirmatn-latin-400.woff2', 'assets/fonts/vazirmatn-latin-600.woff2', 'assets/fonts/vazirmatn-latin-700.woff2', 'assets/icons/icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

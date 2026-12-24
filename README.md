@@ -36,3 +36,12 @@ Settings > Pages > Source: Deploy from a branch > `main`, folder `/ (root)`.
 In `assets/laws.js` each article is one line: `d` text id, `n` number, `h`/`s` headings, `c` corps (`[]` = all staff, `null` = not about staff), `t` topics, `ar`/`fr` paragraphs.
 
 Font: Vazirmatn, SIL Open Font License (`assets/fonts/OFL.txt`).
+
+## Android app
+
+The Android app carries a copy of this site and follows it. When it is opened with internet it compares
+`index.html`, `assets/style.css`, `assets/app.js` and `assets/laws.js` with the live site and switches to
+the new versions the next time it opens. If a new version does not start, the app goes back to its own copy.
+
+- To change a PDF, add it under a new file name and link to that name. The app keeps PDFs it already has.
+- Keep the lines in `app.js` and `index.html` that mention `AndroidApp`. The app ignores an update without them.

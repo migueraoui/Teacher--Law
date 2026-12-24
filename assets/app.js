@@ -6,12 +6,13 @@
 const { docs, corps, topics, grades, arts } = window.LAWS;
 const $ = id => document.getElementById(id);
 const app = $('app');
+const APP = window.AndroidApp || null;                 // موجود داخل تطبيق أندرويد فقط
 const PDF = document.body.dataset.pdf || '';           // فارغ: لا تظهر روابط ملفات PDF
 const wide = matchMedia('(min-width:760px)'), desk = matchMedia('(min-width:1120px)');
 const key = a => a.d + '-' + a.n;
 const byKey = new Map(arts.map(a => [key(a), a]));
-const docOf = Object.fromEntries(docs.map(d => [d.id, d]));
-const gradeOf = new Map(grades.flatMap(g => g.rows.map(r => [r.id, Object.assign(r, { group: g.name })])));
+const docOf = docs.reduce((o, d) => { o[d.id] = d; return o; }, {});
+const gradeOf = new Map([].concat(...grades.map(g => g.rows.map(r => [r.id, Object.assign(r, { group: g.name })]))));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ic = n => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
 
@@ -320,7 +321,7 @@ function tables(a) {
   if (a.n === 288) return `<div class="tbl"><table><thead><tr><th scope="col">المنصب العالي</th><th scope="col">المستوى</th><th scope="col">الزيادة</th></tr></thead><tbody><tr><td>أستاذ منسق للتعليم المتوسط</td><td>2</td><td>125</td></tr><tr><td>أستاذ منسق للتعليم الثانوي</td><td>2</td><td>125</td></tr></tbody></table></div>`;
   return '';
 }
-const pdfRow = (d, page, label, sub) => PDF ? `<a class="row plain" href="${PDF}${d.pdf}#page=${page}" target="_blank" rel="noopener"><span class="tx"><span class="t">${label}</span><span class="d">${sub}، ملف PDF</span></span>${ic('fwd')}</a>` : `<div class="row plain"><span class="tx"><span class="t">${label}</span><span class="d">${sub}</span></span></div>`;
+const pdfRow = (d, page, label, sub) => PDF ? `<a class="row plain" data-name="${esc(d.jo)}" href="${PDF}${d.pdf}#page=${page}" target="_blank" rel="noopener"><span class="tx"><span class="t">${label}</span><span class="d">${sub}، ملف PDF</span></span>${ic('fwd')}</a>` : `<div class="row plain"><span class="tx"><span class="t">${label}</span><span class="d">${sub}</span></span></div>`;
 
 function readArticle(a) {
   const d = docOf[a.d], i = arts.indexOf(a), Q = S.tab === 'home' ? parse(S.q) : null;
@@ -368,8 +369,9 @@ function readAbout() {
     ${docs.map(d => `<section class="grp"><h2>${esc(d.title)}</h2><div class="cells">
       <a class="row plain act" href="#home" data-openDoc="${d.id}"><span class="tx"><span class="t">${esc(d.name).replace(/\d+-\d+/, '<span class="num">$&</span>')}</span><span class="d">${d.date}، ${nArts(d.count)}${d.fr ? '، بالعربية والفرنسية' : ''}</span></span>${ic('fwd')}</a>
       ${pdfRow(d, d.id === '08-04' ? 7 : d.id === '25-55' ? 45 : 1, 'النص الأصلي', esc(d.jo))}</div></section>`).join('')}
-    <div class="law" style="--fs:17px"><p>هذا الموقع ليس موقعا رسميا. النصوص معروضة كما صدرت في العددين المذكورين، دون أي تعديل صدر بعدهما. إذا وجدت اختلافا، فالمرجع هو الجريدة الرسمية.</p>
-    <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>${BY}`;
+    <div class="law" style="--fs:17px"><p>${APP ? 'هذا التطبيق ليس تطبيقا رسميا' : 'هذا الموقع ليس موقعا رسميا'}. النصوص معروضة كما صدرت في العددين المذكورين، دون أي تعديل صدر بعدهما. إذا وجدت اختلافا، فالمرجع هو الجريدة الرسمية.</p>
+    <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>
+    ${APP ? `<section class="grp"><div class="cells"><button type="button" class="row plain act" data-update><span class="tx"><span class="t">البحث عن تحديث</span><span class="d">نسخة التطبيق ${esc(APP.version())}. تصل تعديلات الموقع إلى التطبيق تلقائيا عند الاتصال بالإنترنت.</span></span></button></div></section>` : ''}${BY}`;
   $('readBarTitle').textContent = 'النصوص ومصدرها';
   $('acts').hidden = true;
   document.title = 'التشريع المدرسي';
@@ -385,7 +387,7 @@ function route(first) {
     const changed = (tab || 'home') !== S.tab; S.tab = tab || 'home'; S.open = '';
     if (changed || first) renderList();
     else { markCurrent(); if (S.tab === 'saved') renderList(true); }
-    app.classList.remove('reading');
+    app.classList.remove('reading'); bars();
     if (wide.matches && (first || !$('page').innerHTML)) readAbout();
     if (!first && !wide.matches && lastRow) { const r = document.querySelector(`#rows [data-k="${lastRow}"]`); if (r) r.focus({ preventScroll: true }); }
     document.title = 'التشريع المدرسي';
@@ -398,7 +400,7 @@ function route(first) {
   else { setHash('home'); return route(first); }
   $('backTxt').textContent = { home: S.q ? 'النتائج' : 'المواد', grades: 'الرتب', saved: 'المحفوظات', files: 'تحميل' }[S.tab];
   $('readScroll').scrollTop = 0; $('readBar').classList.remove('stuck');
-  app.classList.add('reading');
+  app.classList.add('reading'); bars();
   markCurrent();
   if (!first && !wide.matches) setTimeout(() => $('readH') && $('readH').focus({ preventScroll: true }), 60);
   if (!first) firstMark();
@@ -460,6 +462,7 @@ sheet.addEventListener('click', e => { if (e.target === sheet) closeSheet(); });
 let tt;
 function toast(t) { const el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('on'), 1900); }
 function copy(t, ok) {
+  if (APP) { APP.copy(t); toast(ok); return; }
   const old = () => { const x = document.createElement('textarea'); x.value = t; x.style.cssText = 'position:fixed;opacity:0'; document.body.append(x); x.select(); let r = false; try { r = document.execCommand('copy'); } catch (e) { /* مرفوض */ } x.remove(); toast(r ? ok : 'تعذّر النسخ. حدّد النص وانسخه يدويا.'); };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => toast(ok), old); else old();
 }
@@ -470,7 +473,8 @@ $('copyBtn').addEventListener('click', () => {
 });
 $('shareBtn').addEventListener('click', () => {
   const a = current(), title = `المادة ${a.n} من ${docOf[a.d].name}`, url = location.href;
-  if (navigator.share) navigator.share({ title, text: title, url }).catch(e => { if (e.name !== 'AbortError') copy(url, 'نُسخ رابط المادة'); });
+  if (APP) APP.share(title, url);
+  else if (navigator.share) navigator.share({ title, text: title, url }).catch(e => { if (e.name !== 'AbortError') copy(url, 'نُسخ رابط المادة'); });
   else copy(url, 'نُسخ رابط المادة');
 });
 $('saveBtn').addEventListener('click', () => {
@@ -495,6 +499,30 @@ if (wide.addEventListener) {
   desk.addEventListener('change', () => renderList(true));
 }
 
+/* ---------- تطبيق أندرويد ----------
+   التطبيق يعرض ملفات هذا الموقع نفسها، ويستدعي appBack عند زر الرجوع وappToast للرسائل. */
+function bars() {                                       // لون شريط الحالة يتبع الشاشة المعروضة
+  if (APP) APP.bars(getComputedStyle(document.documentElement).getPropertyValue(S.open && !wide.matches ? '--cell' : '--bg').trim());
+}
+if (APP) {
+  window.appToast = toast;
+  window.appBack = () => {
+    if (sheet.open) { closeSheet(); return true; }
+    if (S.open && (depth > 0 || !wide.matches)) { $('backBtn').click(); return true; }
+    if (S.tab === 'home' && S.q) { S.q = ''; renderList(); return true; }
+    if (S.tab !== 'home') { setHash('home'); route(false); return true; }
+    return false;
+  };
+  document.addEventListener('click', e => {
+    if (e.target.closest('[data-update]')) { toast('جارٍ البحث عن تحديث'); APP.update(); return; }
+    const l = e.target.closest('a[href^="' + PDF + '"]'); if (!l) return;
+    e.preventDefault();
+    const [file, page] = l.getAttribute('href').split('#page=');
+    if (l.hasAttribute('download')) APP.save(file, l.getAttribute('download'));
+    else APP.view(file, +page || 1, l.dataset.name);
+  });
+}
+
 /* ---------- البداية ---------- */
 setSize();
 if (!PDF) document.querySelectorAll('[data-tab=files]').forEach(x => x.remove());
@@ -502,5 +530,6 @@ app.classList.add('still');
 route(true);
 requestAnimationFrame(() => requestAnimationFrame(() => app.classList.remove('still')));
 (window.requestIdleCallback || (f => setTimeout(f, 400)))(buildIndex);
-if (PDF && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { /* الموقع يعمل دونه */ });
+if (!APP && PDF && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { /* الموقع يعمل دونه */ });
+if (APP) APP.ready();
 })();
