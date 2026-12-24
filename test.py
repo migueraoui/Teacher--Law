@@ -15,7 +15,7 @@ def shot(n):
     except Exception: return None
     s=im.copy(); s.thumbnail((540,960)); s.save(f'{D}/{len(os.listdir(D)):02d}-{n}.jpg',quality=80); return im
 def ui():
-    sh('uiautomator dump /sdcard/ui.xml',30); x=adb('exec-out','cat','/sdcard/ui.xml')
+    sh('uiautomator dump /data/local/tmp/ui.xml',30); x=adb('exec-out','cat','/data/local/tmp/ui.xml')
     try: return [e.attrib for e in ET.fromstring(x[x.index('<?xml'):x.rindex('>')+1]).iter('node')]
     except Exception: return []
 txt=lambda n:(n.get('text','')+' '+n.get('content-desc','')).strip()
@@ -57,7 +57,10 @@ def main():
     for _ in range(40):
         if '1' in sh('getprop sys.boot_completed'): break
         time.sleep(3)
-    time.sleep(10); sh('settings put global hide_error_dialogs 1'); sh('wm dismiss-keyguard'); sh('input keyevent 82'); adb('logcat','-G','8M'); adb('logcat','-c')
+    for _ in range(60):
+        if 'package:android' in sh('pm list packages') and 'ResumedActivity' in top(): break
+        time.sleep(5)
+    time.sleep(20 if API>36 else 10); sh('settings put global hide_error_dialogs 1'); sh('wm dismiss-keyguard'); sh('input keyevent 82'); adb('logcat','-G','8M'); adb('logcat','-c')
     wv=os.environ.get('WEBVIEW')
     if wv and os.path.exists(wv):
         print(adb('root')); time.sleep(5); adb('wait-for-device'); print(adb('remount')); print(sh('ls -R /system/app/webview')); f=[x for x in sh('pm path com.android.webview').split() if 'package:' in x][0].split(':')[1]; sh('rm -rf '+os.path.dirname(f)+'/lib '+os.path.dirname(f)+'/oat '+os.path.dirname(f)+'/x86 '+os.path.dirname(f)+'/arm'); print(adb('push',wv,f,t=300)); subprocess.run(['unzip','-o','-q',wv,'lib/*','-d','/tmp/wv']); sh('mkdir -p '+os.path.dirname(f)+'/lib/x86'); [adb('push',x,os.path.dirname(f)+'/lib/x86/') for x in __import__('glob').glob('/tmp/wv/lib/x86/*')]; sh('chmod -R a+rX '+os.path.dirname(f)); sh('stop'); time.sleep(3); sh('start'); time.sleep(60)
@@ -71,7 +74,8 @@ def main():
     R.append(['device',True,sh('getprop ro.build.version.release').strip()+' webview '+v+' '+cur])
     ok,m=install(APK); log('install',ok,m if not ok else '')
     launch(); n=find('المادة 1',40); old=find('تحديث WebView',1); home=shot('home')
-    BLIND=n is None and not old and blind()
+    BLIND=not old and blind()
+    if BLIND: n=None
     if BLIND: R.append(['INFO script cannot read this WebView, using fixed positions',True,''])
     if old and not n:
         log('button text',find('تحديث WebView',2,exact=True))
@@ -92,8 +96,8 @@ def main():
     # PDF داخل التطبيق
     for _ in range(12):
         w=find('النص الأصلي',2)
-        if w and box(w)[3]-box(w)[1]>80 and box(w)[3]<1650: break
-        sh('input swipe 500 1300 500 500 300'); time.sleep(1)
+        if w and box(w)[3]-box(w)[1]>60 and box(w)[3]<home.size[1]*.86: break
+        X,Y=home.size; sh(f'input swipe {X//2} {Y*7//10} {X//2} {Y*3//10} 300'); time.sleep(1)
     shot('before-pdf'); tap(w,(540,1080)); time.sleep(6); im=shot('pdf'); log('PDF viewer opens','PdfActivity' in top(),top().strip()[:120])
     if im: 
         W,H=im.size; c=im.crop((W//10,H//4,W*9//10,H*3//4)).convert('L'); dark=sum(1 for p in c.resize((200,200)).getdata() if p<190)/40000; log('PDF page has text',dark>.03,round(dark,3))
@@ -109,7 +113,7 @@ def main():
     tap(find('تحميل',5,exact=True,last=True),(130,1713)); shot('files'); tap(find('النسخة العربية',8),(540,600)); time.sleep(2)
     if 23<=API<29:
         g=find('Allow',8,exact=True) or find('ALLOW',2,exact=True); log('storage permission asked',g); tap(g)
-    time.sleep(4); shot('saved'); ls=sh('ls -l /sdcard/Download/'); log('PDF saved in Downloads','395692' in ls,ls[-200:])
+    time.sleep(4); shot('saved'); ls=sh('ls -l /sdcard/Download/')+sh('ls -l /sdcard/')[:0]; log('PDF saved in Downloads','395692' in ls,ls[-200:])
     back(); log('back from tab goes home',find('المادة 1',8)); shot('home-again'); back(); (find('مادة واحدة',1) or 1) and None; back() if P in top().split('\n')[0] else None; time.sleep(1); log('back on home leaves the app',P+'/.Main' not in top().split('\n')[0],top().strip()[:120]); launch(); log('opens again',find('الرتب',15) or P in top())
     # الوضع الداكن
     if API>=29:

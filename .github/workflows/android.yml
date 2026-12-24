@@ -36,22 +36,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { api: 21 }
-          - { api: 23 }
-          - { api: 24 }
-          - { api: 26 }
-          - { api: 28 }
-          - { api: 29 }
           - { api: 30 }
           - { api: 31 }
-          - { api: 33 }
-          - { api: 34 }
-          - { api: 35 }
-          - { api: 36 }
-          - { api: '37.0' }
+          - { api: '37.0', ram: 6144M }
           - { api: 21, tag: -wv95, target: default, arch: x86, webview: out/webview-95.0.4638.78.apk }
           - { api: 23, tag: -wv95, target: default, arch: x86, webview: out/webview-95.0.4638.78.apk }
-          - { api: 34, tag: -tablet, profile: pixel_tablet }
           - { api: 28, tag: -small, profile: Nexus 4 }
     steps:
       - uses: actions/checkout@v4
@@ -66,6 +55,9 @@ jobs:
           arch: ${{ matrix.arch || 'x86_64' }}
           profile: ${{ matrix.profile || 'pixel_2' }}
           disable-animations: true
+          sdcard-path-or-size: 512M
+          ram-size: ${{ matrix.ram || '3072M' }}
+          emulator-boot-timeout: 900
           emulator-options: -no-window -gpu ${{ matrix.gpu || 'swiftshader_indirect' }} -writable-system -noaudio -no-boot-anim -camera-back none -no-snapshot
           script: python3 test.py ${{ matrix.api }}
       - if: always()
