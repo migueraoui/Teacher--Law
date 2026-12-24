@@ -37,8 +37,19 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [21, 23, 24, 26, 28, 29, 30, 31, 33, 34, 35, 36]
         include:
+          - { api: 21 }
+          - { api: 23 }
+          - { api: 24 }
+          - { api: 26 }
+          - { api: 28 }
+          - { api: 29 }
+          - { api: 30 }
+          - { api: 31 }
+          - { api: 33 }
+          - { api: 34 }
+          - { api: 35 }
+          - { api: 36 }
           - { api: 26, tag: -soft, apk: out/soft.apk }
           - { api: 28, tag: -swangle, gpu: swangle_indirect }
           - { api: 28, tag: -guest, gpu: guest }
