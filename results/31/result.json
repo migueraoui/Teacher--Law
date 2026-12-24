@@ -1,0 +1,162 @@
+[
+[
+"device",
+true,
+"12 webview versionName=91.0.4472.114 versionName=91.0.4472.114 Current WebView Update Service state\n  Current WebView package (name, version): (com.google.android.webview, 91.0.4472.114)"
+],
+[
+"install",
+true,
+""
+],
+[
+"home shows articles",
+true,
+""
+],
+[
+"article opens",
+false,
+""
+],
+[
+"back returns to the list",
+true,
+""
+],
+[
+"search 107",
+false,
+""
+],
+[
+"article 107 opens",
+false,
+""
+],
+[
+"article saved",
+false,
+""
+],
+[
+"share sheet opens",
+false,
+"mResumedActivity: ActivityRecord{7c807d9 u0 io.github.migueraoui.teacherlaw/.MainActivity t12}\n  ResumedActivity: Activi"
+],
+[
+"PDF viewer opens",
+false,
+"mResumedActivity: ActivityRecord{7c807d9 u0 io.github.migueraoui.teacherlaw/.MainActivity t12}\n  ResumedActivity: Activi"
+],
+[
+"PDF page has text",
+true,
+"0.012"
+],
+[
+"PDF title and buttons",
+false,
+""
+],
+[
+"PDF can be shared",
+true,
+"mResumedActivity: ActivityRecord{7c807d9 u0 io.github.migueraoui.teacherlaw/.MainActivity t12}\n  Res"
+],
+[
+"viewer still open",
+false,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+false,
+""
+],
+[
+"PDF saved in Downloads",
+false,
+"total 0\n"
+],
+[
+"back from tab goes home",
+false,
+""
+],
+[
+"back on home leaves the app",
+true,
+"mResumedActivity: ActivityRecord{e5714 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t11}\n  ResumedAct"
+],
+[
+"opens again",
+false,
+""
+],
+[
+"dark mode",
+true,
+"Night mode: yes\n  mNightMode=2 (yes)  mOverrideOn/Off=false/false mNightModeLocked=true\n"
+],
+[
+"survives when Android kills the page engine",
+true,
+"1 killed, found=True, top=mResumedActivity: ActivityRecord{7c807d9 u0 io.github.migueraoui.teacherlaw/.MainActivity t12}\n  ResumedActivity: Activi"
+],
+[
+"works without internet",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+true,
+"fbb0-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2cfbaf-4935&quot;</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cfbb0-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cfbb0-9a56e&quot;</string>\n</map>\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+true,
+"fbb0-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2cfbaf-4935&quot;</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cfbb0-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cfbb0-9a56e&quot;</string>\n</map>\n"
+],
+[
+"and uses it on next open",
+true,
+"4ce8283ea3fa441c5b0032fd99</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cfbaf-9762&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cfbaf-9a56e&quot;</string>\n</map>\n0\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Serving...\nPerforming Incremental Install\nSuccess\nInstall command complete in 246 ms\nAll files should be loaded. Notifying the device.\n"
+],
+[
+"saved articles are kept",
+false,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]

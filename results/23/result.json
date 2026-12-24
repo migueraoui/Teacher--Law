@@ -1,0 +1,40 @@
+[
+[
+"device",
+true,
+"6.0 webview versionName=44.0.2403.119 "
+],
+[
+"install",
+true,
+""
+],
+[
+"button text",
+true,
+""
+],
+[
+"old WebView: clear message shown",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"INFO works on this old WebView anyway",
+true,
+"False"
+],
+[
+"INFO console",
+true,
+[
+"chromium: [INFO:CONSOLE(8)] \"The key \"viewport-fit\" is not recognized and ignored.\", source: https://migueraoui.github.io/Teacher--Law/ (8)\r",
+"chromium: [INFO:CONSOLE(6)] \"Uncaught SyntaxError: Unexpected token {\", source: https://migueraoui.github.io/Teacher--Law/assets/app.js (6)\r"
+]
+]
+]

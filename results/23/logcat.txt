@@ -1,0 +1,96 @@
+12-24 11:05:57.435  2761  4576 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 11:05:57.436  2761  4576 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 11:05:57.441  2806  4582 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 11:05:57.465  2806  4582 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://XI_jpxC10hUuhIbH4buc2hutoBW0_by1FCKhjPusQ2YquqAblwx-TMIsEkk5wNUocpdia-W_w_X6rpgt31hs1g==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-24 11:05:57.508  2552  4588 I UpdateIcingCorporaServi: Updating corpora: APPS=io.github.migueraoui.teacherlaw, CONTACTS=MAYBE
+12-24 11:05:57.576  4671  4671 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:05:57.577  4671  4671 D AndroidRuntime: CheckJNI is OFF
+12-24 11:05:57.601  4671  4671 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 11:05:57.622  1983  2144 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 11:05:57.639  4476  4476 D WebViewTimersControl: onBrowserActivityPause
+12-24 11:05:57.639  4476  4476 D WebViewTimersControl: Pausing webview timers, view=com.android.browser.BrowserWebView{3f5c8f6 VFEDHVCL. .F...... 0,0-1080,1594}
+12-24 11:05:57.664  1983  2106 I ActivityManager: Start proc 4684:io.github.migueraoui.teacherlaw/u0a62 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 11:05:57.676  4684  4684 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-1/lib/x86_64
+12-24 11:05:57.693  4684  4684 I WebViewFactory: Loading com.android.webview version 44.0.2403.119 (code 246011960)
+12-24 11:05:57.743  4684  4684 V WebViewChromiumFactoryProvider: Binding Chromium to main looper Looper (main, tid 1) {d77582f}
+12-24 11:05:57.743  4684  4684 I chromium: [INFO:library_loader_hooks.cc(120)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 11:05:57.753  4684  4684 I BrowserStartupController: Initializing chromium process, singleProcess=true
+12-24 11:05:57.769  4684  4684 W chromium: [WARNING:resource_bundle.cc(285)] locale_file_path.empty()
+12-24 11:05:57.838  4684  4684 E DataReductionProxySettingListener: No DRP key due to exception:java.lang.ClassNotFoundException: com.android.webview.chromium.Drp
+12-24 11:05:58.025  4684  4710 W chromium: [WARNING:data_reduction_proxy_config.cc(423)] SPDY proxy OFF at startup
+12-24 11:05:58.455  1983  2005 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +802ms
+12-24 11:05:58.457  4671  4671 D AndroidRuntime: Shutting down VM
+12-24 11:05:58.610  4684  4684 I chromium: [INFO:CONSOLE(8)] "The key "viewport-fit" is not recognized and ignored.", source: https://migueraoui.github.io/Teacher--Law/ (8)
+12-24 11:05:58.774  4684  4684 I chromium: [INFO:CONSOLE(6)] "Uncaught SyntaxError: Unexpected token {", source: https://migueraoui.github.io/Teacher--Law/assets/app.js (6)
+12-24 11:06:01.748  4735  4735 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:01.749  4735  4735 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:01.771  4735  4735 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:02.827  4735  4735 D AndroidRuntime: Shutting down VM
+12-24 11:06:04.125  4749  4749 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:04.126  4749  4749 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:04.150  4749  4749 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:05.169  4749  4749 D AndroidRuntime: Shutting down VM
+12-24 11:06:06.459  4762  4762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:06.460  4762  4762 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:06.485  4762  4762 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:07.505  4762  4762 D AndroidRuntime: Shutting down VM
+12-24 11:06:08.797  4775  4775 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:08.798  4775  4775 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:08.821  4775  4775 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:09.839  4775  4775 D AndroidRuntime: Shutting down VM
+12-24 11:06:11.132  4787  4787 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:11.133  4787  4787 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:11.156  4787  4787 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:12.176  4787  4787 D AndroidRuntime: Shutting down VM
+12-24 11:06:13.484  4869  4869 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:13.485  4869  4869 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:13.507  4869  4869 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:14.526  4869  4869 D AndroidRuntime: Shutting down VM
+12-24 11:06:15.819  4881  4881 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:15.820  4881  4881 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:15.844  4881  4881 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:16.865  4881  4881 D AndroidRuntime: Shutting down VM
+12-24 11:06:18.156  4894  4894 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:18.157  4894  4894 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:18.181  4894  4894 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:19.204  4894  4894 D AndroidRuntime: Shutting down VM
+12-24 11:06:20.496  4906  4906 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:20.497  4906  4906 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:20.521  4906  4906 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:21.543  4906  4906 D AndroidRuntime: Shutting down VM
+12-24 11:06:22.838  4918  4918 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:22.839  4918  4918 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:22.863  4918  4918 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:23.882  4918  4918 D AndroidRuntime: Shutting down VM
+12-24 11:06:25.171  4932  4932 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:25.172  4932  4932 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:25.195  4932  4932 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:26.217  4932  4932 D AndroidRuntime: Shutting down VM
+12-24 11:06:27.508  4944  4944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:27.509  4944  4944 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:27.532  4944  4944 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:28.554  4944  4944 D AndroidRuntime: Shutting down VM
+12-24 11:06:29.856  4956  4956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:29.857  4956  4956 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:29.882  4956  4956 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:30.910  4956  4956 D AndroidRuntime: Shutting down VM
+12-24 11:06:32.211  4968  4968 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:32.212  4968  4968 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:32.236  4968  4968 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:33.259  4968  4968 D AndroidRuntime: Shutting down VM
+12-24 11:06:34.556  4980  4980 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:34.556  4980  4980 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:34.579  4980  4980 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:35.600  4980  4980 D AndroidRuntime: Shutting down VM
+12-24 11:06:36.889  4993  4993 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:36.890  4993  4993 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:36.917  4993  4993 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:37.948  4993  4993 D AndroidRuntime: Shutting down VM
+12-24 11:06:39.243  5005  5005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:39.244  5005  5005 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:39.268  5005  5005 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:40.287  5005  5005 D AndroidRuntime: Shutting down VM
+12-24 11:06:41.578  5017  5017 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 11:06:41.579  5017  5017 D AndroidRuntime: CheckJNI is OFF
+12-24 11:06:41.602  5017  5017 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 11:06:42.630  5017  5017 D AndroidRuntime: Shutting down VM
