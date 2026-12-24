@@ -1,0 +1,157 @@
+[
+[
+"device",
+true,
+"17 webview  "
+],
+[
+"install",
+false,
+"Performing Streamed Install\nadb: failed to install app.apk: cmd: Failure calling service package: Broken pipe (32)\n\n"
+],
+[
+"home shows articles",
+false,
+""
+],
+[
+"article opens",
+false,
+""
+],
+[
+"back returns to the list",
+false,
+""
+],
+[
+"search 107",
+false,
+""
+],
+[
+"article 107 opens",
+false,
+""
+],
+[
+"article saved",
+false,
+""
+],
+[
+"share sheet opens",
+true,
+"topResumedActivity=ActivityRecord{169244523 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t2}\n  Resume"
+],
+[
+"PDF viewer opens",
+false,
+"topResumedActivity=ActivityRecord{169244523 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t2}\n  Resume"
+],
+[
+"PDF title and buttons",
+false,
+""
+],
+[
+"PDF can be shared",
+true,
+"topResumedActivity=ActivityRecord{169244523 u0 com.google.android.apps.nexuslauncher/.NexusLauncherA"
+],
+[
+"viewer still open",
+false,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+false,
+""
+],
+[
+"PDF saved in Downloads",
+false,
+""
+],
+[
+"back from tab goes home",
+false,
+""
+],
+[
+"back on home leaves the app",
+true,
+"topResumedActivity=ActivityRecord{103914860 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}\n  Resume"
+],
+[
+"opens again",
+false,
+""
+],
+[
+"dark mode",
+false,
+"Night mode: yes\n mStartDreamImmediatelyOnDock=true  mNightMode=2 (yes)  mOverrideOn/Off=false/false  mAttentionModeThemeOverlay=1000 mNightModeLocked=true\n"
+],
+[
+"survives when Android kills the page engine",
+false,
+"0 killed, found=False diff=999, top=topResumedActivity=ActivityRecord{103914860 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}\n  Resume"
+],
+[
+"works without internet",
+false,
+"999"
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+false,
+""
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+false,
+""
+],
+[
+"and uses it on next open",
+false,
+""
+],
+[
+"newer APK installs over the old one",
+false,
+"ver.pm.PackageInstallerService.createSessionInternal(PackageInstallerService.java:1064)\n\tat com.android.server.pm.PackageInstallerService.createSession(PackageInstallerService.java:758)\n\t... 13 more\n\n"
+],
+[
+"saved articles are kept",
+false,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]
