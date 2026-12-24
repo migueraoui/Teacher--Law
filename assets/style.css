@@ -111,7 +111,7 @@ mark{background:var(--mark);color:inherit;border-radius:3px;box-shadow:0 0 0 1.5
 .row .v{color:var(--ink2);font-size:16px;text-align:end}
 .row.plain .t{font-weight:400}
 .row.act .t{color:var(--tint)}
-@media (hover:hover){a.row:hover,button.row:hover{background:var(--press)}}
+@media (hover:hover) and (pointer:fine){a.row:hover,button.row:hover{background:var(--press)}}
 a.row:active,button.row:active{background:var(--press)}
 .count{padding:16px 32px 0;font-size:14px;color:var(--ink2)}
 .empty{padding:64px 36px;text-align:center;color:var(--ink2);line-height:1.7}
@@ -124,6 +124,7 @@ a.row:active,button.row:active{background:var(--press)}
 .foot{padding:26px 32px 8px;font-size:14px;line-height:1.7;color:var(--ink2)}
 
 .tabs{position:absolute;right:0;bottom:0;left:0;z-index:4;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;padding-bottom:var(--sb);background:var(--bar);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);box-shadow:0 -.5px 0 var(--sep)}
+.app.typing .tabs{display:none}
 .tabs a{display:grid;justify-items:center;align-content:center;height:56px;color:var(--ink2);font-size:13px;line-height:1.35;font-weight:500}
 .tabs a[aria-current]{color:var(--tint)}
 .tabs svg{width:25px;height:25px}

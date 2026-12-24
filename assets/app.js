@@ -429,8 +429,8 @@ $('q').addEventListener('input', e => {
   $('qClear').hidden = !e.target.value;
   clearTimeout(timer); timer = setTimeout(() => renderList(), 90);
 });
-$('q').addEventListener('focus', () => { focused = true; if (S.tab === 'home') { buildIndex(); if (!S.q && !wide.matches) renderList(); } });
-$('q').addEventListener('blur', () => { setTimeout(() => { if (document.activeElement !== $('q')) { focused = false; if (S.tab === 'home' && !S.q && !wide.matches) renderList(true); } }, 160); });
+$('q').addEventListener('focus', () => { focused = true; if (APP && !wide.matches) app.classList.add('typing'); if (S.tab === 'home') { buildIndex(); if (!S.q && !wide.matches) renderList(); } });
+$('q').addEventListener('blur', () => { app.classList.remove('typing'); setTimeout(() => { if (document.activeElement !== $('q')) { focused = false; if (S.tab === 'home' && !S.q && !wide.matches) renderList(true); } }, 160); });
 $('searchForm').addEventListener('submit', e => { e.preventDefault(); $('q').blur(); });
 $('qClear').addEventListener('click', () => { if (S.tab === 'grades') S.gq = ''; else S.q = ''; renderList(); $('q').focus(); });
 $('docSeg').addEventListener('click', e => { const b = e.target.closest('[data-doc]'); if (!b) return; S.doc = b.dataset.doc; renderList(); $('docSeg').querySelector(`[data-doc="${S.doc}"]`).focus({ preventScroll: true }); });
@@ -505,6 +505,8 @@ function bars() {                                       // لون شريط ال�
   if (APP) APP.bars(getComputedStyle(document.documentElement).getPropertyValue(S.open && !wide.matches ? '--cell' : '--bg').trim());
 }
 if (APP) {
+  let tall = innerHeight;                               // إغلاق لوحة المفاتيح ينهي الكتابة وتعود الأقسام
+  addEventListener('resize', () => { const up = innerHeight - tall; tall = innerHeight; if (up > 120) $('q').blur(); });
   window.appToast = toast;
   window.appBack = () => {
     if (sheet.open) { closeSheet(); return true; }
