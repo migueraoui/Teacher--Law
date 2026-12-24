@@ -82,7 +82,7 @@ final class Site {
         try { return open(c, path); }
         catch (IOException missing) {
             if (!safe(path)) throw missing;
-            HttpURLConnection h = connect(path, null);
+            HttpURLConnection h = connect(c, path, null);
             try {
                 if (h.getResponseCode() != 200 || !HOST.equals(h.getURL().getHost())) throw missing;
                 write(new File(new File(home(c), "extra"), path), read(h.getInputStream()));
@@ -91,8 +91,9 @@ final class Site {
         }
     }
 
-    private static HttpURLConnection connect(String path, String tag) throws IOException {
+    private static HttpURLConnection connect(Context c, String path, String tag) throws IOException {
         HttpURLConnection h = (HttpURLConnection) new URL(HOME + path).openConnection();
+        Tls.apply(c, h);
         h.setConnectTimeout(15000);
         h.setReadTimeout(30000);
         h.setUseCaches(false);
@@ -113,7 +114,7 @@ final class Site {
             for (int i = 0; i < LIVE.length; i++) {
                 byte[] have = read(open(c, base, LIVE[i]));
                 String tag = p.getString("tag" + i, null);
-                HttpURLConnection h = connect(LIVE[i], tag);
+                HttpURLConnection h = connect(c, LIVE[i], tag);
                 try {
                     int code = h.getResponseCode();
                     if (code == 304 && tag != null) { data[i] = have; tags[i] = tag; }
@@ -140,6 +141,7 @@ final class Site {
             e.commit();
             return changed || hasNext(c) ? READY : NONE;
         } catch (Exception e) {
+            android.util.Log.w("teacherlaw", "update: " + e);
             return OFFLINE;
         }
     }

@@ -122,6 +122,7 @@ public final class MainActivity extends Activity {
         box.addView(t);
         Button b = new Button(this);
         b.setText("تحديث WebView");
+        b.setAllCaps(false);
         b.setOnClickListener(new View.OnClickListener() {
             @Override public void onClick(View v) {
                 // في أندرويد 7 إلى 9 محرّك العرض هو Chrome نفسه
