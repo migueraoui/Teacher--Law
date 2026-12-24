@@ -1,0 +1,175 @@
+12-24 10:53:14.280   977   977 D CarrierSvcBindHelper: onPackageAdded: io.github.migueraoui.teacherlaw
+12-24 10:53:14.300   977   977 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-24 10:53:14.306   950   950 D MediaPlayerList: Name of package changed: io.github.migueraoui.teacherlaw
+12-24 10:53:14.309   487  1933 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:53:14.320   977   977 D CarrierSvcBindHelper: onPackageModified: io.github.migueraoui.teacherlaw
+12-24 10:53:14.329   977   977 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-24 10:53:14.340   487  1635 W BackupTransportManager: Package io.github.migueraoui.teacherlaw enabled setting: 0
+12-24 10:53:14.362   487   525 I ActivityManager: Start proc 8448:io.github.migueraoui.teacherlaw/u0a175 for next-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 10:53:14.368  6301  8398 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) io.github.migueraoui.teacherlaw
+12-24 10:53:14.415  8448  8448 I aoui.teacherlaw: Using CollectorTypeCC GC.
+12-24 10:53:14.416  8448  8448 W aoui.teacherlaw: Unexpected CPU variant for x86: x86_64.
+12-24 10:53:14.416  8448  8448 W aoui.teacherlaw: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-24 10:53:14.442  8448  8448 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:14.442  8448  8448 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:14.443  8448  8448 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.github.migueraoui.teacherlaw
+12-24 10:53:14.455  8448  8448 V GraphicsEnvironment: ANGLE Developer option for 'io.github.migueraoui.teacherlaw' set to: 'default'
+12-24 10:53:14.455  8448  8448 V GraphicsEnvironment: ANGLE GameManagerService for io.github.migueraoui.teacherlaw: false
+12-24 10:53:14.530   487   842 D CoreBackPreview: Window{c244456 u0 Splash Screen io.github.migueraoui.teacherlaw}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b84fe2, mPriority=0}
+12-24 10:53:14.578  6423  8390 I BlockstoreStorage: Clearing Blockstore Data for package io.github.migueraoui.teacherlaw [CONTEXT service_id=258 ]
+12-24 10:53:14.648  8448  8448 I WebViewFactory: Loading com.google.android.webview version 109.0.5414.123 (code 541412337)
+12-24 10:53:14.659  8448  8448 W aoui.teacherlaw: Entry not found
+12-24 10:53:14.665  8448  8448 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:14.700  8448  8448 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:14.809  8448  8485 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new"
+12-24 10:53:14.809  8448  8485 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed"
+12-24 10:53:14.853  8448  8490 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-24 10:53:14.922   487   525 I ActivityManager: Start proc 8511:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i4 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 10:53:15.094   487   925 D CoreBackPreview: Window{c22c8bf u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c4b5aea, mPriority=0}
+12-24 10:53:15.119  8511  8511 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 10:53:15.379   487   511 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:15.409   487   511 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +1s66ms
+12-24 10:53:15.409   487   570 W InputManager-JNI: Input channel object 'c244456 Splash Screen io.github.migueraoui.teacherlaw (client)' was disposed without first being removed with the input manager!
+12-24 10:53:15.411   487   842 D CoreBackPreview: Window{c244456 u0 Splash Screen io.github.migueraoui.teacherlaw EXITING}: Setting back callback null
+12-24 10:53:15.439  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.migueraoui.teacherlaw fieldId=-1 fieldName=null extras=null}, false)
+12-24 10:53:15.535  4890  4890 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_FULLY_REMOVED for io.github.migueraoui.teacherlaw for u0
+12-24 10:53:15.603  1581  2243 D MediaProvider: Deleted 0 Android/media items belonging to io.github.migueraoui.teacherlaw on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-24 10:53:15.605  1581  2243 D MediaProvider: Orphaned 1 items belonging to io.github.migueraoui.teacherlaw on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-24 10:53:15.605  1581  2243 D MediaGrants: Removed 0 media_grants for io.github.migueraoui.teacherlaw. Reason: Package orphaned
+12-24 10:53:15.616  1015  1015 D Launcher.Model: package removed received io.github.migueraoui.teacherlaw
+12-24 10:53:15.616  1015  1070 D PackageUpdatedTask: Removing app iconio.github.migueraoui.teacherlaw
+12-24 10:53:15.639  1015  1070 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=3 removedPackages=[io.github.migueraoui.teacherlaw] removedComponents=[]]
+12-24 10:53:15.897  1594  1594 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [19] apps [time=86, reason=io.github.migueraoui.teacherlaw is added]
+12-24 10:53:18.588  8567  8567 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:18.604  8567  8567 I AndroidRuntime: Using default boot image
+12-24 10:53:18.604  8567  8567 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:18.790  8567  8567 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:19.860  8567  8567 D AndroidRuntime: Shutting down VM
+12-24 10:53:21.767  8586  8586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:21.771  8586  8586 I AndroidRuntime: Using default boot image
+12-24 10:53:21.771  8586  8586 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:21.847  8586  8586 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:23.356  8586  8586 D AndroidRuntime: Shutting down VM
+12-24 10:53:24.255  8612  8612 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:24.257  8612  8612 I AndroidRuntime: Using default boot image
+12-24 10:53:24.257  8612  8612 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:24.331  8612  8612 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:25.617  8612  8612 D AndroidRuntime: Shutting down VM
+12-24 10:53:26.519  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.migueraoui.teacherlaw fieldId=-1 fieldName=null extras=null}, false)
+12-24 10:53:28.059  8646  8646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:28.061  8646  8646 I AndroidRuntime: Using default boot image
+12-24 10:53:28.061  8646  8646 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:28.137  8646  8646 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:29.613  8646  8646 D AndroidRuntime: Shutting down VM
+12-24 10:53:44.017   487  2276 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10175 user=0: from pid 8698
+12-24 10:53:44.019   487  2276 I ActivityManager: Killing 8448:io.github.migueraoui.teacherlaw/u0a175 (adj 0): stop io.github.migueraoui.teacherlaw due to from pid 8698
+12-24 10:53:44.027   487  2276 I ActivityManager: Killing 8511:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a175i4 (adj 0): isolated not needed
+12-24 10:53:44.028   487  2276 W ActivityTaskManager: Force removing ActivityRecord{e221f7f u0 io.github.migueraoui.teacherlaw/.MainActivity} t12 f}}: app died, no saved state
+12-24 10:53:44.036   487  2276 W InputManager-JNI: Input channel object 'c22c8bf io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (client)' was disposed without first being removed with the input manager!
+12-24 10:53:44.109   977   977 D CarrierSvcBindHelper: onHandleForceStop: [io.github.migueraoui.teacherlaw]
+12-24 10:53:44.117   487  2267 V ActivityManager: Got obituary of 8448:io.github.migueraoui.teacherlaw
+12-24 10:53:44.122   487  2057 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:53:44.158   487  2271 D CoreBackPreview: Window{999e32b u0 Splash Screen io.github.migueraoui.teacherlaw}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dd82121, mPriority=0}
+12-24 10:53:44.158   487   525 I ActivityManager: Start proc 8710:io.github.migueraoui.teacherlaw/u0a175 for next-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 10:53:44.189  8710  8710 I aoui.teacherlaw: Using CollectorTypeCC GC.
+12-24 10:53:44.190  8710  8710 W aoui.teacherlaw: Unexpected CPU variant for x86: x86_64.
+12-24 10:53:44.190  8710  8710 W aoui.teacherlaw: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-24 10:53:44.242  8710  8710 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:44.242  8710  8710 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:44.259  8710  8710 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.github.migueraoui.teacherlaw
+12-24 10:53:44.318  8710  8710 V GraphicsEnvironment: ANGLE Developer option for 'io.github.migueraoui.teacherlaw' set to: 'default'
+12-24 10:53:44.318  8710  8710 V GraphicsEnvironment: ANGLE GameManagerService for io.github.migueraoui.teacherlaw: false
+12-24 10:53:44.427  8710  8710 I WebViewFactory: Loading com.google.android.webview version 109.0.5414.123 (code 541412337)
+12-24 10:53:44.433  8710  8710 W aoui.teacherlaw: Entry not found
+12-24 10:53:44.437  8710  8710 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:44.446  8710  8710 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:44.616   487   525 I ActivityManager: Start proc 8740:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i5 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 10:53:44.660  8740  8740 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 10:53:44.685  8710  8756 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-24 10:53:44.720  8710  8763 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-24 10:53:44.721  8710  8763 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-24 10:53:44.800   487  2271 D CoreBackPreview: Window{bcbe197 u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fbe736d, mPriority=0}
+12-24 10:53:45.062   487   511 W ziparchive: Unable to open '/data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==/base.dm': No such file or directory
+12-24 10:53:45.063   487   511 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +940ms
+12-24 10:53:45.073   487   508 D CoreBackPreview: Window{999e32b u0 Splash Screen io.github.migueraoui.teacherlaw EXITING}: Setting back callback null
+12-24 10:53:45.073   487  2276 W InputManager-JNI: Input channel object '999e32b Splash Screen io.github.migueraoui.teacherlaw (client)' was disposed without first being removed with the input manager!
+12-24 10:53:45.085  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.migueraoui.teacherlaw fieldId=-1 fieldName=null extras=null}, false)
+12-24 10:53:48.125  8818  8818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:48.127  8818  8818 I AndroidRuntime: Using default boot image
+12-24 10:53:48.127  8818  8818 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:48.201  8818  8818 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:49.220  8818  8818 D AndroidRuntime: Shutting down VM
+12-24 10:53:51.125  8838  8838 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:51.128  8838  8838 I AndroidRuntime: Using default boot image
+12-24 10:53:51.128  8838  8838 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:53:51.204  8838  8838 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:52.716  8838  8838 D AndroidRuntime: Shutting down VM
+12-24 10:53:56.662   487   524 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10175 user=-1: installPackageLI
+12-24 10:53:56.663   487   524 I ActivityManager: Killing 8710:io.github.migueraoui.teacherlaw/u0a175 (adj 0): stop io.github.migueraoui.teacherlaw due to installPackageLI
+12-24 10:53:56.671   487   549 I PackageManager: Update package io.github.migueraoui.teacherlaw code path from /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg== to /data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==; Retain data and using new
+12-24 10:53:56.672  8740  8740 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-24 10:53:56.680   487   524 I ActivityManager: Killing 8740:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a175i5 (adj 0): isolated not needed
+12-24 10:53:56.687   487   524 W ActivityTaskManager: Force removing ActivityRecord{c8710b3 u0 io.github.migueraoui.teacherlaw/.MainActivity} t13 f}}: app died, no saved state
+12-24 10:53:56.712   487   524 W WindowManager: Exception thrown during dispatchAppVisibility Window{bcbe197 u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 10:53:56.714   487   524 W InputManager-JNI: Input channel object 'bcbe197 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (client)' was disposed without first being removed with the input manager!
+12-24 10:53:56.735   487  2276 V ActivityManager: Got obituary of 8710:io.github.migueraoui.teacherlaw
+12-24 10:53:56.777   427   573 E installd: Couldn't opendir /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==: No such file or directory
+12-24 10:53:56.777   427   573 E installd: Failed to delete /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg==: No such file or directory
+12-24 10:53:56.795   487   549 W PackageManager: com.android.server.pm.Installer$InstallerException: android.os.ServiceSpecificException: Failed to delete /data/app/~~aGJRg-WEROtvJDeyUs9kCg==/io.github.migueraoui.teacherlaw-uV7yEFm34sG3MROuXg3jzg== (code 2)
+12-24 10:53:56.847   487   549 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10175 user=0: pkg removed
+12-24 10:53:57.047   487   739 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='io.github.migueraoui.teacherlaw'}
+12-24 10:53:57.056   487   739 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='io.github.migueraoui.teacherlaw'}
+12-24 10:53:57.064   950   950 D MediaPlayerList: Name of package changed: io.github.migueraoui.teacherlaw
+12-24 10:53:57.086   487  2265 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:53:57.094   487   487 I Telecom : CarModeTracker: Package io.github.migueraoui.teacherlaw is not tracked.: SSH.oR@AlI
+12-24 10:53:57.152   487  1933 D CoreBackPreview: Window{11e0d4 u0 Splash Screen io.github.migueraoui.teacherlaw}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a98d572, mPriority=0}
+12-24 10:53:57.206   487   525 I ActivityManager: Start proc 8924:io.github.migueraoui.teacherlaw/u0a175 for next-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-24 10:53:57.286  8924  8924 I aoui.teacherlaw: Using CollectorTypeCC GC.
+12-24 10:53:57.287  8924  8924 W aoui.teacherlaw: Unexpected CPU variant for x86: x86_64.
+12-24 10:53:57.287  8924  8924 W aoui.teacherlaw: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-24 10:53:57.311   977   977 D CarrierSvcBindHelper: onPackageUpdateFinished: io.github.migueraoui.teacherlaw
+12-24 10:53:57.345   977   977 D CarrierSvcBindHelper: onPackageModified: io.github.migueraoui.teacherlaw
+12-24 10:53:57.388  8924  8924 W ziparchive: Unable to open '/data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==/base.dm': No such file or directory
+12-24 10:53:57.388  8924  8924 W ziparchive: Unable to open '/data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==/base.dm': No such file or directory
+12-24 10:53:57.389  8924  8924 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/io.github.migueraoui.teacherlaw
+12-24 10:53:57.408  8924  8924 V GraphicsEnvironment: ANGLE Developer option for 'io.github.migueraoui.teacherlaw' set to: 'default'
+12-24 10:53:57.408  8924  8924 V GraphicsEnvironment: ANGLE GameManagerService for io.github.migueraoui.teacherlaw: false
+12-24 10:53:57.428  6423  8922 W SQLiteLog: (28) double-quoted string literal: "io.github.migueraoui.teacherlaw"
+12-24 10:53:57.429   977   977 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-24 10:53:57.505   487   487 W AlarmManager: Package io.github.migueraoui.teacherlaw, uid 10175 lost permission to set exact alarms!
+12-24 10:53:57.510  6301  8916 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) io.github.migueraoui.teacherlaw
+12-24 10:53:57.667  8924  8924 I WebViewFactory: Loading com.google.android.webview version 109.0.5414.123 (code 541412337)
+12-24 10:53:57.673  8924  8924 W aoui.teacherlaw: Entry not found
+12-24 10:53:57.674  8924  8924 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:57.684  8924  8924 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/lib/x86_64:/data/app/~~K_qoTaYK3nV7uFkOuaey4Q==/com.google.android.webview-PTn8Mi7Y5CV3-Z_XxPAC7A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~YHK6PoMJ86wq3NcvvXLjaQ==/com.google.android.trichromelibrary_541412337-ZRBT7ZeEE3gcCOINkoVmEw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 10:53:57.723  8924  8952 I cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new"
+12-24 10:53:57.755   487   525 I ActivityManager: Start proc 8956:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i6 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 10:53:57.773  8924  8958 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-24 10:53:57.813  8956  8956 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 10:53:57.864   487  2275 D CoreBackPreview: Window{fc0fed0 u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2edb9ce, mPriority=0}
+12-24 10:53:58.221   487   511 W ziparchive: Unable to open '/data/app/~~ZJPCAI9YdZL0DCtVZSPosA==/io.github.migueraoui.teacherlaw-SGIAUP1xy3DQNlREC4SO6w==/base.dm': No such file or directory
+12-24 10:53:58.224   487   511 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +1s134ms
+12-24 10:53:58.244   487  2275 W InputManager-JNI: Input channel object '11e0d4 Splash Screen io.github.migueraoui.teacherlaw (client)' was disposed without first being removed with the input manager!
+12-24 10:53:58.256   487   842 D CoreBackPreview: Window{11e0d4 u0 Splash Screen io.github.migueraoui.teacherlaw EXITING}: Setting back callback null
+12-24 10:53:58.277  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.migueraoui.teacherlaw fieldId=-1 fieldName=null extras=null}, false)
+12-24 10:54:01.289  9017  9017 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:54:01.294  9017  9017 I AndroidRuntime: Using default boot image
+12-24 10:54:01.294  9017  9017 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:54:01.379  9017  9017 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:54:02.396  9017  9017 D AndroidRuntime: Shutting down VM
+12-24 10:54:04.283  9037  9037 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:54:04.286  9037  9037 I AndroidRuntime: Using default boot image
+12-24 10:54:04.286  9037  9037 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:54:04.360  9037  9037 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:54:05.853  9037  9037 D AndroidRuntime: Shutting down VM
+12-24 10:54:06.760  9056  9056 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:54:06.762  9056  9056 I AndroidRuntime: Using default boot image
+12-24 10:54:06.763  9056  9056 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:54:06.837  9056  9056 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:54:08.066  9056  9056 D AndroidRuntime: Shutting down VM
+12-24 10:54:08.948  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.migueraoui.teacherlaw fieldId=-1 fieldName=null extras=null}, false)
+12-24 10:54:10.493  9087  9087 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:54:10.496  9087  9087 I AndroidRuntime: Using default boot image
+12-24 10:54:10.496  9087  9087 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:54:10.570  9087  9087 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:54:11.583  9087  9087 D AndroidRuntime: Shutting down VM

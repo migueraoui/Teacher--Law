@@ -1,0 +1,203 @@
+12-24 10:52:10.872  1773  5739 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 10:52:10.873  1773  5736 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 10:52:10.875  2416  5750 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 10:52:10.955  2416  5750 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://4r8qUCrAhUTV46jaQ_qUyaTKO0kN1X_mzVUh0Lp-dQdmXR8oboGjBOfp-ODSgtNgvKnDhIX1iWgd1yp6SUsw_Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-24 10:52:11.017  2252  5745 I UpdateIcingCorporaServi: Updating corpora: APPS=io.github.migueraoui.teacherlaw, CONTACTS=MAYBE
+12-24 10:52:11.077  5814  5814 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:11.077  5814  5814 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:11.110  5814  5814 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 10:52:11.112  1650  2951 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 10:52:11.127  1650  2114 I ActivityManager: Start proc 5865:io.github.migueraoui.teacherlaw/u0a79 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:52:11.199  5865  5865 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-1/lib/x86_64
+12-24 10:52:11.230  5865  5865 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:52:11.256  5865  5865 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:11.256  5865  5865 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:11.256  5865  5865 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:11.256  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:11.256  5865  5865 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:11.256  5865  5865 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:11.257  5865  5865 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:11.257  5865  5865 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:11.257  5865  5865 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:11.257  5865  5865 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:11.257  5865  5865 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:11.257  5865  5865 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:11.292  5865  5865 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:11.296  5865  5885 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new (No such file or directory)
+12-24 10:52:11.296  5865  5885 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed (No such file or directory)
+12-24 10:52:11.311  5865  5865 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-24 10:52:11.311  1650  2228 I ActivityManager: Start proc 5887:com.android.chrome:webview_service/u0a37 for service com.android.chrome/org.chromium.android_webview.services.VariationsSeedServer
+12-24 10:52:11.747  1650  1671 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +631ms
+12-24 10:52:11.748  5814  5814 D AndroidRuntime: Shutting down VM
+12-24 10:52:11.771  1650  1671 I WindowManager: Destroying surface Surface(name=Starting io.github.migueraoui.teacherlaw) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-24 10:52:11.835  5865  5882 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:52:14.886  5962  5962 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:14.888  5962  5962 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:14.922  5962  5962 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:15.949  5962  5962 D AndroidRuntime: Shutting down VM
+12-24 10:52:17.091  5977  5977 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:17.092  5977  5977 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:17.125  5977  5977 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:18.293  5977  5977 D AndroidRuntime: Shutting down VM
+12-24 10:52:18.455  5992  5992 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:18.456  5992  5992 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:18.492  5992  5992 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:19.667  5992  5992 D AndroidRuntime: Shutting down VM
+12-24 10:52:19.824  6005  6005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:19.825  6005  6005 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:19.855  6005  6005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:52:19.873  6005  6005 D AndroidRuntime: Shutting down VM
+12-24 10:52:21.490  6016  6016 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:21.491  6016  6016 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:21.524  6016  6016 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:22.702  6016  6016 D AndroidRuntime: Shutting down VM
+12-24 10:52:22.854  6029  6029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:22.855  6029  6029 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:22.887  6029  6029 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:52:22.896  6029  6029 D AndroidRuntime: Shutting down VM
+12-24 10:52:36.527  6044  6044 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:36.528  6044  6044 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:36.559  6044  6044 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 10:52:36.563  1650  2116 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10079 user=0: from pid 6044
+12-24 10:52:36.563  1650  2116 I ActivityManager: Killing 5865:io.github.migueraoui.teacherlaw/u0a79 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 10:52:36.564  1650  2116 W ActivityManager: Force removing ActivityRecord{58f773a u0 io.github.migueraoui.teacherlaw/.MainActivity t7}: app died, no saved state
+12-24 10:52:36.571  1650  1692 W InputDispatcher: channel '62ed5fd io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-24 10:52:36.571  1650  1692 E InputDispatcher: channel '62ed5fd io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-24 10:52:36.572  1650  2116 W InputDispatcher: Attempted to unregister already unregistered input channel '62ed5fd io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)'
+12-24 10:52:36.572  1650  2116 I WindowManager: Destroying surface Surface(name=io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.removeLocked:1456 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2484 com.android.server.wm.WindowManagerService.removeWindowLocked:2442 com.android.server.wm.WindowManagerService.removeWindowLocked:2311 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-24 10:52:36.577  6044  6044 D AndroidRuntime: Shutting down VM
+12-24 10:52:36.770  6054  6054 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:36.772  6054  6054 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:36.828  6054  6054 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 10:52:36.832  1650  1679 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 10:52:36.846  1650  3591 I ActivityManager: Start proc 6064:io.github.migueraoui.teacherlaw/u0a79 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:52:36.900  6064  6064 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-1/lib/x86_64
+12-24 10:52:36.942  6064  6064 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:52:36.963  6064  6064 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:36.963  6064  6064 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:36.963  6064  6064 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:36.963  6064  6064 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:36.963  6064  6064 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:36.963  6064  6064 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:36.963  6064  6064 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:36.963  6064  6064 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:36.963  6064  6064 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:36.964  6064  6064 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:36.964  6064  6064 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:36.997  6064  6064 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:37.007  6064  6064 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-24 10:52:37.038  6064  6064 I chromium: [INFO:aw_field_trial_creator.cc(54)] First-WebView-Experiment not found
+12-24 10:52:37.435  1650  1671 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +599ms
+12-24 10:52:37.436  6054  6054 D AndroidRuntime: Shutting down VM
+12-24 10:52:37.455  1650  1671 I WindowManager: Destroying surface Surface(name=Starting io.github.migueraoui.teacherlaw) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-24 10:52:37.561  6064  6081 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:52:40.560  6122  6122 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:40.561  6122  6122 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:40.592  6122  6122 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:41.615  6122  6122 D AndroidRuntime: Shutting down VM
+12-24 10:52:42.738  6135  6135 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:42.739  6135  6135 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:42.770  6135  6135 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:43.944  6135  6135 D AndroidRuntime: Shutting down VM
+12-24 10:52:47.061  1650  1676 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl1545550457.tmp/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 vmSafeMode=false debuggable=false target-filter=interpret-only oatDir = /data/app/vmdl1545550457.tmp/oat sharedLibraries=null
+12-24 10:52:47.118  1650  1664 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10079 user=-1: installPackageLI
+12-24 10:52:47.118  1650  1664 I ActivityManager: Killing 6064:io.github.migueraoui.teacherlaw/u0a79 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 10:52:47.119  1650  1664 W ActivityManager: Force removing ActivityRecord{a131e5f u0 io.github.migueraoui.teacherlaw/.MainActivity t8}: app died, no saved state
+12-24 10:52:47.121  1650  1664 I WindowManager: Destroying surface Surface(name=io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.removeLocked:1456 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2484 com.android.server.wm.WindowManagerService.removeWindowLocked:2442 com.android.server.wm.WindowManagerService.removeWindowLocked:2311 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-24 10:52:47.144  1650  1676 I PackageManager: Package io.github.migueraoui.teacherlaw codePath changed from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2; Retaining data and using new
+12-24 10:52:47.144  1650  1676 W PackageManager: Code path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+12-24 10:52:47.144  1650  1676 W PackageManager: Resource path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-1 to /data/app/io.github.migueraoui.teacherlaw-2
+12-24 10:52:47.243  1650  1676 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10079 user=0: pkg removed
+12-24 10:52:47.488  2416  6189 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 10:52:47.514  2416  6189 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://4r8qUCrAhUTV46jaQ_qUyaTKO0kN1X_mzVUh0Lp-dQdmXR8oboGjBOfp-ODSgtNgvKnDhIX1iWgd1yp6SUsw_Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-24 10:52:47.518  6164  6164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:47.519  6164  6164 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:47.541  2252  6199 I UpdateIcingCorporaServi: Updating corpora: APPS=io.github.migueraoui.teacherlaw, CONTACTS=MAYBE
+12-24 10:52:47.558  6164  6164 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-24 10:52:47.560  1650  3591 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0 on display 0
+12-24 10:52:47.578  1650  1905 I ActivityManager: Start proc 6225:io.github.migueraoui.teacherlaw/u0a79 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:52:47.637  6225  6225 W System  : ClassLoader referenced unknown path: /data/app/io.github.migueraoui.teacherlaw-2/lib/x86_64
+12-24 10:52:47.680  6225  6225 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:52:47.702  6225  6225 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:47.702  6225  6225 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:47.702  6225  6225 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:47.702  6225  6225 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:47.702  6225  6225 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:47.702  6225  6225 I art     :   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:349)
+12-24 10:52:47.702  6225  6225 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:194)
+12-24 10:52:47.702  6225  6225 I art     :   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2325)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2320)
+12-24 10:52:47.702  6225  6225 I art     :   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2379)
+12-24 10:52:47.703  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:627)
+12-24 10:52:47.703  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:572)
+12-24 10:52:47.703  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:555)
+12-24 10:52:47.703  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:542)
+12-24 10:52:47.703  6225  6225 I art     :   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:532)
+12-24 10:52:47.703  6225  6225 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:47.703  6225  6225 I art     :   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:47.726  6225  6244 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new (No such file or directory)
+12-24 10:52:47.726  6225  6225 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:47.731  1821  1821 W asset   : Asset path /data/app/io.github.migueraoui.teacherlaw-1/base.apk is neither a directory nor file (type=1).
+12-24 10:52:47.731  1821  1821 W PackageManager: Failure retrieving resources for io.github.migueraoui.teacherlaw
+12-24 10:52:47.731  1821  1821 W asset   : Asset path /data/app/io.github.migueraoui.teacherlaw-1/base.apk is neither a directory nor file (type=1).
+12-24 10:52:47.731  1821  1821 W PackageManager: Failure retrieving resources for io.github.migueraoui.teacherlaw
+12-24 10:52:47.731  1821  1821 W asset   : Asset path /data/app/io.github.migueraoui.teacherlaw-1/base.apk is neither a directory nor file (type=1).
+12-24 10:52:47.732  1821  1821 W PackageManager: Failure retrieving resources for io.github.migueraoui.teacherlaw
+12-24 10:52:47.733  6225  6225 I cr_BrowserStartup: Initializing chromium process, singleProcess=true
+12-24 10:52:47.765  6225  6225 I chromium: [INFO:aw_field_trial_creator.cc(54)] First-WebView-Experiment not found
+12-24 10:52:48.202  1650  1671 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +638ms
+12-24 10:52:48.202  6164  6164 D AndroidRuntime: Shutting down VM
+12-24 10:52:48.227  1650  1671 I WindowManager: Destroying surface Surface(name=Starting io.github.migueraoui.teacherlaw) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.destroyOrSaveSurface:2100 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-24 10:52:48.260  6225  6242 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:52:51.320  6296  6296 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:51.321  6296  6296 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:51.353  6296  6296 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:52.375  6296  6296 D AndroidRuntime: Shutting down VM
+12-24 10:52:53.507  6315  6315 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:53.508  6315  6315 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:53.553  6315  6315 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:54.728  6315  6315 D AndroidRuntime: Shutting down VM
+12-24 10:52:54.870  6328  6328 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:54.871  6328  6328 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:54.902  6328  6328 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:56.068  6328  6328 D AndroidRuntime: Shutting down VM
+12-24 10:52:56.209  6341  6341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:56.209  6341  6341 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:56.239  6341  6341 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:52:56.254  6341  6341 D AndroidRuntime: Shutting down VM
+12-24 10:52:57.872  6351  6351 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:57.873  6351  6351 D AndroidRuntime: CheckJNI is OFF
+12-24 10:52:57.905  6351  6351 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:58.925  6351  6351 D AndroidRuntime: Shutting down VM

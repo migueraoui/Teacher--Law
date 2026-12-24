@@ -1,0 +1,152 @@
+[
+[
+"device",
+true,
+"9 webview versionName=69.0.3497.100 Current WebView Update Service state\n  Current WebView package (name, version): (com.android.chrome, 69.0.3497.100)"
+],
+[
+"install",
+true,
+""
+],
+[
+"home shows articles",
+true,
+""
+],
+[
+"article opens",
+true,
+""
+],
+[
+"back returns to the list",
+true,
+""
+],
+[
+"search 107",
+true,
+""
+],
+[
+"article 107 opens",
+true,
+""
+],
+[
+"article saved",
+true,
+""
+],
+[
+"share sheet opens",
+true,
+"mResumedActivity: ActivityRecord{775dcc1 u0 android/com.android.internal.app.ChooserActivity t6}\n  ResumedActivity: Acti"
+],
+[
+"PDF viewer opens",
+false,
+"mResumedActivity: ActivityRecord{df4dcbf u0 io.github.migueraoui.teacherlaw/.MainActivity t6}\n  ResumedActivity: Activit"
+],
+[
+"PDF page has text",
+true,
+"0.021"
+],
+[
+"PDF title and buttons",
+false,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+true,
+""
+],
+[
+"storage permission asked",
+true,
+""
+],
+[
+"PDF saved in Downloads",
+true,
+"total 388\n-rw-rw---- 1 root sdcard_rw 395692 2026-12-24 10:51 المرسوم التنفيذي رقم 25-54.pdf\n"
+],
+[
+"back from tab goes home",
+true,
+""
+],
+[
+"back on home leaves the app",
+false,
+"mResumedActivity: ActivityRecord{df4dcbf u0 io.github.migueraoui.teacherlaw/.MainActivity t6}\n  ResumedActivity: Activit"
+],
+[
+"opens again",
+true,
+""
+],
+[
+"survives when Android kills the page engine",
+true,
+"1"
+],
+[
+"works without internet",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+true,
+"f7a3-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2cf7a3-4902&quot;</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cf7a3-9600&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cf7a1-9a56e&quot;</string>\n</map>\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+true,
+"f7a3-1b9e&quot;</string>\n    <string name=\"tag1\">W/&quot;6b2cf7a3-4902&quot;</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cf7a3-9600&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cf7a1-9a56e&quot;</string>\n</map>\n"
+],
+[
+"and uses it on next open",
+true,
+"03601b89d993abecf06ecd4848</string>\n    <int name=\"code\" value=\"1\" />\n    <string name=\"tag2\">W/&quot;6b2cf7a3-9600&quot;</string>\n    <string name=\"tag3\">W/&quot;6b2cf7a1-9a56e&quot;</string>\n</map>\n0\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Performing Streamed Install\nSuccess\n"
+],
+[
+"saved articles are kept",
+true,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]

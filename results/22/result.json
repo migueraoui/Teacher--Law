@@ -1,0 +1,142 @@
+[
+[
+"device",
+true,
+"5.1.1 webview versionName=39 "
+],
+[
+"install",
+true,
+""
+],
+[
+"home shows articles",
+false,
+""
+],
+[
+"article opens",
+false,
+""
+],
+[
+"back returns to the list",
+false,
+""
+],
+[
+"search 107",
+false,
+""
+],
+[
+"article 107 opens",
+false,
+""
+],
+[
+"article saved",
+false,
+""
+],
+[
+"share sheet opens",
+true,
+"/system/bin/sh: head: not found"
+],
+[
+"PDF viewer opens",
+false,
+"/system/bin/sh: head: not found"
+],
+[
+"PDF page has text",
+true,
+"0.02"
+],
+[
+"PDF title and buttons",
+false,
+""
+],
+[
+"back from PDF",
+false,
+""
+],
+[
+"rotation keeps the article",
+false,
+""
+],
+[
+"PDF saved in Downloads",
+false,
+"/sdcard/Download/: No such file or directory\r\n"
+],
+[
+"back from tab goes home",
+false,
+""
+],
+[
+"back on home leaves the app",
+true,
+"/system/bin/sh: head: not found"
+],
+[
+"opens again",
+false,
+""
+],
+[
+"works without internet",
+false,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+],
+[
+"checks the live site",
+false,
+"<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\r\n<map>\r\n    <int name=\"code\" value=\"1\" />\r\n</map>\r\n"
+],
+[
+"already up to date",
+true,
+""
+],
+[
+"older app fetches the new version",
+false,
+"<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\r\n<map>\r\n    <int name=\"code\" value=\"1\" />\r\n</map>\r\n"
+],
+[
+"and uses it on next open",
+false,
+"<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\r\n<map>\r\n    <int name=\"code\" value=\"1\" />\r\n</map>\r\ngrep: /data/data/io.github.migueraoui.teacherlaw/no_backup/www/*/assets/app.js: No such file or directory\r\n"
+],
+[
+"newer APK installs over the old one",
+true,
+"Performing Push Install\n\tpkg: /data/local/tmp/newer.apk\r\nSuccess\r\nout/newer.apk: 1 file pushed, 0 skipped. 3006.4 MB/s (2346087 bytes in 0.001s)\n"
+],
+[
+"saved articles are kept",
+false,
+""
+],
+[
+"no crash in updates",
+true,
+"[]"
+]
+]

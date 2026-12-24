@@ -1,0 +1,356 @@
+12-24 10:52:23.961  1813  2135 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}, null
+12-24 10:52:23.961  1813  2135 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}, null
+12-24 10:52:23.969  1813  2135 E RecentsTaskLoader: Unexpected null component name or activity info: ComponentInfo{io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}, null
+12-24 10:52:24.151  1776  1776 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=io.github.migueraoui.teacherlaw]
+12-24 10:52:24.375  2157  6750 I Icing   : doRemovePackageData io.github.migueraoui.teacherlaw
+12-24 10:52:24.713  1646  1685 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl106504687.tmp/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl106504687.tmp/oat sharedLibraries=null
+12-24 10:52:25.323  1776  6757 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 10:52:25.334  1776  6832 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 10:52:25.346  1940  1940 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-24 10:52:25.352  2157  6749 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 10:52:25.469  2157  6749 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://4r8qUCrAhUTV46jaQ_qUyaTKO0kN1X_mzVUh0Lp-dQdmXR8oboGjBOfp-ODSgtNgvKnDhIX1iWgd1yp6SUsw_Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-24 10:52:28.331  1646  2444 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:52:28.349  1646  5237 I ActivityManager: Start proc 6844:io.github.migueraoui.teacherlaw/u0a78 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:52:28.404  6844  6844 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:52:28.451  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.451  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.455  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.455  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.455  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.457  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.457  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.457  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.457  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.457  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.458  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.458  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.459  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.459  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.459  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.461  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.461  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.461  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.461  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.462  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.462  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.462  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.462  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.462  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.463  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.463  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.463  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.463  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.463  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.465  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:28.465  6844  6844 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:28.465  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:28.465  6844  6844 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:28.465  6844  6844 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:28.465  6844  6844 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:28.466  6844  6844 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:28.512  6844  6866 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new (No such file or directory)
+12-24 10:52:28.512  6844  6866 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed (No such file or directory)
+12-24 10:52:28.515  6844  6844 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:28.527  1646  4440 I ActivityManager: Start proc 6868:com.android.chrome:webview_service/u0a50 for service com.android.chrome/org.chromium.android_webview.services.VariationsSeedServer
+12-24 10:52:28.529  6844  6844 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 10:52:28.540  1646  5104 I ActivityManager: Start proc 6878:com.android.chrome:sandboxed_process0/u0i3 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-24 10:52:28.659  6878  6921 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:28.928  1646  1672 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +586ms
+12-24 10:52:29.034  6844  6863 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:52:29.142  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 2 lines
+12-24 10:52:29.231  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 2 lines
+12-24 10:52:29.357  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 2 lines
+12-24 10:52:29.914  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 4 lines
+12-24 10:52:30.628  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 8 lines
+12-24 10:52:32.095  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 4 lines
+12-24 10:52:32.148  6944  6944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:32.200  6944  6944 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:33.223  6944  6944 D AndroidRuntime: Shutting down VM
+12-24 10:52:34.388  6964  6964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:34.432  6964  6964 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:35.726  6964  6964 D AndroidRuntime: Shutting down VM
+12-24 10:52:35.887  6981  6981 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:35.928  6981  6981 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:37.225  6981  6981 D AndroidRuntime: Shutting down VM
+12-24 10:52:37.375  6996  6996 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:37.413  6996  6996 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:52:37.428  6996  6996 D AndroidRuntime: Shutting down VM
+12-24 10:52:38.294  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 14 lines
+12-24 10:52:39.054  7007  7007 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:39.092  7007  7007 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:40.386  7007  7007 D AndroidRuntime: Shutting down VM
+12-24 10:52:40.550  7022  7022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:40.588  7022  7022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:52:40.597  7022  7022 D AndroidRuntime: Shutting down VM
+12-24 10:52:41.051  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 12 lines
+12-24 10:52:42.941  6844  6918 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 12 lines
+12-24 10:52:54.139  1646  1808 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10078 user=0: from pid 7040
+12-24 10:52:54.140  1646  1808 I ActivityManager: Killing 6844:io.github.migueraoui.teacherlaw/u0a78 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 10:52:54.148  1646  1808 W ActivityManager: Force removing ActivityRecord{ceb27dc u0 io.github.migueraoui.teacherlaw/.MainActivity t9}: app died, no saved state
+12-24 10:52:54.159  1646  1808 I WindowManager: Failed to capture screenshot of Token{66d30e5 ActivityRecord{ceb27dc u0 io.github.migueraoui.teacherlaw/.MainActivity t9 f}} appWin=Window{f410eca u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity} drawState=4
+12-24 10:52:54.240  1646  2669 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:52:54.277  1646  3976 I ActivityManager: Start proc 7047:io.github.migueraoui.teacherlaw/u0a78 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:52:54.362  7047  7047 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:52:54.396  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.396  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.397  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.397  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.397  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.398  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.398  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.398  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.398  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.398  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.398  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.398  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.398  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.398  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.399  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.399  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.400  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.400  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.400  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.400  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.400  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.406  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.407  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.407  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.407  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.407  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.407  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.407  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.407  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.408  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:52:54.408  7047  7047 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:52:54.408  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:52:54.408  7047  7047 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:52:54.408  7047  7047 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:52:54.409  7047  7047 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:52:54.445  7047  7047 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:54.454  7047  7047 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 10:52:54.464  1646  1808 I ActivityManager: Start proc 7072:com.android.chrome:sandboxed_process0/u0i4 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-24 10:52:54.471  7047  7047 I chromium: [INFO:aw_field_trial_creator.cc(54)] First-WebView-Experiment not found
+12-24 10:52:54.569  7072  7105 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:52:54.912  1646  1672 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +644ms
+12-24 10:52:54.979  7047  7066 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:52:55.681  7047  7113 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 8 lines
+12-24 10:52:56.580  7047  7113 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 8 lines
+12-24 10:52:58.098  7047  7113 I chatty  : uid=10078(u0_a78) io.github.migueraoui.teacherlaw identical 4 lines
+12-24 10:52:58.105  7140  7140 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:52:58.166  7140  7140 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:52:59.194  7140  7140 D AndroidRuntime: Shutting down VM
+12-24 10:53:00.341  7157  7157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:00.385  7157  7157 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:01.710  7157  7157 D AndroidRuntime: Shutting down VM
+12-24 10:53:04.968  1646  1685 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl299252077.tmp/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl299252077.tmp/oat sharedLibraries=null
+12-24 10:53:05.033  1646  1664 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10078 user=-1: installPackageLI
+12-24 10:53:05.033  1646  1664 I ActivityManager: Killing 7047:io.github.migueraoui.teacherlaw/u0a78 (adj 0): stop io.github.migueraoui.teacherlaw
+12-24 10:53:05.038  1646  1664 W ActivityManager: Force removing ActivityRecord{e5dc5eb u0 io.github.migueraoui.teacherlaw/.MainActivity t10}: app died, no saved state
+12-24 10:53:05.042  1646  1664 I WindowManager: Failed to capture screenshot of Token{efd0f48 ActivityRecord{e5dc5eb u0 io.github.migueraoui.teacherlaw/.MainActivity t10 f}} appWin=Window{6b297a1 u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity} drawState=4
+12-24 10:53:05.109  1646  1685 I PackageManager: Package io.github.migueraoui.teacherlaw codePath changed from /data/app/io.github.migueraoui.teacherlaw-KuATashEjQxSAoqHiGg4DQ== to /data/app/io.github.migueraoui.teacherlaw-gU0GJVWoeGil7hMBOZGPmQ==; Retaining data and using new
+12-24 10:53:05.110  1646  1685 W PackageManager: Code path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-KuATashEjQxSAoqHiGg4DQ== to /data/app/io.github.migueraoui.teacherlaw-gU0GJVWoeGil7hMBOZGPmQ==
+12-24 10:53:05.110  1646  1685 W PackageManager: Resource path for io.github.migueraoui.teacherlaw changing from /data/app/io.github.migueraoui.teacherlaw-KuATashEjQxSAoqHiGg4DQ== to /data/app/io.github.migueraoui.teacherlaw-gU0GJVWoeGil7hMBOZGPmQ==
+12-24 10:53:05.326  1646  1685 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10078 user=0: pkg removed
+12-24 10:53:05.352  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-24 10:53:05.352  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 10:53:05.367  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 10:53:05.367  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-24 10:53:05.367  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-24 10:53:05.367  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 10:53:05.367  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 10:53:05.368  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.backgroundsignin.BackgroundSignInBroadcastReceiver
+12-24 10:53:05.368  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-24 10:53:05.371  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-24 10:53:05.371  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-24 10:53:05.371  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 10:53:05.372  1646  1664 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 10:53:05.408  1646  2026 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-24 10:53:05.434  1646  5058 I ActivityManager: Start proc 7224:io.github.migueraoui.teacherlaw/u0a78 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-24 10:53:05.536  1940  1940 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-24 10:53:05.605  7224  7224 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-24 10:53:05.618  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.618  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.618  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.618  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.618  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.619  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.619  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.619  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.619  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.619  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.620  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.620  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.620  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.620  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.620  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.620  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.620  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.620  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.620  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.621  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.621  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.621  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.621  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.621  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.622  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getWebViewProviderClass(java.lang.ClassLoader) (WebViewFactory.java:150)
+12-24 10:53:05.622  7224  7224 I zygote64:   at java.lang.Class android.webkit.WebViewFactory.getProviderClass() (WebViewFactory.java:417)
+12-24 10:53:05.622  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() (WebViewFactory.java:211)
+12-24 10:53:05.622  7224  7224 I zygote64:   at android.webkit.WebViewFactoryProvider android.webkit.WebView.getFactory() (WebView.java:2467)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.ensureProviderCreated() (WebView.java:2462)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.setOverScrollMode(int) (WebView.java:2527)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int, java.util.Map, boolean) (WebView.java:636)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int, int) (WebView.java:581)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet, int) (WebView.java:564)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context, android.util.AttributeSet) (WebView.java:551)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void android.webkit.WebView.<init>(android.content.Context) (WebView.java:541)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.openWeb(java.lang.String) (MainActivity.java:84)
+12-24 10:53:05.622  7224  7224 I zygote64:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:79)
+12-24 10:53:05.652  2157  7246 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 10:53:05.689  7224  7292 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new (No such file or directory)
+12-24 10:53:05.699  7224  7224 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:53:05.718  7224  7224 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-24 10:53:05.730  1646  1660 I ActivityManager: Start proc 7296:com.android.chrome:sandboxed_process0/u0i5 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-24 10:53:05.734  7224  7224 I chromium: [INFO:aw_field_trial_creator.cc(54)] First-WebView-Experiment not found
+12-24 10:53:05.842  2157  7246 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://4r8qUCrAhUTV46jaQ_qUyaTKO0kN1X_mzVUh0Lp-dQdmXR8oboGjBOfp-ODSgtNgvKnDhIX1iWgd1yp6SUsw_Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-24 10:53:05.863  7296  7331 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-24 10:53:06.204  1646  1672 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +781ms
+12-24 10:53:06.206  7224  7264 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-24 10:53:06.262  1402  1734 E SurfaceFlinger: Failed to find layer (Splash Screen io.github.migueraoui.teacherlaw#0) in layer parent (no-parent).
+12-24 10:53:09.415  7371  7371 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:09.511  7371  7371 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:10.937  7371  7371 D AndroidRuntime: Shutting down VM
+12-24 10:53:11.099  7388  7388 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:11.148  7388  7388 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:12.457  7388  7388 D AndroidRuntime: Shutting down VM
+12-24 10:53:12.637  7407  7407 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:12.675  7407  7407 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-24 10:53:12.681  7407  7407 D AndroidRuntime: Shutting down VM
+12-24 10:53:14.311  7417  7417 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-24 10:53:14.353  7417  7417 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:53:15.378  7417  7417 D AndroidRuntime: Shutting down VM
