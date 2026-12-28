@@ -7,12 +7,12 @@ true,
 [
 "install 1.2",
 true,
-"Serving...\nPerforming Incremental Install\nSuccess\nInstall command complete in 1166 ms\nAll files should be loaded. Notifying the device.\n"
+"Serving...\nPerforming Incremental Install\nSuccess\nInstall command complete in 1888 ms\nAll files should be loaded. Notifying the device.\n"
 ],
 [
 "site change shown in the same opening",
 true,
-"ring> <long name=\"told\" value=\"1798464986471\" /> <int name=\"apk\" value=\"4\" /> <string name=\"tag2\">W/&quot;f177032f2614523cd1023ae8063a0a3217e8f372559a9bcdf88ace0fc04a4585&quot;</string> <string name=\"tag3\">W/&quot;110be4d24e3a805afb0baf14728061c0278225c642c7487b191c2ad960ebfc3f&quot;</string> </map>"
+"ring> <long name=\"told\" value=\"1798465417660\" /> <int name=\"apk\" value=\"4\" /> <string name=\"tag2\">W/&quot;f177032f2614523cd1023ae8063a0a3217e8f372559a9bcdf88ace0fc04a4585&quot;</string> <string name=\"tag3\">W/&quot;110be4d24e3a805afb0baf14728061c0278225c642c7487b191c2ad960ebfc3f&quot;</string> </map>"
 ],
 [
 "new version offered",
@@ -32,7 +32,7 @@ true,
 [
 "asks for the one-time permission",
 true,
-"topResumedActivity=ActivityRecord{223822327 u0 com.android.settings/.spa.SpaActivity t10}\n  ResumedActivity: ActivityRec"
+"topResumedActivity=ActivityRecord{45005395 u0 com.android.settings/.spa.SpaActivity t10}\n  ResumedActivity: ActivityReco"
 ],
 [
 "permission is on",
@@ -86,8 +86,8 @@ true,
 ],
 [
 "same article, same place",
-false,
-"6.1"
+true,
+"0.0"
 ],
 [
 "closed, still 1.2",
