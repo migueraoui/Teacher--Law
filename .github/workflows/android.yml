@@ -1,5 +1,5 @@
 name: android
-on: { push: { branches: [app-test], paths-ignore: ['results/**'] } }
+on: { push: { branches: [app-test], paths-ignore: ['results/**', 'live/**'] } }
 permissions: { contents: write }
 concurrency: { group: android, cancel-in-progress: true }
 jobs:
@@ -10,59 +10,48 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main, path: site }
       - run: sudo apt-get update -q && sudo apt-get install -y -q aapt apksigner zipalign dalvik-exchange libandroid-23-java android-framework-res
-      - name: Test builds signed with a throwaway key
+      - name: Two versions signed with a throwaway key, and a private copy of the site for them
         run: |
           mkdir -p /tmp/k out && echo PASSWORD=throwaway > /tmp/k/key.properties
           keytool -genkeypair -keystore /tmp/k/release.p12 -storetype PKCS12 -alias app -keyalg RSA -keysize 2048 -validity 30 -storepass throwaway -dname CN=test
-          export KEY=/tmp/k; chmod +x app/build.sh
-          # newer: same app, higher version number
-          cp -r app newer; sed -i 's/versionCode="[0-9]*"/versionCode="99"/' newer/AndroidManifest.xml; OUT=$PWD/out/newer.apk newer/build.sh $PWD/site
-          # older: an out-of-date copy of the site inside, so the live site is an update for it
-          cp -r site oldsite; sed -i 's/ادعوا لنا بالخير/OLDCOPY/' oldsite/assets/app.js; grep -c OLDCOPY oldsite/assets/app.js; OUT=$PWD/out/older.apk app/build.sh $PWD/oldsite
-          # probe: opens even on a WebView below the supported version
-          cp -r app probe; sed -i 's/MIN_WEBVIEW = [0-9]*/MIN_WEBVIEW = 0/' probe/src/io/github/migueraoui/teacherlaw/MainActivity.java; OUT=$PWD/out/probe.apk probe/build.sh $PWD/site
-          for v in 95.0.4638.78; do curl -fsSL -o out/webview-$v.apk https://github.com/bromite/bromite/releases/download/$v/x86_SystemWebView.apk || rm -f out/webview-$v.apk; done
-          ls -l out
-          mkdir -p results/info; { echo | openssl s_client -connect migueraoui.github.io:443 -servername migueraoui.github.io -showcerts 2>/dev/null | grep -E ' s:| i:|NotAfter'; for v in out/webview-*.apk; do aapt dump badging $v | grep -E '^package|^sdkV|native'; done; $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --list 2>/dev/null | grep -E 'system-images;android-(3[6-9]|2[0-3]).*x86' | cut -c1-90; } > results/info/info.txt || true; cat results/info/info.txt
-      - uses: actions/upload-artifact@v4
-        with: { name: r-info, path: results }
+          export KEY=/tmp/k; chmod +x app/build.sh; cp -r overlay/* site/
+          LIVE=live/$GITHUB_RUN_ID
+          sed -i "s#HOST = \"[^\"]*\"#HOST = \"raw.githubusercontent.com\"#; s#ROOT = \"[^\"]*\"#ROOT = \"/$GITHUB_REPOSITORY/app-test/$LIVE/\"#" app/src/io/github/migueraoui/teacherlaw/Site.java; grep 'HOST =' app/src/io/github/migueraoui/teacherlaw/Site.java
+          cp -r app next; sed -i 's/versionCode="[0-9]*"/versionCode="4"/; s/versionName="[^"]*"/versionName="1.3"/' next/AndroidManifest.xml; OUT=$PWD/out/next.apk next/build.sh $PWD/site
+          cp -r site oldsite; sed -i 's/ادعوا لنا بالخير/OLDCOPY/' oldsite/assets/app.js; OUT=$PWD/out/first.apk app/build.sh $PWD/oldsite
+          mkdir -p $LIVE/app $LIVE/assets; cp site/index.html $LIVE/; cp site/assets/{app.js,style.css,laws.js} $LIVE/assets/; cp out/next.apk $LIVE/app/Tachri3-Madrasi.apk
+          echo "{\"code\":4,\"name\":\"1.3\",\"file\":\"app/Tachri3-Madrasi.apk\",\"sha256\":\"$(sha256sum out/next.apk | cut -d' ' -f1)\"}" > $LIVE/app/version.json; cat $LIVE/app/version.json
+          git config user.name test; git config user.email test@users.noreply.github.com
+          for o in $(ls live | grep -v $GITHUB_RUN_ID); do git rm -rq live/$o || true; done
+          git add live; git commit -q -m "Test copy of the site"; git pull -q --rebase --autostash; git push -q; sleep 20; curl -fsS https://raw.githubusercontent.com/$GITHUB_REPOSITORY/app-test/$LIVE/app/version.json
       - uses: actions/upload-artifact@v4
         with: { name: builds, path: out }
   test:
     needs: build
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 35
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - { api: 30 }
-          - { api: 31 }
-          - { api: '37.0', ram: 6144M }
-          - { api: 21, tag: -wv95, target: default, arch: x86, webview: out/webview-95.0.4638.78.apk }
-          - { api: 23, tag: -wv95, target: default, arch: x86, webview: out/webview-95.0.4638.78.apk }
-          - { api: 28, tag: -small, profile: Nexus 4 }
+      matrix: { api: [24, 26, 28, 30, 31, 33, 34, 35, 36] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { name: builds, path: out }
       - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm && pip install pillow
       - uses: reactivecircus/android-emulator-runner@v2
-        env: { APK: "${{ matrix.apk }}", TAG: "${{ matrix.tag }}", WEBVIEW: "${{ matrix.webview }}" }
         with:
           api-level: ${{ matrix.api }}
-          target: ${{ matrix.target || 'google_apis' }}
-          arch: ${{ matrix.arch || 'x86_64' }}
-          profile: ${{ matrix.profile || 'pixel_2' }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
           disable-animations: true
           sdcard-path-or-size: 512M
-          ram-size: ${{ matrix.ram || '3072M' }}
-          emulator-boot-timeout: 900
-          emulator-options: -no-window -gpu ${{ matrix.gpu || 'swiftshader_indirect' }} -writable-system -noaudio -no-boot-anim -camera-back none -no-snapshot
-          script: python3 test.py ${{ matrix.api }}
+          ram-size: 3072M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
+          script: python3 test_up.py ${{ matrix.api }}
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: "r-${{ matrix.api }}${{ matrix.tag }}", path: results }
+        with: { name: "r-${{ matrix.api }}", path: results }
   collect:
     needs: test
     if: always()

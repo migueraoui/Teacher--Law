@@ -30,6 +30,7 @@ final class Site {
         SharedPreferences p = prefs(c);
         if (p.getInt("code", 0) != code) {
             delete(home(c));
+            delete(new File(c.getNoBackupFilesDir(), "apk"));
             p.edit().clear().putInt("code", code).commit();
         } else if (fresh && !promote(c) && p.getInt("trial", 0) > 0) {
             int n = p.getInt("trial", 0) + 1;
@@ -82,13 +83,19 @@ final class Site {
         try { return open(c, path); }
         catch (IOException missing) {
             if (!safe(path)) throw missing;
-            HttpURLConnection h = connect(c, path, null);
-            try {
-                if (h.getResponseCode() != 200 || !HOST.equals(h.getURL().getHost())) throw missing;
-                write(new File(new File(home(c), "extra"), path), read(h.getInputStream()));
-            } finally { h.disconnect(); }
+            write(new File(new File(home(c), "extra"), path), download(c, path));
             return open(c, path);
         }
+    }
+
+    /** من الموقع مباشرة، دون النسخة المحفوظة */
+    static byte[] download(Context c, String path) throws IOException {
+        if (!safe(path)) throw new FileNotFoundException(path);
+        HttpURLConnection h = connect(c, path, null);
+        try {
+            if (h.getResponseCode() != 200 || !HOST.equals(h.getURL().getHost())) throw new IOException("code " + h.getResponseCode());
+            return read(h.getInputStream());
+        } finally { h.disconnect(); }
     }
 
     private static HttpURLConnection connect(Context c, String path, String tag) throws IOException {
@@ -171,7 +178,7 @@ final class Site {
         return s.toString();
     }
 
-    private static void delete(File f) {
+    static void delete(File f) {
         File[] in = f.listFiles();
         if (in != null) for (File x : in) delete(x);
         f.delete();

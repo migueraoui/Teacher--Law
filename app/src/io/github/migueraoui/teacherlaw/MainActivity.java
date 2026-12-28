@@ -2,10 +2,12 @@ package io.github.migueraoui.teacherlaw;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
@@ -46,14 +48,15 @@ import org.json.JSONObject;
 /** الشاشة الرئيسية: تعرض ملفات الموقع المحفوظة في الهاتف داخل WebView */
 public final class MainActivity extends Activity {
     private static final int MIN_WEBVIEW = 64;                 // أقدم محرّك جُرّبت عليه الصفحات
-    private static final long CHECK_EVERY = 15 * 60 * 1000L, RELOAD_AFTER = 10 * 60 * 1000L;
+    private static final long CHECK_EVERY = 15 * 60 * 1000L, DAY = 24 * 60 * 60 * 1000L;
     private static final ExecutorService WORK = Executors.newSingleThreadExecutor();
 
     private final Handler ui = new Handler(Looper.getMainLooper());
     private FrameLayout root;
     private WebView web;
     private volatile boolean dark;
-    private boolean ready;
+    private boolean ready, updated;
+    private AlertDialog dialog;
     private int load;                                           // رقم التحميل الحالي
     private long stoppedAt, checkedAt;
     private String version = "1.0";
@@ -69,6 +72,7 @@ public final class MainActivity extends Activity {
             version = i.versionName;
         } catch (PackageManager.NameNotFoundException e) { /* مستحيل */ }
         Site.begin(this, code, state == null);
+        Upgrade.daily(this);
 
         root = new FrameLayout(this);
         root.setBackgroundColor(getResources().getColor(R.color.bg));
@@ -143,13 +147,14 @@ public final class MainActivity extends Activity {
     /* ---------- دورة الحياة ---------- */
     @Override protected void onStart() {
         super.onStart();
+        Upgrade.shown(this);
         long now = SystemClock.elapsedRealtime();
-        if (web != null && stoppedAt > 0 && now - stoppedAt > RELOAD_AFTER && Site.promote(this)) reload();
+        if (stoppedAt > 0 && Site.hasNext(this)) refresh("window.appKeep&&window.appKeep(),true");
         stoppedAt = 0;
         if (checkedAt == 0 || now - checkedAt > CHECK_EVERY) { checkedAt = now; check(false); }
     }
-    @Override protected void onStop() { super.onStop(); stoppedAt = SystemClock.elapsedRealtime(); }
-    @Override protected void onResume() { super.onResume(); if (web != null) web.onResume(); }
+    @Override protected void onStop() { super.onStop(); Upgrade.hidden(this); stoppedAt = SystemClock.elapsedRealtime(); }
+    @Override protected void onResume() { super.onResume(); if (web != null) web.onResume(); afterSettings(); }
     @Override protected void onPause() { if (web != null) web.onPause(); super.onPause(); }
     @Override protected void onSaveInstanceState(Bundle out) {
         super.onSaveInstanceState(out);
@@ -157,6 +162,7 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onDestroy() {
         ui.removeCallbacksAndMessages(null);
+        if (dialog != null) dialog.dismiss();
         if (web != null) { root.removeAllViews(); web.destroy(); web = null; }
         super.onDestroy();
     }
@@ -180,15 +186,62 @@ public final class MainActivity extends Activity {
         WORK.execute(new Runnable() {
             @Override public void run() {
                 final int r = Site.update(app);
-                if (asked) ui.post(new Runnable() {
+                final boolean newer = Upgrade.fetch(app);
+                ui.post(new Runnable() {
                     @Override public void run() {
-                        if (web == null) return;
-                        if (r == Site.READY && Site.promote(app)) { reload(); Toast.makeText(app, "تم التحديث", Toast.LENGTH_SHORT).show(); }
-                        else say(r == Site.OFFLINE ? "تعذّر الاتصال بالموقع. تحقق من الإنترنت." : "لديك آخر نسخة");
+                        if (isFinishing() || isDestroyed()) return;
+                        if (r == Site.READY) refresh(asked ? "true" : "!!(window.appIdle&&window.appIdle())");
+                        if (newer) upgrade(asked);
+                        else if (asked && r != Site.READY) say(r == Site.OFFLINE ? "تعذّر الاتصال بالموقع. تحقق من الإنترنت." : "لديك آخر نسخة");
                     }
                 });
             }
         });
+    }
+
+    /** يعرض النسخة المجلوبة إذا أجابت الصفحة بـ true: عندما لا يكون المستعمل وسط قراءة أو بحث */
+    private void refresh(String when) {
+        if (web == null) return;
+        if (!ready) { if (Site.promote(this)) reload(); return; }
+        web.evaluateJavascript(when, new ValueCallback<String>() {
+            @Override public void onReceiveValue(String v) { if (web != null && "true".equals(v) && Site.promote(MainActivity.this)) { updated = true; reload(); } }
+        });
+    }
+
+    /* ---------- تحديث التطبيق نفسه ---------- */
+    private void upgrade(boolean asked) {
+        if (Upgrade.front != this || dialog != null) return;
+        if (Upgrade.silent(this) && !asked) { Upgrade.soon(this); return; }     // يُثبَّت وحده بعد الخروج من التطبيق
+        long now = System.currentTimeMillis(), last = Site.prefs(this).getLong("told", 0);
+        if (!asked && now >= last && now - last < DAY) return;
+        Site.prefs(this).edit().putLong("told", now).apply();
+        dialog = new AlertDialog.Builder(this).setTitle("نسخة جديدة من التطبيق")
+            .setMessage("النسخة " + Upgrade.name(this) + " جاهزة للتثبيت. تبقى المواد المحفوظة كما هي."
+                + (Upgrade.allowed(this) ? "" : "\n\nسيطلب أندرويد السماح لهذا التطبيق بتثبيت تحديثاته. فعّل الخيار ثم ارجع إلى هنا. يُطلب هذا مرة واحدة فقط."))
+            .setPositiveButton("تحديث", new DialogInterface.OnClickListener() {
+                @Override public void onClick(DialogInterface d, int w) {
+                    if (Upgrade.allowed(MainActivity.this)) { install(); return; }
+                    // قد يوقف أندرويد التطبيق عند تغيير هذا الإذن، لذلك نحفظ أن المستعمل طلب التثبيت
+                    Site.prefs(MainActivity.this).edit().putLong("asking", System.currentTimeMillis()).commit();
+                    if (!start(Upgrade.settings(MainActivity.this))) say("اسمح للتطبيق بالتثبيت من إعدادات الهاتف");
+                }
+            }).setNegativeButton("لاحقا", null).create();
+        dialog.setOnDismissListener(new DialogInterface.OnDismissListener() { @Override public void onDismiss(DialogInterface d) { dialog = null; } });
+        dialog.show();
+        dialog.getWindow().getDecorView().setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+    }
+
+    private void afterSettings() {
+        long t = Site.prefs(this).getLong("asking", 0);
+        if (t == 0) return;
+        Site.prefs(this).edit().remove("asking").commit();
+        if (Math.abs(System.currentTimeMillis() - t) < 10 * 60 * 1000L && Upgrade.allowed(this) && Upgrade.ready(this) != null) install();
+    }
+
+    private void install() {
+        final Context app = getApplicationContext();
+        if (Upgrade.silent(app)) Toast.makeText(app, "يُثبَّت التحديث. افتح التطبيق بعد لحظات.", Toast.LENGTH_LONG).show();
+        WORK.execute(new Runnable() { @Override public void run() { if (!Upgrade.install(app)) say("تعذّر تثبيت التحديث"); } });
     }
 
     private void say(final String text) {
@@ -302,7 +355,7 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public String version() { return version; }
         @JavascriptInterface public boolean dark() { return dark; }
         @JavascriptInterface public void ready() {
-            ui.post(new Runnable() { @Override public void run() { ready = true; Site.ready(MainActivity.this); } });
+            ui.post(new Runnable() { @Override public void run() { ready = true; Site.ready(MainActivity.this); if (updated) { updated = false; say("تم التحديث"); } } });
         }
         @JavascriptInterface public void bars(final String css) {
             ui.post(new Runnable() { @Override public void run() { paint(css); } });
@@ -329,6 +382,8 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void view(final String path, final int page, final String title) {
             ui.post(new Runnable() { @Override public void run() { MainActivity.this.view(path, page, title); } });
         }
+        /** وجودها يعني أن هذه النسخة تحدّث نفسها */
+        @JavascriptInterface public boolean self() { return true; }
         @JavascriptInterface public void update() {
             ui.post(new Runnable() { @Override public void run() { check(true); } });
         }

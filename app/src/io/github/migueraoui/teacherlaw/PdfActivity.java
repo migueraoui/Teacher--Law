@@ -215,6 +215,8 @@ public final class PdfActivity extends Activity {
         ui.post(new Runnable() { @Override public void run() { Toast.makeText(app, s, Toast.LENGTH_SHORT).show(); } });
     }
 
+    @Override protected void onStart() { super.onStart(); Upgrade.shown(this); }
+    @Override protected void onStop() { super.onStop(); Upgrade.hidden(this); }
     @Override protected void onDestroy() {
         if (web != null) { ((ViewGroup) web.getParent()).removeView(web); web.destroy(); web = null; }
         work.execute(new Runnable() {
