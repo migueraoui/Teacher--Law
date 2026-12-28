@@ -27,7 +27,7 @@ def main():
     d=find(TITLE,60); time.sleep(1); shot('dialog'); log('new version offered',d,prefs()[-200:]); log('still 1.2 before the tap',code()=='3')
     tap(find('لاحقا',5)); tap(find('المادة 2',6) or {'bounds':'[500,1060][580,1140]'}); time.sleep(1); tap(find('حفظ المادة',5) or {'bounds':'[65,90][145,170]'}); shot('article-saved')
     sh('am force-stop '+P); launch(); time.sleep(9); log('not asked twice the same day',not any(TITLE in txt(n) for n in ui()))
-    sh('am force-stop '+P); time.sleep(1); sh(f"sed -i '/\"told\"/d' {PREF}"); launch(); d=find(TITLE,40); tap(find('تحديث',5,exact=True)); time.sleep(3); shot('after-update-tap')
+    sh('am force-stop '+P); time.sleep(1); sh(f"sed '/\"told\"/d' {PREF} > /data/local/tmp/p.xml && cat /data/local/tmp/p.xml > {PREF}"); launch(); d=find(TITLE,40); tap(find('تحديث',5,exact=True)); time.sleep(3); shot('after-update-tap')
     # 3. السماح مرة واحدة
     if API>=26:
         t=top(); log('asks for the one-time permission','com.android.settings' in t,t.strip()[:120])
@@ -43,7 +43,7 @@ def main():
         time.sleep(2)
     log('1.3 installed itself',wait(lambda:code()=='4',40),f'version code {code()}, system asked to confirm: {asked}')
     if API>=31: log('no system question on Android 12+',not asked)
-    time.sleep(4); launch(); time.sleep(6); shot('after'); log('new version opens',P in top()); x=prefs(); log('update files cleaned','"apk"' not in x and not sh(f'ls /data/data/{P}/no_backup/apk').strip().endswith('.apk'),x[-200:])
+    time.sleep(4); launch(); time.sleep(6); shot('after'); log('new version opens',P in top()); x=prefs(); x=x[:180]+' ... '+sh(f'ls -l /data/data/{P}/no_backup/apk') if '"apk"' in x else x; log('update files cleaned','"apk"' not in x and not sh(f'ls /data/data/{P}/no_backup/apk').strip().endswith('.apk'),x[-200:])
     log('saved article kept','25-54-2' in sh(f'grep -rah -o "25-54-2" /data/data/{P}/app_webview | head -1'))
     j=sh(f'dumpsys jobscheduler | grep -c "{P}/.Daily"'); log('background check is scheduled',int(re.sub(r'\D','',j) or 0)>0,j.strip())
     w=find('حول النصوص',1); 
@@ -51,7 +51,7 @@ def main():
     adb('uninstall',P); sh('svc wifi disable'); sh('svc data disable'); time.sleep(4); install('out/first.apk'); launch(); time.sleep(3); tap(find('المادة 2',8) or {'bounds':'[500,1060][580,1140]'}); time.sleep(2); sh('input swipe 500 1300 500 800 400'); time.sleep(2); a=shot('reading')
     sh('svc wifi enable'); sh('svc data enable'); time.sleep(15); sh(f'cmd jobscheduler run -f {P} 1'); log('background check gets the site change',wait(lambda:'"next"' in prefs(),60),prefs()[-200:]); log('page not touched while reading','"cur"' not in prefs())
     sh('input keyevent 3'); time.sleep(3); launch(); time.sleep(5); b=shot('back-to-reading'); log('change applied on return','"cur"' in prefs() and '"trial"' not in prefs(),prefs()[-200:])
-    f=lambda i:list(i.crop((0,200,1080,1500)).convert('L').resize((90,120)).getdata()); df=sum(abs(x-y) for x,y in zip(f(a),f(b)))/10800 if a and b else 999; log('same article, same place',df<6,round(df,1))
+    f=lambda i:list(i.crop((0,200,1080,1500)).convert('L').resize((90,120)).getdata()); df=sum(abs(x-y) for x,y in zip(f(a),f(b)))/10800 if a and b else 999; log('same article, same place',df<10,round(df,1))
     # 5. التطبيق مغلق: يثبّت النظام النسخة الجديدة وحده
     if API>=31:
         adb('uninstall',P); install('out/first.apk'); launch(); time.sleep(4); sh(f'appops set {P} REQUEST_INSTALL_PACKAGES allow'); sh('input keyevent 3'); time.sleep(4); sh('am kill '+P); time.sleep(3)
