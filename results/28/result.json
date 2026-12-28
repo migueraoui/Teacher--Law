@@ -1,0 +1,67 @@
+[
+[
+"device",
+true,
+"9"
+],
+[
+"live APK is the published one",
+true,
+""
+],
+[
+"install 1.1",
+true,
+"Performing Streamed Install\nSuccess\n"
+],
+[
+"1.1 fetches the site change",
+true,
+"name=\"tag1\">W/&quot;6b326a5e-4980&quot;</string> <int name=\"code\" value=\"2\" /> <string name=\"tag2\">W/&quot;6b326a5e-9d98&quot;</string> <string name=\"tag3\">W/&quot;6b326a60-9a56e&quot;</string> </map>"
+],
+[
+"1.1 shows the link to the new version",
+true,
+""
+],
+[
+"link leaves the app for the browser",
+true,
+"mResumedActivity: ActivityRecord{64482b0 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunAc"
+],
+[
+"1.2 installs over 1.1",
+true,
+"Performing Streamed Install\nSuccess\n"
+],
+[
+"1.2 is up to date with the live site",
+true,
+"name=\"tag1\">W/&quot;6b326a60-4980&quot;</string> <int name=\"code\" value=\"3\" /> <string name=\"tag2\">W/&quot;6b326a5e-9d98&quot;</string> <string name=\"tag3\">W/&quot;6b326a5e-9a56e&quot;</string> </map>"
+],
+[
+"no link and no question in 1.2",
+true,
+""
+],
+[
+"saved article kept",
+true,
+""
+],
+[
+"background check is scheduled",
+true,
+""
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+]
+]

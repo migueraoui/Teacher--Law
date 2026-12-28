@@ -1,0 +1,187 @@
+12-28 13:57:15.316  4735  4735 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 13:57:15.359  4735  4735 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:57:15.366  4735  4735 D AndroidRuntime: Shutting down VM
+12-28 13:57:21.947  1996  2025 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/oat classLoaderContext=PCL[]
+12-28 13:57:21.947  1740  2042 V installed: DexInv: --- BEGIN '/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk' ---
+12-28 13:57:21.953  4869  4869 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-28 13:57:22.046  1740  2042 V installed: DexInv: --- END '/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk' (success) ---
+12-28 13:57:22.047  1996  2025 V BackupManagerService: restoreAtInstall pkg=io.github.migueraoui.teacherlaw token=1 restoreSet=0
+12-28 13:57:22.061  2153  4763 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:57:22.061  2153  3883 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:57:22.078  2530  3913 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 13:57:22.083  2265  2265 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-28 13:57:22.102  2530  3913 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://8sz7-DhtC3zQFjzoTN20tAQj3tLIG5mT5yNamc0uSI2TMq-r5zbAuFLx9qnrFe_zBdABS8M7_pnTwsaU5aL5QA==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-28 13:57:22.120  1996  2007 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:57:22.137  1996  2013 I ActivityManager: Start proc 4884:io.github.migueraoui.teacherlaw/u0a86 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-28 13:57:22.160  4884  4884 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/lib/x86_64, /system/lib64]]
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/lib/x86_64, /system/lib64]]
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:22.160  4884  4884 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:22.265  4884  4884 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-28 13:57:22.372  4884  4884 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:22.378  4884  4908 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed_new (No such file or directory)
+12-28 13:57:22.378  4884  4908 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed (No such file or directory)
+12-28 13:57:22.398  1996  2013 I ActivityManager: Start proc 4909:com.android.chrome:webview_service/u0a76 for service com.android.chrome/org.chromium.android_webview.services.VariationsSeedServer
+12-28 13:57:22.403  4884  4884 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-28 13:57:22.415  1996  2013 I ActivityManager: Start proc 4918:com.android.chrome:sandboxed_process0/u0i0 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-28 13:57:22.481  4918  4947 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:22.760  4884  4905 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-28 13:57:22.764  1996  2019 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +633ms
+12-28 13:57:22.777  1947  2406 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:22.777  1947  2406 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:25.844  5055  5055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:25.897  5055  5055 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:26.920  5055  5055 D AndroidRuntime: Shutting down VM
+12-28 13:57:27.769  1996  2145 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 13:57:27.769  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:57:27.769  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:57:27.769  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:57:27.769  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:57:27.769  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:57:28.042  5115  5115 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:28.072  5115  5115 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:29.176  5115  5115 D AndroidRuntime: Shutting down VM
+12-28 13:57:29.243  1996  4707 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10086 user=0: from pid 5180
+12-28 13:57:29.243  1996  4707 I ActivityManager: Killing 4884:io.github.migueraoui.teacherlaw/u0a86 (adj 0): stop io.github.migueraoui.teacherlaw
+12-28 13:57:29.249  1996  4707 W ActivityManager: Force removing ActivityRecord{a201108 u0 io.github.migueraoui.teacherlaw/.MainActivity t6}: app died, no saved state
+12-28 13:57:29.453  1996  2758 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:57:29.509  1996  2013 I ActivityManager: Start proc 5187:io.github.migueraoui.teacherlaw/u0a86 for activity io.github.migueraoui.teacherlaw/.MainActivity
+12-28 13:57:29.605  5187  5187 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:29.605  5187  5187 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/lib/x86_64, /system/lib64]]
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q==/lib/x86_64, /system/lib64]]
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:29.606  5187  5187 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:64)
+12-28 13:57:29.710  5187  5187 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-28 13:57:29.791  5187  5208 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed (No such file or directory)
+12-28 13:57:29.792  5187  5187 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:29.798  5187  5187 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-28 13:57:29.808  1996  2013 I ActivityManager: Start proc 5217:com.android.chrome:sandboxed_process0/u0i1 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-28 13:57:30.010  5217  5250 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:30.234  1996  2019 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +737ms
+12-28 13:57:30.253  5187  5206 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-28 13:57:30.259  1947  1949 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:30.259  1947  1949 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:36.283  5336  5336 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:36.312  5336  5336 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:37.335  5336  5336 D AndroidRuntime: Shutting down VM
+12-28 13:57:38.411  5352  5352 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:38.439  5352  5352 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:39.545  5352  5352 D AndroidRuntime: Shutting down VM
+12-28 13:57:39.838  5371  5371 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:39.866  5371  5371 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:40.977  5371  5371 D AndroidRuntime: Shutting down VM
+12-28 13:57:41.067  5396  5396 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:41.097  5396  5396 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:57:41.112  5396  5396 D AndroidRuntime: Shutting down VM
+12-28 13:57:42.693  5406  5406 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:42.726  5406  5406 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:43.746  5406  5406 D AndroidRuntime: Shutting down VM
+12-28 13:57:43.825  5422  5422 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:43.854  5422  5422 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:57:43.858  5422  5422 D AndroidRuntime: Shutting down VM
+12-28 13:57:45.582  5439  5439 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:45.611  5439  5439 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:57:45.613  5439  5439 D AndroidRuntime: Shutting down VM
+12-28 13:57:47.490  5449  5449 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:47.519  5449  5449 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:57:48.617  5449  5449 D AndroidRuntime: Shutting down VM
+12-28 13:57:48.705  5466  5466 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:48.735  5466  5466 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:57:48.740  5466  5466 D AndroidRuntime: Shutting down VM
+12-28 13:57:48.914  1996  2145 I ActivityManager: START u0 {cmp=com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity (has extras)} from uid 10076
+12-28 13:57:48.988  5476  5500 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:49.272  1996  2019 I ActivityManager: Displayed com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity: +322ms (total +431ms)
+12-28 13:57:49.508  5476  5476 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-28 13:57:49.582  1996  2013 I ActivityManager: Start proc 5513:com.android.chrome:sandboxed_process0/u0i2 for webview_service com.android.chrome/org.chromium.content.app.SandboxedProcessService0
+12-28 13:57:49.626  1996  2013 I ActivityManager: Start proc 5540:com.android.chrome:privileged_process0/u0a76 for service com.android.chrome/org.chromium.content.app.PrivilegedProcessService0
+12-28 13:57:49.688  5540  5556 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:55.537  1996  2011 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10086 user=-1: installPackageLI
+12-28 13:57:55.537  1996  2011 I ActivityManager: Killing 5187:io.github.migueraoui.teacherlaw/u0a86 (adj 700): stop io.github.migueraoui.teacherlaw
+12-28 13:57:55.547  1996  2011 I ActivityManager:   Force finishing activity ActivityRecord{7956ba0 u0 io.github.migueraoui.teacherlaw/.MainActivity t7}
+12-28 13:57:55.550  1947  2023 W SurfaceFlinger: Attempting to destroy on removed layer: AppWindowToken{e237b1e token=Token{f29c359 ActivityRecord{7956ba0 u0 io.github.migueraoui.teacherlaw/.MainActivity t7}}}#0
+12-28 13:57:55.555  1996  2025 I PackageManager: Update package io.github.migueraoui.teacherlaw code path from /data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q== to /data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==; Retain data and using new
+12-28 13:57:55.555  1996  2025 I PackageManager: Update package io.github.migueraoui.teacherlaw resource path from /data/app/io.github.migueraoui.teacherlaw-kRzQihWNH3luf2T6oYnl9Q== to /data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==; Retain data and using new
+12-28 13:57:55.595  1996  2025 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/oat classLoaderContext=PCL[]
+12-28 13:57:55.595  1740  2042 V installed: DexInv: --- BEGIN '/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/base.apk' ---
+12-28 13:57:55.601  5586  5586 I dex2oat : /system/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --compiler-filter=speed-profile --classpath-dir=/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-28 13:57:55.682  1740  2042 V installed: DexInv: --- END '/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/base.apk' (success) ---
+12-28 13:57:55.704  1996  2025 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10086 user=0: pkg removed
+12-28 13:57:55.713  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 13:57:55.713  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:57:55.713  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:57:55.713  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:57:55.721  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.FetchAccountPropertiesAppUpgradeBroadcastReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.account.full.SyncAccountsForLoginBroadcastReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.experiments.phenotype.full.PhenotypeAppUpgradeBroadcastReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/.notificationchannels.AppUpdateBroadcastReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:57:55.740  1996  2011 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:57:55.757  1996  2013 I ActivityManager: Start proc 5605:io.github.migueraoui.teacherlaw/u0a86 for broadcast io.github.migueraoui.teacherlaw/.UpgradeReceiver
+12-28 13:57:55.773  2265  2265 D ImsResolver: maybeAddedImsService, packageName: io.github.migueraoui.teacherlaw
+12-28 13:57:55.783  2530  5638 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 13:57:55.810  2530  5638 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://8sz7-DhtC3zQFjzoTN20tAQj3tLIG5mT5yNamc0uSI2TMq-r5zbAuFLx9qnrFe_zBdABS8M7_pnTwsaU5aL5QA==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-28 13:57:55.832  1996  2977 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:57:55.887  5605  5605 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:67)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/lib/x86_64, /system/lib64]]
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:67)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla: Rejecting re-init on previously-failed class java.lang.Class<io.github.migueraoui.teacherlaw.Back33>: java.lang.NoClassDefFoundError: Failed resolution of: Landroid/window/OnBackInvokedCallback;
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:67)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla: Caused by: java.lang.ClassNotFoundException: Didn't find class "android.window.OnBackInvokedCallback" on path: DexPathList[[zip file "/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/base.apk"],nativeLibraryDirectories=[/data/app/io.github.migueraoui.teacherlaw-ERf70EorWAdtsCOH7avI-A==/lib/x86_64, /system/lib64]]
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at boolean io.github.migueraoui.teacherlaw.Compat.dark(android.app.Activity) (Compat.java:14)
+12-28 13:57:55.887  5605  5605 I aoui.teacherla:   at void io.github.migueraoui.teacherlaw.MainActivity.onCreate(android.os.Bundle) (MainActivity.java:67)
+12-28 13:57:55.986  5605  5605 I WebViewFactory: Loading com.android.chrome version 69.0.3497.100 (code 349710067)
+12-28 13:57:56.053  5605  5605 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:56.065  5605  5670 E cr_VariationsUtils: Failed reading seed file "/data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed": /data/user/0/io.github.migueraoui.teacherlaw/app_webview/variations_seed (No such file or directory)
+12-28 13:57:56.081  5605  5605 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-28 13:57:56.101  1996  2013 I ActivityManager: Start proc 5674:com.android.chrome:sandboxed_process0/u0i3 for webview_service io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0
+12-28 13:57:56.189  5674  5704 I chromium: [INFO:library_loader_hooks.cc(36)] Chromium logging enabled: level = 0, default verbosity = 0
+12-28 13:57:56.559  5605  5667 W cr_CrashFileManager: /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crash Reports does not exist or is not a directory
+12-28 13:57:56.578  1996  2019 I ActivityManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +714ms
+12-28 13:57:56.604  1947  1949 W SurfaceFlinger: Attempting to set client state on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:56.604  1947  1949 W SurfaceFlinger: Attempting to destroy on removed layer: Splash Screen io.github.migueraoui.teacherlaw#0
+12-28 13:57:59.660  5757  5757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:57:59.697  5757  5757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:58:00.737  5757  5757 D AndroidRuntime: Shutting down VM
+12-28 13:58:01.820  5774  5774 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:58:01.849  5774  5774 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:58:02.957  5774  5774 D AndroidRuntime: Shutting down VM
+12-28 13:58:15.237  5825  5825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:58:15.277  5825  5825 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:58:16.374  5825  5825 D AndroidRuntime: Shutting down VM
+12-28 13:58:16.458  5840  5840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:58:16.487  5840  5840 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:58:17.583  5840  5840 D AndroidRuntime: Shutting down VM
+12-28 13:58:17.667  5855  5855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:58:17.697  5855  5855 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:58:17.711  5855  5855 D AndroidRuntime: Shutting down VM
+12-28 13:58:19.271  5866  5866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:58:19.300  5866  5866 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:58:20.333  5866  5866 D AndroidRuntime: Shutting down VM
