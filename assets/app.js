@@ -219,6 +219,9 @@ function filesHTML() {
     `<a class="row plain get" href="${PDF}${id}-${l}.pdf" download="${esc(d.name)}${l === 'fr' ? ' (Français)' : ''}.pdf"><span class="tx"><span class="t">${l === 'fr' ? 'النسخة الفرنسية' : 'النسخة العربية'}</span><span class="d">ملف PDF من ${countOf(p, 'صفحة واحدة', 'صفحتين', 'صفحات', 'صفحة')}، ${sz} كيلوبايت</span></span>${ic('down')}</a>`).join('')}</div></section>`).join('')
     + '<p class="foot">صفحات أصلية من الجريدة الرسمية، جاهزة للطباعة.</p>';
 }
+/* النسخ 1.0 و1.1 من التطبيق لا تحدّث نفسها: يظهر لها رابط النسخة الجديدة */
+const OLD_APP = APP && !APP.self;
+const NEW_APP = `<section class="grp"><div class="cells"><a class="row plain act" href="app/Tachri3-Madrasi.apk"><span class="tx"><span class="t">نسخة جديدة من التطبيق</span><span class="d">نزّلها وثبّتها مرة واحدة، وبعدها يتحدّث التطبيق وحده.</span></span>${ic('down')}</a></div></section>`;
 const IDEAS = ['الترقية على أساس الشهادة', 'النصاب الأسبوعي', 'العطلة السنوية', 'التربص والترسيم', 'حركة النقل', 'تعويض التأهيل', 'الماستر', 'الأخطاء المهنية'];
 let focused = false;
 
@@ -254,7 +257,7 @@ function renderList(keepScroll) {
     } else if (!shown) {
       html = `<div class="empty"><strong>لا مواد بهذه التصفية</strong>لا يتناول النص المختار هذا السلك أو الموضوع.<br><button type="button" data-reset>عرض كل المواد</button></div>`;
     } else {
-      html = (nf ? `<p class="count">${nArts(shown)}</p>` : '') + grouped(list)
+      html = (OLD_APP && !nf && !S.doc ? NEW_APP : '') + (nf ? `<p class="count">${nArts(shown)}</p>` : '') + grouped(list)
         + `<section class="grp"><div class="cells"><a class="row plain act" href="#about"><span class="tx"><span class="t">حول النصوص ومصدرها</span></span>${ic('fwd')}</a></div></section>` + BY;
     }
     rows.innerHTML = html;
@@ -371,7 +374,7 @@ function readAbout() {
       ${pdfRow(d, d.id === '08-04' ? 7 : d.id === '25-55' ? 45 : 1, 'النص الأصلي', esc(d.jo))}</div></section>`).join('')}
     <div class="law" style="--fs:17px"><p>${APP ? 'هذا التطبيق ليس تطبيقا رسميا' : 'هذا الموقع ليس موقعا رسميا'}. النصوص معروضة كما صدرت في العددين المذكورين، دون أي تعديل صدر بعدهما. إذا وجدت اختلافا، فالمرجع هو الجريدة الرسمية.</p>
     <p>عرضت وزارة التربية الوطنية في 4 ديسمبر 2025 مسودة مرسوم يعدّل المرسوم <span class="num">25-54</span>. قبل الاعتماد على مادة في ملف إداري، تحقق من آخر نص في <a href="https://www.joradp.dz" target="_blank" rel="noopener">موقع الجريدة الرسمية</a>.</p></div>
-    ${APP ? `<section class="grp"><div class="cells"><button type="button" class="row plain act" data-update><span class="tx"><span class="t">البحث عن تحديث</span><span class="d">نسخة التطبيق ${esc(APP.version())}. تصل تعديلات الموقع إلى التطبيق تلقائيا عند الاتصال بالإنترنت.</span></span></button></div></section>` : ''}${BY}`;
+    ${APP ? `<section class="grp"><div class="cells"><button type="button" class="row plain act" data-update><span class="tx"><span class="t">البحث عن تحديث</span><span class="d">نسخة التطبيق ${esc(APP.version())}. ${OLD_APP ? 'تصل تعديلات الموقع إلى التطبيق تلقائيا عند الاتصال بالإنترنت.' : 'يتحدّث التطبيق وحده عند الاتصال بالإنترنت.'}</span></span></button></div></section>` : ''}${BY}`;
   $('readBarTitle').textContent = 'النصوص ومصدرها';
   $('acts').hidden = true;
   document.title = 'التشريع المدرسي';
@@ -508,6 +511,13 @@ if (APP) {
   let tall = innerHeight;                               // إغلاق لوحة المفاتيح ينهي الكتابة وتعود الأقسام
   addEventListener('resize', () => { const up = innerHeight - tall; tall = innerHeight; if (up > 120) $('q').blur(); });
   window.appToast = toast;
+  // التحديث التلقائي: يُعرض فورا إذا كان المستعمل في أول القائمة، وإلا يُحفظ مكانه ثم يُعاد إليه
+  window.appIdle = () => S.tab === 'home' && !S.open && !S.q && !focused && !sheet.open && $('listScroll').scrollTop < 40;
+  window.appKeep = () => {
+    const k = { list: $('listScroll').scrollTop, read: $('readScroll').scrollTop, s: {} };
+    ['tab', 'q', 'gq', 'doc', 'corps', 'topic', 'common', 'lang'].forEach(n => { k.s[n] = S[n]; });
+    try { sessionStorage.setItem('qa.keep', JSON.stringify(k)); } catch (e) { /* يعود إلى أول الصفحة فقط */ }
+  };
   window.appBack = () => {
     if (sheet.open) { closeSheet(); return true; }
     if (S.open && (depth > 0 || !wide.matches)) { $('backBtn').click(); return true; }
@@ -529,7 +539,10 @@ if (APP) {
 setSize();
 if (!PDF) document.querySelectorAll('[data-tab=files]').forEach(x => x.remove());
 app.classList.add('still');
+let kept = null;
+if (APP) try { kept = JSON.parse(sessionStorage.getItem('qa.keep')); sessionStorage.removeItem('qa.keep'); if (kept) Object.assign(S, kept.s); } catch (e) { kept = null; }
 route(true);
+if (kept) { $('listScroll').scrollTop = kept.list; $('readScroll').scrollTop = kept.read; }
 requestAnimationFrame(() => requestAnimationFrame(() => app.classList.remove('still')));
 (window.requestIdleCallback || (f => setTimeout(f, 400)))(buildIndex);
 if (!APP && PDF && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { /* الموقع يعمل دونه */ });

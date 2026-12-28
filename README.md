@@ -39,9 +39,11 @@ Font: Vazirmatn, SIL Open Font License (`assets/fonts/OFL.txt`).
 
 ## Android app
 
-The Android app carries a copy of this site and follows it. When it is opened with internet it compares
-`index.html`, `assets/style.css`, `assets/app.js` and `assets/laws.js` with the live site and switches to
-the new versions the next time it opens. If a new version does not start, the app goes back to its own copy.
+The Android app carries a copy of this site and follows it. When it opens, and about twice a day in the
+background, it compares `index.html`, `assets/style.css`, `assets/app.js` and `assets/laws.js` with the live
+site and switches to the new versions by itself. If a new version does not start, the app goes back to its own copy.
 
 - To change a PDF, add it under a new file name and link to that name. The app keeps PDFs it already has.
 - Keep the lines in `app.js` and `index.html` that mention `AndroidApp`. The app ignores an update without them.
+- `app/` holds the latest APK and `version.json`. The app reads them to update itself, from version 1.2 on.
+  Both files must change together: use `release.sh` from the private project folder.
