@@ -1,0 +1,87 @@
+[
+[
+"device",
+true,
+"7.0"
+],
+[
+"install 1.2",
+true,
+"Performing Streamed Install\nSuccess\n"
+],
+[
+"site change shown in the same opening",
+true,
+"17e8f372559a9bcdf88ace0fc04a4585&quot;</string> <int name=\"apk\" value=\"4\" /> <string name=\"apkName\">1.3</string> <string name=\"tag1\">W/&quot;fbc46859ae5f7999fc95f2d8fb4c76ebef97ca59cd587664c2247d450eedc45c&quot;</string> <long name=\"told\" value=\"1798464957508\" /> <int name=\"code\" value=\"3\" /> </map>"
+],
+[
+"new version offered",
+true,
+"1.3</string> <string name=\"tag1\">W/&quot;fbc46859ae5f7999fc95f2d8fb4c76ebef97ca59cd587664c2247d450eedc45c&quot;</string> <long name=\"told\" value=\"1798464957508\" /> <int name=\"code\" value=\"3\" /> </map>"
+],
+[
+"still 1.2 before the tap",
+true,
+""
+],
+[
+"not asked twice the same day",
+true,
+""
+],
+[
+"1.3 installed itself",
+true,
+"version code 4, system asked to confirm: True"
+],
+[
+"new version opens",
+true,
+""
+],
+[
+"update files cleaned",
+true,
+"063a0a3217e8f372559a9bcdf88ace0fc04a4585&quot;</string> <string name=\"tag3\">W/&quot;110be4d24e3a805afb0baf14728061c0278225c642c7487b191c2ad960ebfc3f&quot;</string> <int name=\"code\" value=\"4\" /> </map>"
+],
+[
+"saved article kept",
+true,
+""
+],
+[
+"background check is scheduled",
+true,
+"5"
+],
+[
+"background check gets the site change",
+true,
+"g name=\"tag1\">W/&quot;fbc46859ae5f7999fc95f2d8fb4c76ebef97ca59cd587664c2247d450eedc45c&quot;</string> <string name=\"next\">ec74d40175faba4bc15a3a76fabfdc97</string> <int name=\"code\" value=\"3\" /> </map>"
+],
+[
+"page not touched while reading",
+true,
+""
+],
+[
+"change applied on return",
+true,
+"=\"apk\" value=\"4\" /> <string name=\"apkName\">1.3</string> <string name=\"tag1\">W/&quot;fbc46859ae5f7999fc95f2d8fb4c76ebef97ca59cd587664c2247d450eedc45c&quot;</string> <int name=\"code\" value=\"3\" /> </map>"
+],
+[
+"same article, same place",
+true,
+"0.0"
+],
+[
+"no crash",
+true,
+"[]"
+],
+[
+"no page errors",
+true,
+"[]"
+]
+]

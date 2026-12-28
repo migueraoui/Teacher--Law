@@ -1,0 +1,357 @@
+12-28 13:35:30.995  3407  3407 W GrowthKit: Failed to get GrowthKitJobScheduler in GrowthKitBootCompletedBroadcastReceiver So GrowthKit failed to schedule jobs after package replaced / boot completed.
+12-28 13:35:31.649   495   535 I ActivityManager: Start proc 4239:com.android.chrome/u0a131 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-28 13:35:31.915  4361  4361 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 13:35:31.927  4361  4361 I AndroidRuntime: Using default boot image
+12-28 13:35:31.927  4361  4361 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:32.172  4361  4361 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:35:32.178  4361  4361 D AndroidRuntime: Shutting down VM
+12-28 13:35:32.326  4361  4431 I AndroidRuntime: NOTE: attach of thread 'Binder:4361_1' failed
+12-28 13:35:32.356  4239  4257 W .android.chrom: Long monitor contention with owner CrAsyncTask #1 (4293) at boolean hj.g(java.lang.String)(chromium-TrichromeChromeGoogle.aab-stable-410410686:13) waiters=0 in boolean hj.g(java.lang.String) for 601ms
+12-28 13:35:35.155  1143  1481 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+12-28 13:35:35.440  1143  1435 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+12-28 13:35:37.180  1143  2976 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+12-28 13:35:37.244  1143  2976 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+12-28 13:35:39.318   495   551 V BackupManagerService: [UserID:0] restoreAtInstall pkg=io.github.migueraoui.teacherlaw token=1 restoreSet=0
+12-28 13:35:39.339  1632  1632 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.migueraoui.teacherlaw. Reason: package android.intent.action.PACKAGE_ADDED
+12-28 13:35:39.340  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:35:39.346   495  1815 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-28 13:35:39.349   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:35:39.349   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:35:39.349   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:35:39.349   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:35:39.349   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:35:39.349   687   687 D AvrcpMediaPlayerList: Name of package changed: io.github.migueraoui.teacherlaw
+12-28 13:35:39.366  1143  5066 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:35:39.366  1143  5066 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:35:39.391  1364  3314 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 13:35:39.423  1364  3314 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://3I8EwJWNIG6bnwipk8n5REKa04S6T7VkAFi-pjTOwb1n0gFO3WMLFLXoA9kwutYCfiWqvtTaHyI7gF-lb3re7Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-28 13:35:39.703   495  3911 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:35:39.718   495   535 I ActivityManager: Start proc 5113:io.github.migueraoui.teacherlaw/u0a167 for pre-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:35:39.814   495  3344 E JobScheduler.Background: App io.github.migueraoui.teacherlaw became active but still in NEVER bucket
+12-28 13:35:39.818  5113  5113 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:35:39.819  5113  5113 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:35:39.820  5113  5113 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:35:39.843  5113  5113 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:35:39.882   495   535 I ActivityManager: Start proc 5144:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-28 13:35:39.975   495   535 I ActivityManager: Start proc 5153:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:35:39.993  5113  5113 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crashpad: No such file or directory (2)
+12-28 13:35:40.008  5144  5144 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-28 13:35:40.009  5144  5144 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-28 13:35:40.024   495  1815 D ConnectivityService: requestNetwork for uid/pid:10167/5113 NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:35:40.024   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:35:40.024   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:35:40.025  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:35:40.527   495   495 W Looper  : Slow dispatch took 105ms main h=com.android.server.job.JobSchedulerService$JobHandler c=null m=1
+12-28 13:35:41.058   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:35:41.060   495   533 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +701ms
+12-28 13:35:41.212  5113  5224 W aoui.teacherla: Long monitor contention with owner pool-2-thread-1 (5202) at int io.github.migueraoui.teacherlaw.Site.update(android.content.Context)(Site.java:152) waiters=0 in int io.github.migueraoui.teacherlaw.Site.update(android.content.Context) for 737ms
+12-28 13:35:41.784  5113  5224 W aoui.teacherla: Long monitor contention with owner pool-2-thread-1 (5202) at boolean io.github.migueraoui.teacherlaw.Upgrade.fetch(android.content.Context)(Upgrade.java:78) waiters=0 in boolean io.github.migueraoui.teacherlaw.Upgrade.fetch(android.content.Context) for 419ms
+12-28 13:35:46.090  5263  5263 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:46.092  5263  5263 I AndroidRuntime: Using default boot image
+12-28 13:35:46.092  5263  5263 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:46.148  5263  5263 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:35:47.175  5263  5263 D AndroidRuntime: Shutting down VM
+12-28 13:35:48.980  5295  5295 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:48.982  5295  5295 I AndroidRuntime: Using default boot image
+12-28 13:35:48.982  5295  5295 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:49.024  5295  5295 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:35:50.042  5295  5295 D AndroidRuntime: Shutting down VM
+12-28 13:35:50.492  5320  5320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:50.493  5320  5320 I AndroidRuntime: Using default boot image
+12-28 13:35:50.493  5320  5320 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:50.530  5320  5320 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:35:50.533  5320  5320 D AndroidRuntime: Shutting down VM
+12-28 13:35:52.491  5339  5339 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:52.493  5339  5339 I AndroidRuntime: Using default boot image
+12-28 13:35:52.493  5339  5339 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:52.537  5339  5339 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:35:53.552  5339  5339 D AndroidRuntime: Shutting down VM
+12-28 13:35:55.006  5361  5361 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:55.007  5361  5361 I AndroidRuntime: Using default boot image
+12-28 13:35:55.007  5361  5361 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:55.044  5361  5361 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:35:56.187  5361  5361 D AndroidRuntime: Shutting down VM
+12-28 13:35:56.659  5379  5379 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:56.660  5379  5379 I AndroidRuntime: Using default boot image
+12-28 13:35:56.660  5379  5379 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:56.700  5379  5379 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:35:56.706  5379  5379 D AndroidRuntime: Shutting down VM
+12-28 13:35:59.671  5393  5393 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:35:59.672  5393  5393 I AndroidRuntime: Using default boot image
+12-28 13:35:59.672  5393  5393 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:35:59.711  5393  5393 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:00.727  5393  5393 D AndroidRuntime: Shutting down VM
+12-28 13:36:01.189  5414  5414 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:01.190  5414  5414 I AndroidRuntime: Using default boot image
+12-28 13:36:01.190  5414  5414 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:01.229  5414  5414 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:36:01.232  5414  5414 D AndroidRuntime: Shutting down VM
+12-28 13:36:03.374   495  2124 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=0: from pid 5433
+12-28 13:36:03.375   495  2124 I ActivityManager: Killing 5113:io.github.migueraoui.teacherlaw/u0a167 (adj 0): stop io.github.migueraoui.teacherlaw due to from pid 5433
+12-28 13:36:03.380   495  2124 W ActivityTaskManager: Force removing ActivityRecord{4cc970f u0 io.github.migueraoui.teacherlaw/.MainActivity t9 f}}: app died, no saved state
+12-28 13:36:03.385   495  2124 I ActivityManager: Killing 5153:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i0 (adj 0): isolated not needed
+12-28 13:36:03.441   495  1660 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=38, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@7aeee61)
+12-28 13:36:03.441   495  1660 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@2233d86)
+12-28 13:36:03.444   495   643 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=37, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] (release request)
+12-28 13:36:03.469   495   951 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:36:03.482   495   535 I ActivityManager: Start proc 5451:io.github.migueraoui.teacherlaw/u0a167 for pre-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:36:03.534  5451  5451 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:36:03.535  5451  5451 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:03.536  5451  5451 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:03.548  5451  5451 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:36:03.563   495   535 I ActivityManager: Start proc 5481:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:36:03.645   495  3781 D ConnectivityService: requestNetwork for uid/pid:10167/5451 NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:36:03.646   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:03.646   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:03.647  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:03.870   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:36:03.871   495   533 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +400ms
+12-28 13:36:08.957   495  5540 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g==/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,public,enable_hidden_api_checks targetFilter=verify oatDir=null classLoaderContext=PCL[]{}
+12-28 13:36:08.958   432   510 V installd: DexInv: --- BEGIN '/data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g==/base.apk' ---
+12-28 13:36:08.965  5545  5545 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --classpath-dir=/data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-28 13:36:08.989   432   510 V installd: DexInv: --- END '/data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g==/base.apk' (success) ---
+12-28 13:36:09.051   495  5540 I BackgroundDexOptService: Pinning optimized code {android, io.github.migueraoui.teacherlaw}
+12-28 13:36:09.051   495  5540 D IorapForwardingService: onPackagesUpdated: io.github.migueraoui.teacherlaw
+12-28 13:36:15.915  5595  5595 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:15.916  5595  5595 I AndroidRuntime: Using default boot image
+12-28 13:36:15.916  5595  5595 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:15.954  5595  5595 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:16.966  5595  5595 D AndroidRuntime: Shutting down VM
+12-28 13:36:17.392   495  3911 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=0: from pid 5615
+12-28 13:36:17.392   495  3911 I ActivityManager: Killing 5451:io.github.migueraoui.teacherlaw/u0a167 (adj 0): stop io.github.migueraoui.teacherlaw due to from pid 5615
+12-28 13:36:17.393   495  3911 W ActivityTaskManager: Force removing ActivityRecord{cee775e u0 io.github.migueraoui.teacherlaw/.MainActivity t10 f}}: app died, no saved state
+12-28 13:36:17.401   495  3911 I ActivityManager: Killing 5481:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i1 (adj 0): isolated not needed
+12-28 13:36:17.420   495   951 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@3138e57)
+12-28 13:36:17.420   495  3781 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=40, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@2fc4d44)
+12-28 13:36:17.420   495   643 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=39, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] (release request)
+12-28 13:36:18.435   495  3781 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:36:18.475   495   535 I ActivityManager: Start proc 5632:io.github.migueraoui.teacherlaw/u0a167 for pre-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:36:18.506  5632  5632 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:36:18.507  5632  5632 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:18.507  5632  5632 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:18.572  5632  5632 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:36:18.595   495   535 I ActivityManager: Start proc 5682:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:36:18.637   495   631 D ConnectivityService: requestNetwork for uid/pid:10167/5632 NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:36:18.637  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:18.637   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:18.637   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:18.905   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:36:18.905   495   533 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +469ms
+12-28 13:36:22.033  5886  5886 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:22.035  5886  5886 I AndroidRuntime: Using default boot image
+12-28 13:36:22.035  5886  5886 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:22.159  5886  5886 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:23.175  5886  5886 D AndroidRuntime: Shutting down VM
+12-28 13:36:23.443   433  5628 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/raw_traces/1798464983442316255.perfetto_trace.pb
+12-28 13:36:23.626  5904  5904 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:23.627  5904  5904 I AndroidRuntime: Using default boot image
+12-28 13:36:23.627  5904  5904 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:23.673  5904  5904 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:24.691  5904  5904 D AndroidRuntime: Shutting down VM
+12-28 13:36:25.160  5922  5922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:25.161  5922  5922 I AndroidRuntime: Using default boot image
+12-28 13:36:25.161  5922  5922 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:25.201  5922  5922 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:36:25.204  5922  5922 D AndroidRuntime: Shutting down VM
+12-28 13:36:25.220   495  2110 I ActivityTaskManager: START u0 {act=android.settings.MANAGE_UNKNOWN_APP_SOURCES dat=package:io.github.migueraoui.teacherlaw cmp=com.android.settings/.Settings$ManageAppExternalSourcesActivity} from uid 10167
+12-28 13:36:26.386     0     0 W incfs   : iterate_incfs_dir io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g== -13
+12-28 13:36:26.156   432   432 W Binder:432_3: type=1400 audit(0.0:52): avc: denied { use } for path="/data/incremental/MT_data_app_vmdl652/backing_store/st_2_1/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g==" dev="dm-5" ino=155659 scontext=u:r:installd:s0 tcontext=u:r:vold:s0 tclass=fd permissive=0
+12-28 13:36:30.375  6063  6063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:30.376  6063  6063 I AndroidRuntime: Using default boot image
+12-28 13:36:30.376  6063  6063 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:30.415  6063  6063 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:31.427  6063  6063 D AndroidRuntime: Shutting down VM
+12-28 13:36:31.875  6082  6082 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:31.876  6082  6082 I AndroidRuntime: Using default boot image
+12-28 13:36:31.876  6082  6082 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:31.914  6082  6082 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:36:31.917  6082  6082 D AndroidRuntime: Shutting down VM
+12-28 13:36:31.930   495  1352 I ActivityManager: Killing 5632:io.github.migueraoui.teacherlaw/u0a167 (adj 700): REQUEST_INSTALL_PACKAGES changed.
+12-28 13:36:31.931   495  1352 I ActivityManager: Killing 5682:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i2 (adj 0): isolated not needed
+12-28 13:36:31.979   495  1352 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=42, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@4771b26)
+12-28 13:36:31.980   495  3704 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@6605367)
+12-28 13:36:31.980   495   643 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=41, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] (release request)
+12-28 13:36:31.995   495  1352 I WindowManager: WIN DEATH: Window{ce5126b u0 io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:36:31.995   495  1352 W InputDispatcher: Attempted to unregister already unregistered input channel 'ce5126b io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity (server)'
+12-28 13:36:36.096  6213  6213 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:36.097  6213  6213 I AndroidRuntime: Using default boot image
+12-28 13:36:36.097  6213  6213 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:36.138  6213  6213 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:36:36.185  6213  6213 D AndroidRuntime: Shutting down VM
+12-28 13:36:36.193   495   535 I ActivityManager: Start proc 6227:io.github.migueraoui.teacherlaw/u0a167 for top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:36:36.291  6227  6227 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:36:36.293  6227  6227 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:36.294  6227  6227 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:36.398  6227  6227 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:36:36.424   495   535 I ActivityManager: Start proc 6257:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i3 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:36:36.464   495  3973 D ConnectivityService: requestNetwork for uid/pid:10167/6227 NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:36:36.464   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:36.465   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:36.465  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:37.240   495   523 I ActivityTaskManager: START u0 {act=android.content.pm.action.CONFIRM_INSTALL flg=0x2000000 pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity (has extras)} from uid 10089
+12-28 13:36:37.892   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/com.google.android.packageinstaller/30/com.android.packageinstaller.PackageInstallerActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:36:38.052   495   533 I ActivityTaskManager: Displayed com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity: +705ms
+12-28 13:36:41.852  6349  6349 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:41.853  6349  6349 I AndroidRuntime: Using default boot image
+12-28 13:36:41.853  6349  6349 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:41.891  6349  6349 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:36:42.902  6349  6349 D AndroidRuntime: Shutting down VM
+12-28 13:36:43.543  6371  6371 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:36:43.544  6371  6371 I AndroidRuntime: Using default boot image
+12-28 13:36:43.544  6371  6371 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:36:43.580  6371  6371 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:36:43.582  6371  6371 D AndroidRuntime: Shutting down VM
+12-28 13:36:43.811   495   534 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=-1: installPackageLI
+12-28 13:36:43.812   495   534 I ActivityManager: Killing 6227:io.github.migueraoui.teacherlaw/u0a167 (adj 0): stop io.github.migueraoui.teacherlaw due to installPackageLI
+12-28 13:36:43.832   495   534 W ActivityTaskManager: Force removing ActivityRecord{c3115be u0 io.github.migueraoui.teacherlaw/.MainActivity t11 f}}: app died, no saved state
+12-28 13:36:43.845  6257  6257 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-28 13:36:43.850   495   999 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@2011254)
+12-28 13:36:43.850   495   999 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=46, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@f0295fd)
+12-28 13:36:43.851   495   643 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=45, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] (release request)
+12-28 13:36:43.856   495   551 I PackageManager: Update package io.github.migueraoui.teacherlaw code path from /data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g== to /data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==; Retain data and using new
+12-28 13:36:43.856   495   551 I PackageManager: Update package io.github.migueraoui.teacherlaw resource path from /data/app/~~6wgo-bsy7DmDbUEoo7q4Bg==/io.github.migueraoui.teacherlaw-vsRq6jWTp_YyevXbni1i2g== to /data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==; Retain data and using new
+12-28 13:36:43.859   495   534 I ActivityManager: Killing 6257:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i3 (adj 0): isolated not needed
+12-28 13:36:43.890   495   551 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==/base.apk pkg=io.github.migueraoui.teacherlaw isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==/oat classLoaderContext=PCL[]{}
+12-28 13:36:43.891   432   510 V installd: DexInv: --- BEGIN '/data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==/base.apk' ---
+12-28 13:36:43.932  6389  6389 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw== --class-loader-context=PCL[]{} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-28 13:36:44.059   432   510 V installd: DexInv: --- END '/data/app/~~TgwxTTxEmi9meRMW87jWYw==/io.github.migueraoui.teacherlaw-uZmjm2yp2Og1-FBQ_x0jNw==/base.apk' (success) ---
+12-28 13:36:44.064   495   551 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=0: pkg removed
+12-28 13:36:44.077  1632  1632 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.migueraoui.teacherlaw. Reason: package android.intent.action.PACKAGE_REMOVED
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:36:44.078   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:36:44.080  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:36:44.081  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:36:44.082   687   687 D AvrcpMediaPlayerList: Name of package changed: io.github.migueraoui.teacherlaw
+12-28 13:36:44.085  1632  1632 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.migueraoui.teacherlaw. Reason: package android.intent.action.PACKAGE_ADDED
+12-28 13:36:44.133  1364  6409 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 13:36:44.143  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:36:44.165  1364  6409 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://3I8EwJWNIG6bnwipk8n5REKa04S6T7VkAFi-pjTOwb1n0gFO3WMLFLXoA9kwutYCfiWqvtTaHyI7gF-lb3re7Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-28 13:36:44.178   495   535 I ActivityManager: Start proc 6452:io.github.migueraoui.teacherlaw/u0a167 for broadcast {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.UpgradeReceiver}
+12-28 13:36:44.200  1364  6399 W SQLiteLog: (28) double-quoted string literal: "io.github.migueraoui.teacherlaw"
+12-28 13:36:44.207   495  1682 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:36:44.207   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:36:44.207   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:36:44.207   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:36:51.633   495  1897 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:36:51.703  6452  6452 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:36:51.704  6452  6452 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:51.705  6452  6452 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:36:51.745  6452  6452 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:36:51.759   495   535 I ActivityManager: Start proc 6547:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i4 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:36:51.796   495  1818 D ConnectivityService: requestNetwork for uid/pid:10167/6452 NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:36:51.797   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:51.797   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:51.798  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 60 and providerId 3
+12-28 13:36:52.047   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/4/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:36:52.048   495   533 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +351ms
+12-28 13:37:01.312  6629  6629 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:01.313  6629  6629 I AndroidRuntime: Using default boot image
+12-28 13:37:01.313  6629  6629 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:01.352  6629  6629 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:37:02.366  6629  6629 D AndroidRuntime: Shutting down VM
+12-28 13:37:02.797   495   534 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=-1: deletePackageX
+12-28 13:37:02.798   495   534 I ActivityManager: Killing 6452:io.github.migueraoui.teacherlaw/u0a167 (adj 0): stop io.github.migueraoui.teacherlaw due to deletePackageX
+12-28 13:37:02.804   495   534 W ActivityTaskManager: Force removing ActivityRecord{e8527d5 u0 io.github.migueraoui.teacherlaw/.MainActivity t12 f}}: app died, no saved state
+12-28 13:37:02.809   495   522 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ LISTEN id=48, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&FOREGROUND Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@b6db807)
+12-28 13:37:02.809   495   522 D ConnectivityService: ConnectivityService NetworkRequestInfo binderDied(NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ], android.os.BinderProxy@833ad34)
+12-28 13:37:02.809   495   643 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=47, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: io.github.migueraoui.teacherlaw] ] (release request)
+12-28 13:37:02.832   495   534 I ActivityManager: Killing 6547:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a167i4 (adj 0): isolated not needed
+12-28 13:37:02.990   495   551 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=0: pkg removed
+12-28 13:37:03.010   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-28 13:37:03.010   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.maps/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-28 13:37:03.011   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.apps.photos/com.google.android.libraries.social.peoplekit.thirdparty.viewcontrollers.ThirdPartyReceiver
+12-28 13:37:03.011   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:37:03.011   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:37:03.011   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:37:03.011   495   596 V StorageManagerService: Package io.github.migueraoui.teacherlaw does not have legacy storage
+12-28 13:37:03.012  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:37:03.012  1632  1632 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.migueraoui.teacherlaw. Reason: package android.intent.action.PACKAGE_REMOVED
+12-28 13:37:03.093   495   551 I ActivityManager: Force stopping io.github.migueraoui.teacherlaw appid=10167 user=0: pkg removed
+12-28 13:37:03.097  1143  1143 I GeofencerStateMachine: removeGeofences: removeRequest=RemoveGeofencingRequest[REMOVE_ALL packageName=io.github.migueraoui.teacherlaw]
+12-28 13:37:03.101   495   495 W WifiService: Couldn't get PackageInfo for package:io.github.migueraoui.teacherlaw
+12-28 13:37:03.101   495   495 D WifiService: Remove settings for package:io.github.migueraoui.teacherlaw
+12-28 13:37:03.105   495   578 I RollbackManager: broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=io.github.migueraoui.teacherlaw
+12-28 13:37:03.115   495   535 I ActivityManager: Start proc 6663:com.android.chrome/u0a131 for broadcast {com.android.chrome/org.chromium.chrome.browser.browserservices.ClientAppBroadcastReceiver}
+12-28 13:37:03.156   495   495 I ConditionProviders: Disallowing condition provider io.github.migueraoui.teacherlaw
+12-28 13:37:03.157   495   495 W WifiService: Couldn't get PackageInfo for package:io.github.migueraoui.teacherlaw
+12-28 13:37:03.157   495   495 D WifiService: Remove settings for package:io.github.migueraoui.teacherlaw
+12-28 13:37:03.166  1364  6672 W SQLiteLog: (28) double-quoted string literal: "io.github.migueraoui.teacherlaw"
+12-28 13:37:03.177  1364  6690 I Icing   : doRemovePackageData io.github.migueraoui.teacherlaw [CONTEXT service_id=21 ]
+12-28 13:37:03.217   925   925 D Launcher.Model: package removed received io.github.migueraoui.teacherlaw
+12-28 13:37:03.218   925   946 D PackageUpdatedTask: Removing app iconio.github.migueraoui.teacherlaw
+12-28 13:37:03.348   495   639 D WifiConfigManager: Remove all networks for app ApplicationInfo{eaea401 io.github.migueraoui.teacherlaw}
+12-28 13:37:03.352   495   639 I PasspointManager: No app ops listener found for io.github.migueraoui.teacherlaw
+12-28 13:37:03.352   495   639 D WifiConfigManager: Remove all networks for app ApplicationInfo{d6bd894 io.github.migueraoui.teacherlaw}
+12-28 13:37:03.354   495   639 I PasspointManager: No app ops listener found for io.github.migueraoui.teacherlaw
+12-28 13:37:03.604  1632  2952 I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-28 13:37:03.612  1632  2952 I MediaProvider: End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:io.github.migueraoui.teacherlaw flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-28 13:37:03.620  1143  3918 W NetworkScheduler: The Firebase Job Dispatcher and GmsTaskScheduler are deprecated for apps targeting API 30 or newer. Application com.google.android.apps.maps has targetSdkVersion 30. Please migrate to the WorkManager or JobScheduler.
+12-28 13:37:07.265   495   551 V BackupManagerService: [UserID:0] restoreAtInstall pkg=io.github.migueraoui.teacherlaw token=3 restoreSet=0
+12-28 13:37:07.277  1632  1632 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.migueraoui.teacherlaw. Reason: package android.intent.action.PACKAGE_ADDED
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-28 13:37:07.278   495   534 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-28 13:37:07.280  1640  1640 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 (has extras) }
+12-28 13:37:07.285   687   687 D AvrcpMediaPlayerList: Name of package changed: io.github.migueraoui.teacherlaw
+12-28 13:37:07.289  1143  6677 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:37:07.292  1364  6661 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-28 13:37:07.321  1364  6661 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://3I8EwJWNIG6bnwipk8n5REKa04S6T7VkAFi-pjTOwb1n0gFO3WMLFLXoA9kwutYCfiWqvtTaHyI7gF-lb3re7Q==@io.github.migueraoui.teacherlaw/ was not found. Marking affiliation data as stale...
+12-28 13:37:07.323  1143  6678 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.migueraoui.teacherlaw flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-28 13:37:07.348   495  1818 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:37:07.358   495   535 I ActivityManager: Start proc 6914:io.github.migueraoui.teacherlaw/u0a168 for pre-top-activity {io.github.migueraoui.teacherlaw/io.github.migueraoui.teacherlaw.MainActivity}
+12-28 13:37:07.523  6914  6914 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-28 13:37:07.524  6914  6914 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:37:07.527  6914  6914 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-28 13:37:07.547  6914  6914 I TetheringManager: registerTetheringEventCallback:io.github.migueraoui.teacherlaw
+12-28 13:37:07.549   495   535 I ActivityManager: Start proc 6950:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-28 13:37:07.560  6950  6950 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-28 13:37:07.565  6914  6914 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/io.github.migueraoui.teacherlaw/cache/WebView/Crashpad: No such file or directory (2)
+12-28 13:37:07.568  6950  6950 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-28 13:37:07.569   495   535 I ActivityManager: Start proc 6971:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i5 for  {io.github.migueraoui.teacherlaw/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 13:37:07.575  6914  6991 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-28 13:37:07.584   495  1660 D ConnectivityService: requestNetwork for uid/pid:10168/6914 NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10168 AdministratorUids: [] RequestorUid: 10168 RequestorPackageName: io.github.migueraoui.teacherlaw] ]
+12-28 13:37:07.584   495   639 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10168 AdministratorUids: [] RequestorUid: 10168 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 0 and providerId 0
+12-28 13:37:07.584   495   639 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10168 AdministratorUids: [] RequestorUid: 10168 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 0 and providerId 0
+12-28 13:37:07.584  1027  1027 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10168 AdministratorUids: [] RequestorUid: 10168 RequestorPackageName: io.github.migueraoui.teacherlaw] ] with score 0 and providerId 0
+12-28 13:37:07.610  6914  7007 W teacherlaw: update: java.net.UnknownHostException: Unable to resolve host "raw.githubusercontent.com": No address associated with hostname
+12-28 13:37:07.611  6914  7007 W teacherlaw: upgrade: java.net.UnknownHostException: Unable to resolve host "raw.githubusercontent.com": No address associated with hostname
+12-28 13:37:07.850   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-28 13:37:07.867   495   533 I ActivityTaskManager: Displayed io.github.migueraoui.teacherlaw/.MainActivity: +501ms
+12-28 13:37:13.966  7036  7036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:13.967  7036  7036 I AndroidRuntime: Using default boot image
+12-28 13:37:13.967  7036  7036 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:14.003  7036  7036 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:37:15.014  7036  7036 D AndroidRuntime: Shutting down VM
+12-28 13:37:16.464  7055  7055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:16.465  7055  7055 I AndroidRuntime: Using default boot image
+12-28 13:37:16.465  7055  7055 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:16.501  7055  7055 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-28 13:37:17.635  7055  7055 D AndroidRuntime: Shutting down VM
+12-28 13:37:18.109  7075  7075 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:18.110  7075  7075 I AndroidRuntime: Using default boot image
+12-28 13:37:18.110  7075  7075 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:18.146  7075  7075 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:37:18.151  7075  7075 D AndroidRuntime: Shutting down VM
+12-28 13:37:22.097  7089  7089 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:22.098  7089  7089 I AndroidRuntime: Using default boot image
+12-28 13:37:22.098  7089  7089 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:22.134  7089  7089 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:37:22.609  7089  7089 D AndroidRuntime: Shutting down VM
+12-28 13:37:40.248   495  1897 D JobScheduler: executeRunCommand(): io.github.migueraoui.teacherlaw/0 1 s=false f=true
+12-28 13:37:40.305  7222  7222 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 13:37:40.306  7222  7222 I AndroidRuntime: Using default boot image
+12-28 13:37:40.306  7222  7222 I AndroidRuntime: Leaving lock profiling enabled
+12-28 13:37:40.345  7222  7222 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 13:37:40.347  7222  7222 D AndroidRuntime: Shutting down VM
+12-28 13:37:43.818   495  1809 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.migueraoui.teacherlaw/.MainActivity} from uid 0
+12-28 13:37:43.981   495   533 D ArtManagerInternalImpl: /data/misc/iorapd/io.github.migueraoui.teacherlaw/3/io.github.migueraoui.teacherlaw.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
