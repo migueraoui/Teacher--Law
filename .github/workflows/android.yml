@@ -1,55 +1,21 @@
 name: android
-on: { push: { branches: [app-test], paths-ignore: ['results/**', 'live/**'] } }
+on: { push: { branches: [app-test], paths-ignore: ['results/**'] } }
 permissions: { contents: write }
-concurrency: { group: android, cancel-in-progress: true }
 jobs:
-  build:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { ref: main, path: site }
-      - run: sudo apt-get update -q && sudo apt-get install -y -q aapt apksigner zipalign dalvik-exchange libandroid-23-java android-framework-res
-      - name: Two versions signed with a throwaway key, and a private copy of the site for them
-        run: |
-          mkdir -p /tmp/k out && echo PASSWORD=throwaway > /tmp/k/key.properties
-          keytool -genkeypair -keystore /tmp/k/release.p12 -storetype PKCS12 -alias app -keyalg RSA -keysize 2048 -validity 30 -storepass throwaway -dname CN=test
-          export KEY=/tmp/k; chmod +x app/build.sh; cp -r overlay/* site/
-          LIVE=live/$GITHUB_RUN_ID
-          sed -i "s#HOST = \"[^\"]*\"#HOST = \"raw.githubusercontent.com\"#; s#ROOT = \"[^\"]*\"#ROOT = \"/$GITHUB_REPOSITORY/app-test/$LIVE/\"#" app/src/io/github/migueraoui/teacherlaw/Site.java; grep 'HOST =' app/src/io/github/migueraoui/teacherlaw/Site.java
-          cp -r app next; sed -i 's/versionCode="[0-9]*"/versionCode="4"/; s/versionName="[^"]*"/versionName="1.3"/' next/AndroidManifest.xml; OUT=$PWD/out/next.apk next/build.sh $PWD/site
-          cp -r site oldsite; sed -i 's/ادعوا لنا بالخير/OLDCOPY/' oldsite/assets/app.js; OUT=$PWD/out/first.apk app/build.sh $PWD/oldsite
-          mkdir -p $LIVE/app $LIVE/assets; cp site/index.html $LIVE/; cp site/assets/{app.js,style.css,laws.js} $LIVE/assets/; cp out/next.apk $LIVE/app/Tachri3-Madrasi.apk
-          echo "{\"code\":4,\"name\":\"1.3\",\"file\":\"app/Tachri3-Madrasi.apk\",\"sha256\":\"$(sha256sum out/next.apk | cut -d' ' -f1)\"}" > $LIVE/app/version.json; cat $LIVE/app/version.json
-          git config user.name test; git config user.email test@users.noreply.github.com
-          for o in $(ls live | grep -v $GITHUB_RUN_ID); do git rm -rq live/$o || true; done
-          git add live; git commit -q -m "Test copy of the site"; git pull -q --rebase --autostash; git push -q; sleep 20; curl -fsS https://raw.githubusercontent.com/$GITHUB_REPOSITORY/app-test/$LIVE/app/version.json
-      - uses: actions/upload-artifact@v4
-        with: { name: builds, path: out }
   test:
-    needs: build
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 25
     strategy:
       fail-fast: false
-      matrix: { api: [26, 24] }
+      matrix: { api: [28, 34, 36] }
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: { name: builds, path: out }
-      - run: rm -rf results
+      - run: |
+          rm -rf results; mkdir -p out; for i in $(seq 1 30); do curl -fsSL -o out/v.json https://migueraoui.github.io/Teacher--Law/app/version.json && cmp out/v.json expect.json && break; sleep 20; done
+          curl -fsSLI https://migueraoui.github.io/Teacher--Law/app/Tachri3-Madrasi.apk | grep -iE '^HTTP|content-type|length'; curl -fsSL -o out/live.apk https://migueraoui.github.io/Teacher--Law/app/Tachri3-Madrasi.apk; sha256sum out/live.apk; grep -q "$(sha256sum out/live.apk | cut -d' ' -f1)" expect.json && echo same > out/same
       - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm && pip install pillow
       - uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: ${{ matrix.api }}
-          target: google_apis
-          arch: x86_64
-          profile: pixel_2
-          disable-animations: true
-          sdcard-path-or-size: 512M
-          ram-size: 3072M
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
-          script: python3 test_up.py ${{ matrix.api }}
+        with: { api-level: "${{ matrix.api }}", target: google_apis, arch: x86_64, profile: pixel_2, disable-animations: true, sdcard-path-or-size: 512M, ram-size: 3072M, emulator-options: "-no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot", script: "python3 test_live.py ${{ matrix.api }}" }
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "r-${{ matrix.api }}", path: results }
